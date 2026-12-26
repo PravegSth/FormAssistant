@@ -1,0 +1,92 @@
+code: i-765
+title: Application for Employment Authorization
+edition_date: 2025-08-21
+sections:
+  - key: part-2
+    title: Part 2. Information About You
+    fields:
+      - key: family-name
+        item_number: "1.a."
+        label: Family Name (Last Name)
+        meaning: Your legal last name, also called your surname.
+        why_asked: It identifies you and your application.
+        where_to_find: >-
+          The instructions say to use your name as shown on your birth
+          certificate or legal change of name document.
+        example: SHARMA
+        who_to_ask: >-
+          If your documents show different names, ask your DSO or an
+          immigration attorney.
+        source_url: &instructions https://www.uscis.gov/sites/default/files/document/forms/i-765instr.pdf
+        last_reviewed: 2026-12-26
+        page: 1
+        box: [19.61, 81.06, 28.43, 2.27]
+
+      - key: given-name
+        item_number: "1.b."
+        label: Given Name (First Name)
+        meaning: Your legal first name, not a nickname.
+        why_asked: It identifies you and your application.
+        where_to_find: >-
+          The same document you used for your last name. Nicknames and other
+          names go under "Other Names Used".
+        example: PRIYA
+        who_to_ask: >-
+          If you have only one name, or your documents differ, ask your DSO
+          or an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-26
+        page: 1
+        box: [19.61, 84.09, 28.43, 2.27]
+
+      - key: a-number
+        item_number: "8."
+        label: Alien Registration Number (A-Number) (if any)
+        meaning: >-
+          A number that begins with "A" and identifies your immigration
+          records. Not everyone has one. If you don't, the instructions say
+          to enter "N/A".
+        why_asked: USCIS uses it to identify your immigration records.
+        where_to_find: Letters you have received from DHS or USCIS.
+        example: "012345678"
+        who_to_ask: If you aren't sure whether you have one, ask your DSO.
+        source_url: *instructions
+        last_reviewed: 2026-12-26
+        page: 2
+        box: [72.74, 11.36, 21.35, 2.27]
+
+      - key: i-94-number
+        item_number: "17."
+        label: Form I-94 Arrival-Departure Record Number (if any)
+        meaning: >-
+          The 11-character number on your I-94, the record of your arrival in
+          the United States. It is not your visa or passport number.
+        why_asked: It connects your application to your arrival record.
+        where_to_find: >-
+          Get your most recent I-94 from the official CBP website,
+          www.cbp.gov/i94.
+        example: 123456789A1
+        who_to_ask: >-
+          If your I-94 is missing or looks wrong, ask your DSO how to get it
+          corrected.
+        source_url: *instructions
+        last_reviewed: 2026-12-26
+        page: 3
+        box: [21.57, 41.67, 26.16, 2.27]
+
+      - key: eligibility-category
+        item_number: "27."
+        label: Eligibility Category
+        meaning: >-
+          A code for the reason you are applying. The instructions list three
+          for F-1 OPT: (c)(3)(A) pre-completion OPT, (c)(3)(B) post-completion
+          OPT, and (c)(3)(C) the 24-month STEM extension.
+        why_asked: It tells USCIS which rules and documents apply to you.
+        where_to_find: >-
+          The "Who May File Form I-765" section of the official instructions.
+        example: (c)(3)(B)
+        who_to_ask: Confirm your category with your DSO before filing.
+        source_url: *instructions
+        last_reviewed: 2026-12-26
+        page: 3
+        box: [77.45, 17.42, 15.69, 2.27]
