@@ -68,15 +68,50 @@
   height: auto;
 }
 
-.highlight {
+.form-column {
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr);
+  gap: 0.75rem;
+  min-width: 0;
+}
+
+.pages {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.pages button {
+  flex: 0 1 2.5rem;
+  padding: 0.35rem 0;
+}
+
+.pages button[aria-current] {
+  color: white;
+  background: var(--accent);
+}
+
+.hotspot {
   position: absolute;
   display: flex;
   align-items: center;
-  padding-left: 0.5%;
-  outline: 3px solid var(--accent);
+  padding: 0 0 0 0.5%;
+  border: 0;
   border-radius: 2px;
-  background: rgb(29 78 216 / 12%);
+  background: rgb(29 78 216 / 5%);
+  color: var(--text);
   font-size: 1.6cqw;
+  font-weight: 400;
+  text-align: left;
+}
+
+.hotspot:hover {
+  background: rgb(29 78 216 / 18%);
+}
+
+.highlight {
+  outline: 3px solid var(--accent);
+  background: rgb(29 78 216 / 12%);
 }
 
 .highlight.filled {
@@ -227,7 +262,7 @@ footer {
 @media (max-width: 800px) {
   .guide {
     grid-template-columns: minmax(0, 1fr);
-    grid-template-rows: 32dvh minmax(0, 1fr);
+    grid-template-rows: 40dvh minmax(0, 1fr);
     gap: 0.75rem;
     padding: 0.75rem;
   }

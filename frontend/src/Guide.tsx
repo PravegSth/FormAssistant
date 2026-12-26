@@ -3,13 +3,31 @@ import type { FormGuide } from './api'
 import { FormPage } from './FormPage'
 
 export function Guide({ form }: { form: FormGuide }) {
-  const [index, setIndex] = useState(0)
-
   const steps = form.sections.flatMap((section) =>
     section.fields.map((field) => ({ section, field })),
   )
+  const pages = [...new Set(steps.map((step) => step.field.page))]
   const last = steps.length - 1
+
+  const [index, setIndex] = useState(() => {
+    const key = window.location.hash.slice(1)
+    return Math.max(0, steps.findIndex((step) => step.field.key === key))
+  })
   const { section, field } = steps[index]
+
+  useEffect(() => {
+    window.history.replaceState(null, '', `#${field.key}`)
+  }, [field.key])
+
+  useEffect(() => {
+    function onHashChange() {
+      const key = window.location.hash.slice(1)
+      const found = steps.findIndex((step) => step.field.key === key)
+      if (found >= 0) setIndex(found)
+    }
+    window.addEventListener('hashchange', onHashChange)
+    return () => window.removeEventListener('hashchange', onHashChange)
+  }, [steps])
 
   useEffect(() => {
     function onKeyDown(event: KeyboardEvent) {
@@ -33,10 +51,33 @@ export function Guide({ form }: { form: FormGuide }) {
       </header>
 
       <main className="guide">
-        <FormPage
-          imageFolder={`/forms/${form.code}/${form.edition_date}`}
-          field={field}
-        />
+        <div className="form-column">
+          <nav className="pages" aria-label="Form pages">
+            <span>Page</span>
+            {pages.map((page) => (
+              <button
+                key={page}
+                aria-label={`Page ${page}`}
+                aria-current={page === field.page ? 'page' : undefined}
+                onClick={() =>
+                  setIndex(steps.findIndex((step) => step.field.page === page))
+                }
+              >
+                {page}
+              </button>
+            ))}
+          </nav>
+          <FormPage
+            imageFolder={`/forms/${form.code}/${form.edition_date}`}
+            fields={steps
+              .map((step) => step.field)
+              .filter((other) => other.page === field.page)}
+            current={field}
+            onSelect={(key) =>
+              setIndex(steps.findIndex((step) => step.field.key === key))
+            }
+          />
+        </div>
 
         <section className="panel">
           <div className="panel-body" key={field.key}>

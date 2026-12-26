@@ -32,6 +32,7 @@ class Command(BaseCommand):
             section = Section.objects.create(
                 edition=edition, position=section_position, **section_data
             )
+            new_fields = []
             for field_position, field_data in enumerate(fields, start=1):
                 x, y, width, height = field_data.pop("box")
                 field = Field(
@@ -43,7 +44,8 @@ class Command(BaseCommand):
                     box_height=height,
                     **field_data,
                 )
-                field.full_clean()
-                field.save()
+                field.clean_fields(exclude=["section"])
+                new_fields.append(field)
+            Field.objects.bulk_create(new_fields)
 
         self.stdout.write(self.style.SUCCESS(f"Loaded {edition}"))

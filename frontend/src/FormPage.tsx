@@ -1,10 +1,15 @@
 import { useEffect, useRef } from 'react'
 import type { Field } from './api'
 
-type Props = { imageFolder: string; field: Field }
+type Props = {
+  imageFolder: string
+  fields: Field[]
+  current: Field
+  onSelect: (key: string) => void
+}
 
-export function FormPage({ imageFolder, field }: Props) {
-  const highlight = useRef<HTMLDivElement>(null)
+export function FormPage({ imageFolder, fields, current, onSelect }: Props) {
+  const highlight = useRef<HTMLButtonElement>(null)
 
   useEffect(() => {
     highlight.current?.scrollIntoView({
@@ -12,29 +17,40 @@ export function FormPage({ imageFolder, field }: Props) {
       inline: 'center',
       behavior: 'smooth',
     })
-  }, [field.key])
+  }, [current.key])
 
   return (
     <div className="form-viewport">
       <div className="form-page">
         <img
-          src={`${imageFolder}/page-${field.page}.png`}
-          alt={`Official form, page ${field.page}`}
+          src={`${imageFolder}/page-${current.page}.png`}
+          alt={`Official form, page ${current.page}`}
           width={1224}
           height={1584}
         />
-        <div
-          ref={highlight}
-          className={field.example ? 'highlight filled' : 'highlight'}
-          style={{
-            left: `${field.box_x}%`,
-            top: `${field.box_y}%`,
-            width: `${field.box_width}%`,
-            height: `${field.box_height}%`,
-          }}
-        >
-          {field.example}
-        </div>
+        {fields.map((field) => {
+          const isCurrent = field.key === current.key
+          const filled = isCurrent && field.example
+          return (
+            <button
+              key={field.key}
+              ref={isCurrent ? highlight : null}
+              className={`hotspot ${isCurrent ? 'highlight' : ''} ${filled ? 'filled' : ''}`}
+              aria-label={`${field.item_number} ${field.label}`}
+              aria-current={isCurrent ? 'step' : undefined}
+              onClick={() => onSelect(field.key)}
+              style={{
+                left: `${field.box_x}%`,
+                top: `${field.box_y}%`,
+                width: `${field.box_width}%`,
+                height: `${field.box_height}%`,
+                alignItems: field.box_height > 5 ? 'start' : 'center',
+              }}
+            >
+              {isCurrent && field.example}
+            </button>
+          )
+        })}
       </div>
     </div>
   )

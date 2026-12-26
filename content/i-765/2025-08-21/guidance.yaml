@@ -161,12 +161,14 @@ sections:
         label: U.S. Mailing Address - In Care Of Name (if any)
         meaning: >-
           The name of the person who receives mail at this address, if that
-          person isn't you.
+          person isn't you. You don't need to enter your own name here.
         options:
-          - label: Using a friend's or relative's address
-            text: Enter that person's full name.
           - label: Using your own address
-            text: This doesn't apply to you, so enter "N/A".
+            text: Enter "N/A" here, then enter your address in 5.b. to 5.f.
+          - label: Using a friend's or relative's address
+            text: >-
+              Enter that person's full name here, then enter their address in
+              5.b. to 5.f.
         why_asked: It helps the mail carrier deliver your mail to the right place.
         where_to_find: Ask the person whose address you are using.
         example: JANE MILLER
@@ -490,6 +492,73 @@ sections:
         page: 2
         box: [55.88, 52.27, 38.24, 2.27]
 
+      - key: birth-city
+        item_number: "15.a."
+        label: City/Town/Village of Birth
+        meaning: The city, town or village where you were born.
+        why_asked: It is part of the information USCIS uses to identify you.
+        where_to_find: Your birth certificate or passport.
+        example: TORONTO
+        who_to_ask: >-
+          If your documents show different places, ask your DSO or an
+          immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-26
+        page: 3
+        box: [9.80, 18.94, 38.21, 2.27]
+
+      - key: birth-state
+        item_number: "15.b."
+        label: State/Province of Birth
+        meaning: The state or province where you were born.
+        note: >-
+          If your birthplace has no state or province, enter "N/A".
+        why_asked: It is part of the information USCIS uses to identify you.
+        where_to_find: Your birth certificate or passport.
+        example: ONTARIO
+        who_to_ask: >-
+          If you aren't sure what counts as a state or province in your
+          country, ask your DSO.
+        source_url: *instructions
+        last_reviewed: 2026-12-26
+        page: 3
+        box: [9.83, 23.49, 38.21, 2.27]
+
+      - key: birth-country
+        item_number: "15.c."
+        label: Country of Birth
+        meaning: The country where you were born.
+        note: >-
+          Use the name the country had when you were born, even if the name has
+          changed or the country no longer exists.
+        why_asked: It is part of the information USCIS uses to identify you.
+        where_to_find: Your birth certificate or passport.
+        example: CANADA
+        who_to_ask: >-
+          If your country's name or borders have changed, ask your DSO how to
+          write it.
+        source_url: *instructions
+        last_reviewed: 2026-12-26
+        page: 3
+        box: [9.80, 28.03, 38.24, 2.27]
+
+      - key: date-of-birth
+        item_number: "16."
+        label: Date of Birth (mm/dd/yyyy)
+        meaning: Your date of birth, with the month first.
+        note: >-
+          Many countries write the day first, but this form needs the month
+          first. For example, January 15, 2002 is 01/15/2002.
+        why_asked: It is part of the information USCIS uses to identify you.
+        where_to_find: Your birth certificate or passport.
+        example: 01/15/2002
+        who_to_ask: >-
+          If your documents show different dates, ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-26
+        page: 3
+        box: [34.31, 31.06, 13.73, 2.27]
+
       - key: i-94-number
         item_number: "17."
         label: Form I-94 Arrival-Departure Record Number (if any)
@@ -508,6 +577,179 @@ sections:
         last_reviewed: 2026-12-26
         page: 3
         box: [21.57, 41.67, 26.16, 2.27]
+
+      - key: passport-number
+        item_number: "18."
+        label: Passport Number of Your Most Recently Issued Passport
+        meaning: The number of the newest passport you have.
+        note: >-
+          If you renewed your passport after you arrived, this item asks for the
+          newest one, not the one you travelled with.
+        why_asked: It helps USCIS confirm your identity and travel records.
+        where_to_find: The photo page of your passport.
+        example: AB123456
+        who_to_ask: >-
+          If your passport was lost or is being renewed, ask your DSO.
+        source_url: *instructions
+        last_reviewed: 2026-12-26
+        page: 3
+        box: [9.80, 46.21, 38.24, 2.27]
+
+      - key: travel-document-number
+        item_number: "19."
+        label: Travel Document Number (if any)
+        meaning: >-
+          The number of a document you used to travel instead of a passport. Most
+          students travel with a passport and don't have one.
+        options:
+          - label: You travelled with a passport
+            text: This doesn't apply to you, so enter "N/A".
+          - label: You travelled with another document
+            text: Enter its number, for example from a refugee travel document.
+        note: A visa is not a travel document. Don't enter your visa number here.
+        why_asked: It covers people who travelled without a passport.
+        where_to_find: The document you used to enter the United States.
+        who_to_ask: If you aren't sure what your document is, ask your DSO.
+        source_url: *instructions
+        last_reviewed: 2026-12-26
+        page: 3
+        box: [9.80, 50.76, 38.24, 2.27]
+
+      - key: passport-country
+        item_number: "20."
+        label: Country That Issued Your Passport or Travel Document
+        meaning: >-
+          The country whose government issued your passport. If you renewed it at
+          an embassy, enter the country the embassy represents, not the country
+          where it is located.
+        why_asked: It goes with the document number you entered above.
+        where_to_find: The photo page of your passport.
+        example: CANADA
+        who_to_ask: If you have more than one passport, ask your DSO which to use.
+        source_url: *instructions
+        last_reviewed: 2026-12-26
+        page: 3
+        box: [9.80, 55.30, 38.24, 2.27]
+
+      - key: passport-expiration
+        item_number: "21."
+        label: Expiration Date for Passport or Travel Document (mm/dd/yyyy)
+        meaning: The date your passport expires, with the month first.
+        why_asked: It goes with the document number you entered above.
+        where_to_find: The photo page of your passport.
+        example: 06/30/2030
+        who_to_ask: If your passport has expired or will expire soon, ask your DSO.
+        source_url: *instructions
+        last_reviewed: 2026-12-26
+        page: 3
+        box: [32.35, 59.85, 15.69, 2.27]
+
+      - key: last-arrival-date
+        item_number: "22."
+        label: >-
+          Date of Your Last Arrival Into the United States, On or About
+          (mm/dd/yyyy)
+        meaning: >-
+          The date you most recently entered the United States, with the month
+          first.
+        note: >-
+          Use your latest entry, not the first time you came. If you went home
+          for a break, use the date you came back.
+        why_asked: It connects your application to your arrival record.
+        where_to_find: >-
+          Your most recent I-94 at www.cbp.gov/i94, or the entry stamp in your
+          passport.
+        example: 08/15/2024
+        who_to_ask: If your I-94 shows the wrong date, ask your DSO.
+        source_url: *instructions
+        last_reviewed: 2026-12-26
+        page: 3
+        box: [32.35, 64.39, 15.69, 2.27]
+
+      - key: last-arrival-place
+        item_number: "23."
+        label: Place of Your Last Arrival Into the United States
+        meaning: >-
+          The city or airport where you went through U.S. immigration the last
+          time you entered.
+        note: >-
+          This may not be your final destination. If you landed in New York and
+          then flew to Chicago, enter New York.
+        why_asked: It connects your application to your arrival record.
+        where_to_find: >-
+          Your travel history at www.cbp.gov/i94, or the entry stamp in your
+          passport. The place may be shown as a code, such as JFK.
+        example: NEW YORK, NY (JFK)
+        who_to_ask: >-
+          If you went through U.S. immigration at an airport outside the United
+          States, ask your DSO what to enter.
+        source_url: *instructions
+        last_reviewed: 2026-12-26
+        page: 3
+        box: [9.80, 68.94, 38.24, 2.27]
+
+      - key: status-at-arrival
+        item_number: "24."
+        label: Immigration Status at Your Last Arrival
+        meaning: The immigration status you had when you last entered the United States.
+        options:
+          - label: You last entered as an F-1 student
+            text: Enter "F-1 student".
+          - label: You entered in another status and changed to F-1 later
+            text: >-
+              Enter the status you had when you entered, for example "B-2
+              visitor".
+        why_asked: It lets USCIS compare your arrival with your status now.
+        where_to_find: >-
+          "Class of Admission" on your most recent I-94, or the entry stamp in
+          your passport.
+        example: F-1 student
+        who_to_ask: If your I-94 shows the wrong status, ask your DSO right away.
+        source_url: *instructions
+        last_reviewed: 2026-12-26
+        page: 3
+        box: [9.80, 75.00, 38.24, 2.27]
+
+      - key: current-status
+        item_number: "25."
+        label: Your Current Immigration Status or Category
+        meaning: The immigration status you have today.
+        note: >-
+          OPT is not a separate status. Students on OPT are still in F-1 status.
+        why_asked: USCIS checks whether you qualify for the category you apply under.
+        where_to_find: >-
+          Your I-20 and most recent I-94. If you changed status inside the
+          United States, check your approval notice (Form I-797).
+        example: F-1 student
+        who_to_ask: >-
+          If you aren't sure whether your status is still valid, ask your DSO or
+          an immigration attorney before you file.
+        source_url: *instructions
+        last_reviewed: 2026-12-26
+        page: 3
+        box: [9.80, 82.58, 38.24, 2.27]
+
+      - key: sevis-number
+        item_number: "26."
+        label: >-
+          Student and Exchange Visitor Information System (SEVIS) Number (if any)
+        meaning: >-
+          The number that identifies your student record. The form already shows
+          the "N-", so enter only the digits that come after the N.
+        note: >-
+          If you have had other SEVIS numbers, the instructions for
+          post-completion OPT say to list them in Part 6. Additional
+          Information.
+        why_asked: It connects your application to your school's record of you.
+        where_to_find: >-
+          "SEVIS ID" near the top of the first page of your I-20. It starts with
+          N.
+        example: "0012345678"
+        who_to_ask: Ask your DSO if you can't find it or have had more than one.
+        source_url: *instructions
+        last_reviewed: 2026-12-26
+        page: 3
+        box: [26.47, 88.64, 21.57, 2.27]
 
       - key: eligibility-category
         item_number: "27."
@@ -536,3 +778,628 @@ sections:
         last_reviewed: 2026-12-26
         page: 3
         box: [77.45, 17.42, 15.69, 2.27]
+
+      - key: stem-degree
+        item_number: "28.a."
+        label: STEM OPT - Degree
+        meaning: The level and major of the degree your STEM OPT is based on.
+        options:
+          - label: Applying for the STEM OPT extension, (c)(3)(C)
+            text: >-
+              Enter your degree level and major, for example "Bachelor's degree
+              in Biology".
+          - label: Applying for any other OPT
+            text: This doesn't apply to you, so enter "N/A".
+        why_asked: The STEM extension is only for certain degrees.
+        where_to_find: Your I-20 or your diploma.
+        example: Bachelor's degree in Biology
+        who_to_ask: >-
+          Ask your DSO whether your degree qualifies, especially if you are using
+          an earlier degree.
+        source_url: *instructions
+        last_reviewed: 2026-12-26
+        page: 3
+        box: [61.76, 27.27, 32.35, 2.27]
+
+      - key: stem-employer-name
+        item_number: "28.b."
+        label: STEM OPT - Employer's Name as Listed in E-Verify
+        meaning: >-
+          Your employer's name exactly as it appears in E-Verify, the government
+          system employers use to check that workers are allowed to work.
+        options:
+          - label: Applying for the STEM OPT extension, (c)(3)(C)
+            text: >-
+              Enter the E-Verify name. It may be different from the name people
+              normally use for the company.
+          - label: Applying for any other OPT
+            text: This doesn't apply to you, so enter "N/A".
+        why_asked: STEM OPT employers must be enrolled in E-Verify.
+        where_to_find: Ask your employer's HR department.
+        example: EXAMPLE TECH INC.
+        who_to_ask: Your employer's HR department, then your DSO.
+        source_url: *instructions
+        last_reviewed: 2026-12-26
+        page: 3
+        box: [55.88, 31.82, 38.24, 2.27]
+
+      - key: stem-e-verify-number
+        item_number: "28.c."
+        label: STEM OPT - Employer's E-Verify Company Identification Number
+        meaning: >-
+          The number E-Verify gave your employer, or its E-Verify Client Company
+          Identification Number.
+        options:
+          - label: Applying for the STEM OPT extension, (c)(3)(C)
+            text: Enter the number your employer gives you.
+          - label: Applying for any other OPT
+            text: This doesn't apply to you, so enter "N/A".
+        note: >-
+          This is not the Employer Identification Number (EIN) shown on your
+          W-2. They are different numbers.
+        why_asked: STEM OPT employers must be enrolled in E-Verify.
+        where_to_find: Ask your employer's HR department.
+        example: "1234567"
+        who_to_ask: Your employer's HR department, then your DSO.
+        source_url: *instructions
+        last_reviewed: 2026-12-26
+        page: 3
+        box: [55.88, 37.88, 38.24, 2.27]
+
+      - key: c26-receipt-number
+        item_number: "29."
+        label: (c)(26) Eligibility Category
+        meaning: >-
+          This is for other applicants. It is only for people who entered
+          (c)(26) in item 27, which is for certain spouses of H-1B workers.
+        note: If you are applying for OPT or STEM OPT, enter "N/A".
+        why_asked: USCIS uses it to find the H-1B spouse's case.
+        where_to_find: You don't need to look for anything if you are applying for OPT.
+        who_to_ask: If you think this applies to you, ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-26
+        page: 3
+        box: [51.6, 40.7, 42.8, 10.3]
+
+      - key: c8-arrest-question
+        item_number: "30."
+        label: (c)(8) Eligibility Category
+        meaning: >-
+          This is for other applicants. It is only for people who entered (c)(8)
+          in item 27, which is for people with a pending asylum application.
+        note: >-
+          If you are applying for OPT or STEM OPT, this question isn't for you,
+          so don't select a box.
+        why_asked: It affects whether a (c)(8) applicant can get an EAD.
+        where_to_find: You don't need to look for anything if you are applying for OPT.
+        who_to_ask: >-
+          If you think this applies to you, or you have ever been arrested, ask
+          an immigration attorney before you file.
+        source_url: *instructions
+        last_reviewed: 2026-12-26
+        page: 3
+        box: [51.6, 51.4, 42.8, 6.7]
+
+      - key: c35-c36-questions
+        item_number: "31.a. - 31.b."
+        label: (c)(35) and (c)(36) Eligibility Category
+        meaning: >-
+          This is for other applicants. It is only for people who entered
+          (c)(35) or (c)(36) in item 27, which are for certain workers with an
+          approved Form I-140 and their families.
+        note: >-
+          If you are applying for OPT or STEM OPT, enter "N/A" in 31.a. and
+          don't select a box in 31.b.
+        why_asked: USCIS uses it to find the Form I-140 case.
+        where_to_find: You don't need to look for anything if you are applying for OPT.
+        who_to_ask: >-
+          If you think this applies to you, or you have ever been arrested, ask
+          an immigration attorney before you file.
+        source_url: *instructions
+        last_reviewed: 2026-12-26
+        page: 3
+        box: [51.6, 67.3, 42.8, 19.0]
+
+  - key: part-3
+    title: Part 3. Applicant's Statement, Contact Information, Certification, and Signature
+    fields:
+      - key: applicant-statement
+        item_number: "1.a. - 1.b."
+        label: Applicant's Statement (select 1.a. or 1.b.)
+        meaning: >-
+          How you read and understood this form. Select only one.
+        options:
+          - label: 1.a. I can read and understand English
+            text: >-
+              Choose this if you read the form yourself in English and understood
+              every question, instruction and answer.
+          - label: 1.b. An interpreter read it to me
+            text: >-
+              Choose this if someone read the form to you in another language.
+              Enter that language in the blank. Your interpreter must also
+              complete Part 4.
+        why_asked: USCIS needs to know that you understood what you are signing.
+        where_to_find: Think about how you completed this form.
+        who_to_ask: >-
+          If someone helped you with only a few words, ask your DSO whether that
+          person counts as an interpreter.
+        source_url: *instructions
+        last_reviewed: 2026-12-26
+        page: 4
+        box: [5.6, 26.0, 42.8, 16.0]
+
+      - key: preparer-statement
+        item_number: "2."
+        label: At my request, the preparer named in Part 5 prepared this application
+        meaning: Whether someone else completed this form for you.
+        options:
+          - label: You completed the form yourself
+            text: Don't select this box.
+          - label: Someone else completed it for you
+            text: >-
+              Select this box and enter that person's name in the blank. That
+              person must also complete and sign Part 5.
+        why_asked: USCIS wants to know who prepared the application.
+        where_to_find: Think about who filled in the answers.
+        who_to_ask: >-
+          If someone helped you and you aren't sure whether they count as a
+          preparer, ask your DSO or an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-26
+        page: 4
+        box: [5.6, 42.1, 42.8, 7.5]
+
+      - key: daytime-phone
+        item_number: "3."
+        label: Applicant's Daytime Telephone Number
+        meaning: A phone number where USCIS can reach you during the day.
+        note: >-
+          If you only have a cell phone, you can enter the same number here and
+          in item 4.
+        why_asked: USCIS may need to contact you about your application.
+        where_to_find: Your own phone number, including the area code.
+        example: 217-555-0123
+        who_to_ask: If you don't have a U.S. phone number, ask your DSO.
+        source_url: *instructions
+        last_reviewed: 2026-12-26
+        page: 4
+        box: [9.79, 55.30, 38.29, 2.27]
+
+      - key: mobile-phone
+        item_number: "4."
+        label: Applicant's Mobile Telephone Number (if any)
+        meaning: >-
+          Your cell phone number. If you don't have one, enter "N/A".
+        why_asked: USCIS may need to contact you about your application.
+        where_to_find: Your own phone number, including the area code.
+        example: 217-555-0123
+        who_to_ask: If you don't have a U.S. phone number, ask your DSO.
+        source_url: *instructions
+        last_reviewed: 2026-12-26
+        page: 4
+        box: [9.79, 59.85, 38.29, 2.27]
+
+      - key: email
+        item_number: "5."
+        label: Applicant's Email Address (if any)
+        meaning: >-
+          Your email address. If you don't have one, enter "N/A".
+        note: >-
+          Your school email may stop working after you graduate. Use an address
+          you will still be able to open.
+        why_asked: USCIS may need to contact you about your application.
+        where_to_find: Your own email account.
+        example: john.doe@example.com
+        who_to_ask: Ask your school how long you can keep your school email.
+        source_url: *instructions
+        last_reviewed: 2026-12-26
+        page: 4
+        box: [9.80, 64.39, 38.24, 2.27]
+
+      - key: abc-settlement
+        item_number: "6."
+        label: Salvadoran or Guatemalan national under the ABC settlement agreement
+        meaning: >-
+          This is for other applicants. It is only for people who entered (c)(8)
+          in Part 2, item 27, and qualify under a court settlement known as the
+          ABC agreement.
+        note: >-
+          If you are applying for OPT or STEM OPT, don't select this box, even if
+          you are from El Salvador or Guatemala.
+        why_asked: It identifies asylum applicants covered by that agreement.
+        where_to_find: You don't need to look for anything if you are applying for OPT.
+        who_to_ask: If you think this applies to you, ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-26
+        page: 4
+        box: [5.6, 67.0, 42.8, 5.2]
+
+      - key: applicant-signature
+        item_number: "7.a."
+        label: Applicant's Signature
+        meaning: >-
+          Your signature. By signing, you confirm under penalty of perjury that
+          everything in your application is complete, true and correct.
+        options:
+          - label: Before you sign
+            text: >-
+              Check every answer, and read the Applicant's Certification above the
+              signature box and the Penalties section of the instructions.
+          - label: How to sign
+            text: >-
+              Print the form and sign by hand, in ink. USCIS doesn't accept a typed
+              or stamped name.
+        note: >-
+          USCIS will reject your application if it isn't signed. You must also be
+          in the United States when you file.
+        why_asked: Your application isn't valid without your signature.
+        where_to_find: Use your usual signature, and keep it inside the box.
+        who_to_ask: >-
+          If any answer worries you, talk to your DSO or an immigration attorney
+          before you sign.
+        source_url: *instructions
+        last_reviewed: 2026-12-26
+        page: 4
+        box: [55.88, 56.06, 38.24, 2.27]
+
+      - key: signature-date
+        item_number: "7.b."
+        label: Date of Signature (mm/dd/yyyy)
+        meaning: The date you sign the form, with the month first.
+        why_asked: It shows when you confirmed your answers.
+        where_to_find: Use the actual date you sign, not the date you started.
+        example: 03/10/2027
+        who_to_ask: >-
+          OPT has strict filing deadlines. Ask your DSO by what date USCIS must
+          receive your application.
+        source_url: *instructions
+        last_reviewed: 2026-12-26
+        page: 4
+        box: [80.39, 59.09, 13.73, 2.27]
+
+  - key: part-4
+    title: Part 4. Interpreter's Contact Information, Certification, and Signature
+    fields:
+      - key: interpreter-name
+        item_number: "1.a. - 2."
+        label: Interpreter's Full Name and Business
+        meaning: >-
+          The name of the person who read this form to you in another language,
+          and their business or organization, if any.
+        options:
+          - label: You selected 1.a. in Part 3 (you read English)
+            text: >-
+              You had no interpreter, so all of Part 4 doesn't apply to you. You
+              can leave it blank and go to Part 5.
+          - label: You selected 1.b. in Part 3 (you had an interpreter)
+            text: Your interpreter must complete all of Part 4.
+        note: >-
+          Send every page of the form to USCIS, even the pages that don't apply
+          to you.
+        why_asked: USCIS wants to know who interpreted the form for you.
+        where_to_find: Ask your interpreter.
+        who_to_ask: If you aren't sure whether you need this part, ask your DSO.
+        source_url: *instructions
+        last_reviewed: 2026-12-26
+        page: 4
+        box: [51.6, 80.5, 42.8, 13.0]
+
+      - key: interpreter-address
+        item_number: "3.a. - 3.h."
+        label: Interpreter's Mailing Address
+        meaning: Where your interpreter gets their mail.
+        options:
+          - label: You had no interpreter
+            text: Leave this blank.
+          - label: The address is in the United States
+            text: Your interpreter completes the state and ZIP Code (3.d. and 3.e.).
+          - label: The address is in another country
+            text: >-
+              Your interpreter completes the province and postal code (3.f. and
+              3.g.) if the address has them.
+        why_asked: USCIS may need to contact the interpreter.
+        where_to_find: Ask your interpreter.
+        who_to_ask: If you aren't sure whether you need this part, ask your DSO.
+        source_url: *instructions
+        last_reviewed: 2026-12-26
+        page: 5
+        box: [5.6, 15.6, 42.8, 22.6]
+
+      - key: interpreter-contact
+        item_number: "4. - 6."
+        label: Interpreter's Contact Information
+        meaning: Your interpreter's daytime phone, mobile phone and email address.
+        note: If you had no interpreter, leave this blank.
+        why_asked: USCIS may need to contact the interpreter.
+        where_to_find: Ask your interpreter.
+        who_to_ask: If you aren't sure whether you need this part, ask your DSO.
+        source_url: *instructions
+        last_reviewed: 2026-12-26
+        page: 5
+        box: [5.6, 42.3, 42.8, 13.3]
+
+      - key: interpreter-certification
+        item_number: ""
+        label: Interpreter's Certification
+        meaning: >-
+          Your interpreter confirms that they are fluent in English and your
+          language, and that they read the whole form to you. The language in the
+          blank must match the one in Part 3, item 1.b.
+        note: If you had no interpreter, leave this blank.
+        why_asked: It makes the interpreter responsible for an accurate reading.
+        where_to_find: Copy the language from Part 3, item 1.b.
+        who_to_ask: If you aren't sure whether you need this part, ask your DSO.
+        source_url: *instructions
+        last_reviewed: 2026-12-26
+        page: 5
+        box: [5.6, 59.8, 42.8, 14.6]
+
+      - key: interpreter-signature
+        item_number: "7.a. - 7.b."
+        label: Interpreter's Signature and Date
+        meaning: Your interpreter signs here by hand and enters the date.
+        note: >-
+          If you had no interpreter, leave this blank. Don't sign here yourself.
+          Your own signature goes in Part 3, item 7.a.
+        why_asked: It makes the interpreter responsible for an accurate reading.
+        where_to_find: Your interpreter must sign this in person.
+        who_to_ask: If you aren't sure whether you need this part, ask your DSO.
+        source_url: *instructions
+        last_reviewed: 2026-12-26
+        page: 5
+        box: [5.6, 78.6, 42.8, 7.4]
+
+  - key: part-5
+    title: Part 5. Contact Information, Declaration, and Signature of the Person Preparing this Application, If Other Than the Applicant
+    fields:
+      - key: preparer-name
+        item_number: "1.a. - 2."
+        label: Preparer's Full Name and Business
+        meaning: >-
+          The name of the person who completed this form for you, and their
+          business or organization, if any.
+        options:
+          - label: You completed the form yourself
+            text: >-
+              You had no preparer, so all of Part 5 doesn't apply to you. You can
+              leave it blank and go to Part 6.
+          - label: Someone else completed it for you
+            text: >-
+              That person must complete and sign Part 5, even if they are a friend
+              or relative and you didn't pay them.
+        note: >-
+          If the same person was your interpreter and your preparer, they
+          complete both Part 4 and Part 5.
+        why_asked: USCIS wants to know who prepared the application.
+        where_to_find: Ask the person who helped you.
+        who_to_ask: >-
+          If someone helped you and you aren't sure whether they count as a
+          preparer, ask your DSO or an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-26
+        page: 5
+        box: [51.6, 19.7, 42.8, 13.2]
+
+      - key: preparer-address
+        item_number: "3.a. - 3.h."
+        label: Preparer's Mailing Address
+        meaning: Where your preparer gets their mail.
+        note: If you had no preparer, leave this blank.
+        why_asked: USCIS may need to contact the preparer.
+        where_to_find: Ask the person who helped you.
+        who_to_ask: >-
+          If you aren't sure whether you need this part, ask your DSO or an
+          immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-26
+        page: 5
+        box: [51.6, 36.8, 42.8, 22.6]
+
+      - key: preparer-contact
+        item_number: "4. - 6."
+        label: Preparer's Contact Information
+        meaning: Your preparer's daytime phone, mobile phone and email address.
+        note: If you had no preparer, leave this blank.
+        why_asked: USCIS may need to contact the preparer.
+        where_to_find: Ask the person who helped you.
+        who_to_ask: >-
+          If you aren't sure whether you need this part, ask your DSO or an
+          immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-26
+        page: 5
+        box: [51.6, 63.5, 42.8, 13.3]
+
+      - key: preparer-type
+        item_number: "7.a. - 7.b."
+        label: Preparer's Statement
+        meaning: Your preparer says whether they are a legal representative.
+        options:
+          - label: You had no preparer
+            text: Don't select any box.
+          - label: 7.a. Not an attorney or accredited representative
+            text: >-
+              Your preparer chooses this if they are, for example, a friend or
+              relative.
+          - label: 7.b. An attorney or accredited representative
+            text: >-
+              Your preparer chooses this, then selects whether they represent you
+              beyond preparing this form. They may also need to submit Form G-28.
+        why_asked: >-
+          Only attorneys and accredited representatives can represent you before
+          USCIS.
+        where_to_find: Ask the person who helped you.
+        who_to_ask: >-
+          You can check whether someone is authorized to give immigration advice
+          at www.uscis.gov/avoid-scams.
+        source_url: *instructions
+        last_reviewed: 2026-12-26
+        page: 6
+        box: [5.6, 17.9, 42.8, 20.3]
+
+      - key: preparer-signature
+        item_number: "8.a. - 8.b."
+        label: Preparer's Signature and Date
+        meaning: Your preparer signs here by hand and enters the date.
+        note: >-
+          If you had no preparer, leave this blank. Don't sign here yourself. Your
+          own signature goes in Part 3, item 7.a.
+        why_asked: It makes the preparer responsible for what they wrote.
+        where_to_find: Your preparer must sign this in person.
+        who_to_ask: >-
+          If someone prepared your form but won't sign it, ask your DSO or an
+          immigration attorney before you file.
+        source_url: *instructions
+        last_reviewed: 2026-12-26
+        page: 6
+        box: [5.6, 60.5, 42.8, 7.4]
+
+  - key: part-6
+    title: Part 6. Additional Information
+    fields:
+      - key: additional-name
+        item_number: "1.a. - 1.c."
+        label: Your Name
+        meaning: >-
+          Your last, first and middle name, the same as in Part 2, items 1.a. to
+          1.c. Part 6 is extra space for answers that didn't fit elsewhere.
+        options:
+          - label: You have something to add
+            text: Enter your name here, then continue with the items below.
+          - label: You have nothing to add
+            text: >-
+              You can leave this page blank, but still send it with the rest of
+              the form.
+        note: >-
+          Applying for post-completion OPT? The instructions say to use Part 6 for
+          all SEVIS numbers you used before, and for any CPT or OPT you were
+          authorized for before, with the academic level of each.
+        why_asked: It keeps this page connected to your application if pages are separated.
+        where_to_find: Copy it from Part 2, items 1.a. to 1.c.
+        who_to_ask: Ask your DSO what you need to list here.
+        source_url: *instructions
+        last_reviewed: 2026-12-26
+        page: 7
+        box: [5.6, 22.4, 42.8, 9.0]
+
+      - key: additional-a-number
+        item_number: "2."
+        label: A-Number (if any)
+        meaning: >-
+          The same A-Number you entered in Part 2, item 8. If you don't have one,
+          enter "N/A".
+        why_asked: It keeps this page connected to your application if pages are separated.
+        where_to_find: Copy it from Part 2, item 8.
+        example: "012345678"
+        who_to_ask: If you aren't sure whether you have one, ask your DSO.
+        source_url: *instructions
+        last_reviewed: 2026-12-26
+        page: 7
+        box: [26.95, 31.82, 21.08, 2.27]
+
+      - key: additional-page-number
+        item_number: "3.a."
+        label: Page Number
+        meaning: The page of this form that has the question you are adding to.
+        why_asked: It tells USCIS which question your extra information belongs to.
+        where_to_find: >-
+          The bottom right corner of the page. For example, the SEVIS number
+          question is on page 3.
+        example: "3"
+        who_to_ask: Ask your DSO which question to refer to.
+        source_url: *instructions
+        last_reviewed: 2026-12-26
+        page: 7
+        box: [9.80, 37.12, 8.82, 2.27]
+
+      - key: additional-part-number
+        item_number: "3.b."
+        label: Part Number
+        meaning: The part of this form that has the question you are adding to.
+        why_asked: It tells USCIS which question your extra information belongs to.
+        where_to_find: >-
+          The heading above the question. For example, the SEVIS number question
+          is in Part 2.
+        example: "2"
+        who_to_ask: Ask your DSO which question to refer to.
+        source_url: *instructions
+        last_reviewed: 2026-12-26
+        page: 7
+        box: [24.51, 37.12, 8.82, 2.27]
+
+      - key: additional-item-number
+        item_number: "3.c."
+        label: Item Number
+        meaning: The number of the question you are adding to.
+        why_asked: It tells USCIS which question your extra information belongs to.
+        where_to_find: >-
+          The number to the left of the question. For example, the SEVIS number
+          question is item 26.
+        example: "26."
+        who_to_ask: Ask your DSO which question to refer to.
+        source_url: *instructions
+        last_reviewed: 2026-12-26
+        page: 7
+        box: [39.22, 37.12, 8.82, 2.27]
+
+      - key: additional-information
+        item_number: "3.d."
+        label: Your Additional Information
+        meaning: >-
+          The extra information itself. Keep it short and factual.
+        options:
+          - label: Earlier SEVIS numbers
+            text: List each one and the program you used it for.
+          - label: Earlier CPT or OPT
+            text: >-
+              List the type, the dates and the academic level, such as bachelor's
+              or master's. Include copies of the I-20 or EAD that shows it.
+          - label: More names or citizenships
+            text: List any that didn't fit in Part 2.
+        why_asked: It gives USCIS the details that didn't fit in the form.
+        where_to_find: Your old I-20s and EAD cards.
+        example: "Previous SEVIS number: N0087654321 (bachelor's degree)"
+        who_to_ask: Ask your DSO to check what you list here.
+        source_url: *instructions
+        last_reviewed: 2026-12-26
+        page: 7
+        box: [9.80, 40.15, 38.24, 22.73]
+
+      - key: second-additional-information
+        item_number: "4.a. - 4.d."
+        label: Second Additional Information
+        meaning: >-
+          Use this space if you have a second question to add to. It works the
+          same way as 3.a. to 3.d.
+        note: If you have nothing more to add, leave this blank.
+        why_asked: It gives USCIS the details that didn't fit in the form.
+        where_to_find: The question on the form that you need more room for.
+        who_to_ask: Ask your DSO to check what you list here.
+        source_url: *instructions
+        last_reviewed: 2026-12-26
+        page: 7
+        box: [5.6, 65.2, 42.8, 27.4]
+
+      - key: more-additional-information
+        item_number: "5.a. - 7.d."
+        label: More Additional Information
+        meaning: >-
+          Three more spaces that work the same way as 3.a. to 3.d. Use a new
+          space for each question you are adding to.
+        options:
+          - label: You have more to add
+            text: Complete the next empty space.
+          - label: You have nothing more to add
+            text: Leave the rest blank.
+          - label: You need even more room
+            text: >-
+              Copy this page or attach a separate sheet. Put your name and
+              A-Number (if any) at the top, add the page, part and item number,
+              and sign and date each sheet.
+        why_asked: It gives USCIS the details that didn't fit in the form.
+        where_to_find: The question on the form that you need more room for.
+        who_to_ask: Ask your DSO to check your whole application before you send it.
+        source_url: *instructions
+        last_reviewed: 2026-12-26
+        page: 7
+        box: [51.6, 6.8, 42.8, 77.6]
