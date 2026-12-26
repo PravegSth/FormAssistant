@@ -53,6 +53,9 @@ class Field(models.Model):
     item_number = models.CharField(max_length=20, blank=True)
     label = models.CharField(max_length=300)
     meaning = models.TextField()
+    # List of {"label": ..., "text": ...}, shown as bullet points
+    options = models.JSONField(default=list, blank=True)
+    note = models.TextField(blank=True)
     why_asked = models.TextField(blank=True)
     where_to_find = models.TextField(blank=True)
     example = models.CharField(max_length=300, blank=True)

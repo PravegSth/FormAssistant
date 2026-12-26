@@ -8,16 +8,26 @@ sections:
       - key: reason-for-applying
         item_number: "1.a. - 1.c."
         label: I am applying for (select only one box)
-        meaning: >-
-          Why you are filing. 1.a. is for permission to work for the first
-          time under this application. 1.b. is for replacing a lost, stolen or
-          damaged work permit card (EAD), or fixing an error on it that USCIS
-          did not cause. 1.c. is for renewing your permission to work.
+        meaning: Why you are filing this application. Select only one.
+        options:
+          - label: 1.a. Initial permission
+            text: >-
+              Choose this if you are applying for an EAD in this eligibility
+              category for the first time, such as your first post-completion
+              OPT.
+          - label: 1.b. Replacement
+            text: >-
+              Choose this if your EAD was lost, stolen or damaged, or has an
+              error that USCIS did not cause.
+          - label: 1.c. Renewal
+            text: >-
+              Choose this if you had an EAD in the same category and need a
+              new one because it has expired or will expire. Attach a copy of
+              your previous EAD.
         why_asked: It tells USCIS what kind of request this is.
         where_to_find: >-
-          Read the three choices on the form and select the one that best
-          describes your reason. If you select 1.c., the instructions say to
-          attach a copy of your previous EAD.
+          Check whether you have had an EAD before, and which category is
+          printed on it.
         who_to_ask: If you aren't sure which one fits, ask your DSO.
         source_url: &instructions https://www.uscis.gov/sites/default/files/document/forms/i-765instr.pdf
         last_reviewed: 2026-12-26
@@ -35,7 +45,7 @@ sections:
         where_to_find: >-
           The instructions say to use your name as shown on your birth
           certificate or legal change of name document.
-        example: SHARMA
+        example: DOE
         who_to_ask: >-
           If your documents show different names, ask your DSO or an
           immigration attorney.
@@ -52,7 +62,7 @@ sections:
         where_to_find: >-
           The same document you used for your last name. Nicknames and other
           names go under "Other Names Used".
-        example: PRIYA
+        example: JOHN
         who_to_ask: >-
           If you have only one name, or your documents differ, ask your DSO
           or an immigration attorney.
@@ -65,11 +75,11 @@ sections:
         item_number: "1.c."
         label: Middle Name
         meaning: >-
-          Your legal middle name. If a question doesn't apply to you, the
-          instructions say to enter "N/A".
+          Your legal middle name. If you don't have a middle name, you can
+          enter "N/A".
         why_asked: It identifies you and your application.
         where_to_find: The same document you used for your first and last name.
-        example: KUMARI
+        example: SMITH
         who_to_ask: If your documents show it differently, ask your DSO.
         source_url: *instructions
         last_reviewed: 2026-12-26
@@ -82,12 +92,13 @@ sections:
         meaning: >-
           A last name from any other name you have ever used, such as a maiden
           name, alias or nickname.
+        note: If you have never used another name, enter "N/A".
         why_asked: Your older records may be under a different name.
         where_to_find: >-
           Documents that show the other name, such as a birth or marriage
           certificate, or government ID. The instructions ask you to submit
           evidence of other names.
-        example: PATEL
+        example: DOE
         who_to_ask: >-
           If you aren't sure whether a name counts, ask your DSO or an
           immigration attorney.
@@ -100,9 +111,10 @@ sections:
         item_number: "2.b."
         label: Other Names Used - Given Name (First Name)
         meaning: The first name that goes with the other name in 2.a.
+        note: If you have never used another name, enter "N/A".
         why_asked: Your older records may be under a different name.
         where_to_find: The same document you used for 2.a.
-        example: PRIYA
+        example: JOHNNY
         who_to_ask: >-
           If you aren't sure whether a name counts, ask your DSO or an
           immigration attorney.
@@ -115,9 +127,10 @@ sections:
         item_number: "2.c."
         label: Other Names Used - Middle Name
         meaning: The middle name that goes with the other name in 2.a.
+        note: If you have never used another name, enter "N/A".
         why_asked: Your older records may be under a different name.
         where_to_find: The same document you used for 2.a.
-        example: KUMARI
+        example: SMITH
         who_to_ask: >-
           If you aren't sure whether a name counts, ask your DSO or an
           immigration attorney.
@@ -132,6 +145,7 @@ sections:
         meaning: >-
           Space for two more names, filled in the same way as 2.a. to 2.c. If
           you need more room, use Part 6. Additional Information.
+        note: If you have no more names to add, enter "N/A".
         why_asked: Your older records may be under a different name.
         where_to_find: Documents that show each name.
         who_to_ask: >-
@@ -142,6 +156,163 @@ sections:
         page: 1
         box: [51.6, 61.0, 42.8, 18.9]
 
+      - key: mailing-in-care-of
+        item_number: "5.a."
+        label: U.S. Mailing Address - In Care Of Name (if any)
+        meaning: >-
+          The name of the person who receives mail at this address, if that
+          person isn't you.
+        options:
+          - label: Using a friend's or relative's address
+            text: Enter that person's full name.
+          - label: Using your own address
+            text: This doesn't apply to you, so enter "N/A".
+        why_asked: It helps the mail carrier deliver your mail to the right place.
+        where_to_find: Ask the person whose address you are using.
+        example: JANE MILLER
+        who_to_ask: >-
+          If you want to use your school's address, ask your international
+          student office first whether it accepts EAD mail.
+        source_url: *instructions
+        last_reviewed: 2026-12-26
+        page: 2
+        box: [9.80, 15.15, 38.25, 2.27]
+
+      - key: mailing-street
+        item_number: "5.b."
+        label: U.S. Mailing Address - Street Number and Name
+        meaning: The street address in the United States where you get your mail.
+        note: >-
+          USCIS mails your EAD to this address. Use one where you can receive
+          mail for the next several months, because mail forwarding may not
+          work for your EAD.
+        why_asked: USCIS sends your EAD and letters here.
+        where_to_find: >-
+          Your lease or a recent bill. The instructions also allow a PO Box if
+          that is how you receive your mail.
+        example: 123 MAIN STREET
+        who_to_ask: >-
+          If you may move while you wait, ask your DSO which address to use.
+        source_url: *instructions
+        last_reviewed: 2026-12-26
+        page: 2
+        box: [20.59, 18.18, 27.45, 2.27]
+
+      - key: mailing-unit
+        item_number: "5.c."
+        label: U.S. Mailing Address - Apt., Ste. or Flr.
+        meaning: >-
+          The type of unit you live in. Select one box, then enter the unit
+          number in the blank next to it.
+        options:
+          - label: Apt. (Apartment)
+            text: Choose this if your address has an apartment number.
+          - label: Ste. (Suite)
+            text: >-
+              Choose this if your address has a suite number, which is common
+              in office buildings.
+          - label: Flr. (Floor)
+            text: Choose this if your address uses a floor number.
+        note: >-
+          If your address has no unit, don't select a box, and enter "N/A" in
+          the blank.
+        why_asked: Mail can be lost or returned if the unit number is missing.
+        where_to_find: Your lease or a recent bill.
+        who_to_ask: Ask your landlord if you aren't sure how your unit is listed.
+        source_url: *instructions
+        last_reviewed: 2026-12-26
+        page: 2
+        box: [9.4, 20.9, 39.0, 2.8]
+
+      - key: mailing-city
+        item_number: "5.d."
+        label: U.S. Mailing Address - City or Town
+        meaning: The city or town of your mailing address.
+        why_asked: USCIS sends your EAD and letters here.
+        where_to_find: Your lease or a recent bill.
+        example: SPRINGFIELD
+        who_to_ask: >-
+          Use the ZIP Code lookup on usps.com to check how your address is
+          written.
+        source_url: *instructions
+        last_reviewed: 2026-12-26
+        page: 2
+        box: [20.59, 24.24, 27.45, 2.27]
+
+      - key: mailing-state
+        item_number: "5.e."
+        label: U.S. Mailing Address - State
+        meaning: The two-letter abbreviation of your state.
+        why_asked: USCIS sends your EAD and letters here.
+        where_to_find: >-
+          Your lease or a recent bill. For example, IL is Illinois and TX is
+          Texas.
+        example: IL
+        who_to_ask: >-
+          Use the ZIP Code lookup on usps.com to check how your address is
+          written.
+        source_url: *instructions
+        last_reviewed: 2026-12-26
+        page: 2
+        box: [13.73, 27.27, 5.88, 2.27]
+
+      - key: mailing-zip
+        item_number: "5.f."
+        label: U.S. Mailing Address - ZIP Code
+        meaning: The 5-digit postal code of your mailing address.
+        why_asked: USCIS sends your EAD and letters here.
+        where_to_find: >-
+          Your lease, a recent bill, or the ZIP Code lookup on usps.com.
+        example: "62701"
+        who_to_ask: >-
+          Use the ZIP Code lookup on usps.com to check how your address is
+          written.
+        source_url: *instructions
+        last_reviewed: 2026-12-26
+        page: 2
+        box: [31.37, 27.27, 16.67, 2.27]
+
+      - key: same-address
+        item_number: "6."
+        label: >-
+          Is your current mailing address the same as your physical address?
+        meaning: >-
+          Whether you live at the address where you get your mail. Your
+          physical address is the place where you actually live.
+        options:
+          - label: "Yes"
+            text: Choose this if you live at the mailing address you entered in item 5.
+          - label: "No"
+            text: >-
+              Choose this if you live somewhere else, for example if you used a
+              friend's address or a PO Box. Then complete item 7.
+        why_asked: USCIS needs to know where you live as well as where to send mail.
+        where_to_find: Compare where you live now with the address in item 5.
+        who_to_ask: If you are between addresses, ask your DSO.
+        source_url: *instructions
+        last_reviewed: 2026-12-26
+        page: 2
+        box: [5.6, 31.5, 42.8, 4.0]
+
+      - key: physical-address
+        item_number: "7.a. - 7.e."
+        label: U.S. Physical Address
+        meaning: >-
+          The address where you actually live, if it is different from your
+          mailing address. Fill in the blanks the same way as item 5.
+        options:
+          - label: You answered "No" to item 6
+            text: Enter the address where you live now.
+          - label: You answered "Yes" to item 6
+            text: This doesn't apply to you, so enter "N/A".
+        why_asked: USCIS needs to know where you live as well as where to send mail.
+        where_to_find: Your lease or a recent bill.
+        who_to_ask: If you are between addresses, ask your DSO.
+        source_url: *instructions
+        last_reviewed: 2026-12-26
+        page: 2
+        box: [5.6, 43.4, 42.8, 12.4]
+
       - key: a-number
         item_number: "8."
         label: Alien Registration Number (A-Number) (if any)
@@ -150,13 +321,174 @@ sections:
           records. Not everyone has one. If you don't, the instructions say
           to enter "N/A".
         why_asked: USCIS uses it to identify your immigration records.
-        where_to_find: Letters you have received from DHS or USCIS.
+        where_to_find: >-
+          Letters you have received from DHS or USCIS. If you have had an EAD
+          before, it is the 9-digit "USCIS#" printed on the card.
         example: "012345678"
         who_to_ask: If you aren't sure whether you have one, ask your DSO.
         source_url: *instructions
         last_reviewed: 2026-12-26
         page: 2
         box: [72.74, 11.36, 21.35, 2.27]
+
+      - key: online-account-number
+        item_number: "9."
+        label: USCIS Online Account Number (if any)
+        meaning: >-
+          A number that identifies your USCIS online account. It is not the
+          same as your A-Number.
+        options:
+          - label: You have one
+            text: >-
+              This is only possible if you filed a form before and its receipt
+              number begins with "IOE". Enter the account number, not the
+              receipt number.
+          - label: You don't have one
+            text: Enter "N/A".
+        why_asked: It connects this application to your online account.
+        where_to_find: >-
+          If you filed online, look in your USCIS account profile. If you filed
+          by mail, look at the top of the Account Access Notice USCIS sent you.
+        example: "012345678901"
+        who_to_ask: If you aren't sure whether you have one, ask your DSO.
+        source_url: *instructions
+        last_reviewed: 2026-12-26
+        page: 2
+        box: [65.69, 15.91, 28.43, 2.27]
+
+      - key: sex
+        item_number: "10."
+        label: Sex
+        meaning: >-
+          The instructions say to select male or female as shown on your birth
+          certificate issued at the time of birth, or the one issued closest to
+          that time.
+        why_asked: It is part of the information USCIS uses to identify you.
+        where_to_find: Your birth certificate.
+        who_to_ask: >-
+          If your documents don't match each other, ask an immigration
+          attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-26
+        page: 2
+        box: [51.6, 18.9, 42.8, 2.4]
+
+      - key: marital-status
+        item_number: "11."
+        label: Marital Status
+        meaning: Your marital status on the day you file this form.
+        options:
+          - label: Single
+            text: Choose this if you have never been married.
+          - label: Married
+            text: Choose this if you are legally married now.
+          - label: Divorced
+            text: >-
+              Choose this if your last marriage legally ended in divorce and
+              you haven't remarried.
+          - label: Widowed
+            text: >-
+              Choose this if your spouse has died and you haven't remarried.
+        why_asked: It is part of the information USCIS uses to identify you.
+        where_to_find: Your marriage certificate or divorce papers, if you have any.
+        who_to_ask: >-
+          If you are separated, or your marriage was annulled, ask an
+          immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-26
+        page: 2
+        box: [51.6, 22.0, 42.8, 3.6]
+
+      - key: previous-i-765
+        item_number: "12."
+        label: Have you previously filed Form I-765?
+        meaning: >-
+          Whether you have ever applied to USCIS for an EAD before, for any
+          reason.
+        options:
+          - label: "Yes"
+            text: >-
+              Choose this if you have filed Form I-765 before, for example for
+              an earlier OPT. Include copies of your previous EADs if you have
+              them.
+          - label: "No"
+            text: >-
+              Choose this if this is your first Form I-765. CPT doesn't count,
+              because it doesn't use this form.
+        why_asked: It helps USCIS find your earlier applications.
+        where_to_find: >-
+          Look for an old EAD card, a USCIS receipt notice, or your USCIS online
+          account.
+        who_to_ask: >-
+          If an earlier application was denied, rejected or withdrawn, ask your
+          DSO or an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-26
+        page: 2
+        box: [51.6, 26.5, 42.8, 3.6]
+
+      - key: ssn
+        item_number: "13."
+        label: Social Security Number (SSN) (if known)
+        meaning: Your 9-digit U.S. Social Security number, if you already have one.
+        options:
+          - label: You have an SSN
+            text: Enter it, even if you got it for an earlier campus job.
+          - label: You don't have an SSN
+            text: Enter "N/A".
+        note: >-
+          This edition of the form can't be used to request an SSN. If you need
+          one, apply at a Social Security office after you get your EAD.
+        why_asked: It helps USCIS match your records.
+        where_to_find: Your Social Security card, or a W-2 from a U.S. job.
+        example: "000123456"
+        who_to_ask: Ask your DSO how to apply for an SSN once you have your EAD.
+        source_url: *instructions
+        last_reviewed: 2026-12-26
+        page: 2
+        box: [73.03, 32.58, 21.08, 2.27]
+
+      - key: citizenship-country
+        item_number: "14.a."
+        label: Country of Citizenship or Nationality
+        meaning: >-
+          The country where you are a citizen or national now. It may be
+          different from the country where you were born.
+        note: >-
+          If you aren't a citizen of any country, the instructions say to enter
+          "stateless" and explain in Part 6. Additional Information.
+        why_asked: It tells USCIS which country you are a citizen of.
+        where_to_find: Your current passport.
+        example: CANADA
+        who_to_ask: >-
+          If you aren't sure about your citizenship, ask an immigration
+          attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-26
+        page: 2
+        box: [55.88, 47.73, 38.24, 2.27]
+
+      - key: second-citizenship-country
+        item_number: "14.b."
+        label: Second Country of Citizenship or Nationality
+        meaning: Another country where you are also a citizen or national.
+        options:
+          - label: You are a citizen of two countries
+            text: Enter the second country here.
+          - label: You are a citizen of one country
+            text: Enter "N/A".
+          - label: You are a citizen of more than two countries
+            text: List the others in Part 6. Additional Information.
+        why_asked: The form asks for every country where you are a citizen now.
+        where_to_find: Any other passport or citizenship document you have.
+        example: FRANCE
+        who_to_ask: >-
+          If you aren't sure whether you are still a citizen of a country, ask
+          an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-26
+        page: 2
+        box: [55.88, 52.27, 38.24, 2.27]
 
       - key: i-94-number
         item_number: "17."
@@ -180,10 +512,21 @@ sections:
       - key: eligibility-category
         item_number: "27."
         label: Eligibility Category
-        meaning: >-
-          A code for the reason you are applying. The instructions list three
-          for F-1 OPT: (c)(3)(A) pre-completion OPT, (c)(3)(B) post-completion
-          OPT, and (c)(3)(C) the 24-month STEM extension.
+        meaning: A code that tells USCIS why you qualify to apply.
+        options:
+          - label: (c)(3)(A) Pre-completion OPT
+            text: >-
+              Enter this if you want to use OPT to work before you finish your
+              program. This is not CPT. Your school approves CPT, and you
+              don't need this form for it.
+          - label: (c)(3)(B) Post-completion OPT (often called initial OPT)
+            text: >-
+              Enter this if you are applying for OPT to work after you finish
+              your program.
+          - label: (c)(3)(C) STEM OPT extension
+            text: >-
+              Enter this if you are on post-completion OPT with an eligible
+              STEM degree and are applying for the 24-month extension.
         why_asked: It tells USCIS which rules and documents apply to you.
         where_to_find: >-
           The "Who May File Form I-765" section of the official instructions.

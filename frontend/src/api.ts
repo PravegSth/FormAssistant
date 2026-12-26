@@ -3,6 +3,8 @@ export type Field = {
   item_number: string
   label: string
   meaning: string
+  options: { label: string; text: string }[]
+  note: string
   why_asked: string
   where_to_find: string
   example: string

@@ -1,0 +1,120 @@
+import { useEffect, useState } from 'react'
+import type { FormGuide } from './api'
+import { FormPage } from './FormPage'
+
+export function Guide({ form }: { form: FormGuide }) {
+  const [index, setIndex] = useState(0)
+
+  const steps = form.sections.flatMap((section) =>
+    section.fields.map((field) => ({ section, field })),
+  )
+  const last = steps.length - 1
+  const { section, field } = steps[index]
+
+  useEffect(() => {
+    function onKeyDown(event: KeyboardEvent) {
+      if (event.altKey || event.ctrlKey || event.metaKey) return
+      if (event.key === 'ArrowRight') setIndex((i) => Math.min(i + 1, last))
+      if (event.key === 'ArrowLeft') setIndex((i) => Math.max(i - 1, 0))
+    }
+    window.addEventListener('keydown', onKeyDown)
+    return () => window.removeEventListener('keydown', onKeyDown)
+  }, [last])
+
+  return (
+    <div className="app">
+      <header className="topbar">
+        <strong>FormAssistant</strong>
+        <span>Form {form.code.toUpperCase()} guide (preview)</span>
+        <span className="step-count">
+          Step {index + 1} of {steps.length}
+        </span>
+        <progress value={index + 1} max={steps.length} aria-label="Progress" />
+      </header>
+
+      <main className="guide">
+        <FormPage
+          imageFolder={`/forms/${form.code}/${form.edition_date}`}
+          field={field}
+        />
+
+        <section className="panel">
+          <div className="panel-body" key={field.key}>
+            <p className="part">{section.title}</p>
+            <h1>
+              <span className="item">{field.item_number}</span> {field.label}
+            </h1>
+
+            <h2>What it's asking</h2>
+            <p>{field.meaning}</p>
+
+            {field.options.length > 0 && (
+              <ul className="options">
+                {field.options.map((option) => (
+                  <li key={option.label}>
+                    <strong>{option.label}</strong>
+                    <br />
+                    {option.text}
+                  </li>
+                ))}
+              </ul>
+            )}
+
+            {field.note && (
+              <div className="note">
+                <h2>Good to know</h2>
+                <p>{field.note}</p>
+              </div>
+            )}
+
+            {field.example && (
+              <div className="example">
+                <h2>Example</h2>
+                <p className="example-value">{field.example}</p>
+                <small>Example only, use your own information.</small>
+              </div>
+            )}
+
+            <h2>Where to find it</h2>
+            <p>{field.where_to_find}</p>
+
+            <details>
+              <summary>Why do they ask this?</summary>
+              <p>{field.why_asked}</p>
+            </details>
+            <details>
+              <summary>Who can I ask?</summary>
+              <p>{field.who_to_ask}</p>
+            </details>
+
+            <p className="source">
+              <a href={field.source_url} target="_blank" rel="noreferrer">
+                Official instructions
+              </a>{' '}
+              · Form edition {form.edition_date} · Reviewed{' '}
+              {field.last_reviewed}
+            </p>
+          </div>
+
+          <nav>
+            <button disabled={index === 0} onClick={() => setIndex(index - 1)}>
+              Previous
+            </button>
+            <button
+              className="primary"
+              disabled={index === last}
+              onClick={() => setIndex(index + 1)}
+            >
+              Next
+            </button>
+          </nav>
+        </section>
+      </main>
+
+      <footer>
+        Educational information only, not legal advice. Not affiliated with
+        USCIS or any government agency.
+      </footer>
+    </div>
+  )
+}
