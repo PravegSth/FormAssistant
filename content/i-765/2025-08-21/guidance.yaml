@@ -2,6 +2,28 @@ code: i-765
 title: Application for Employment Authorization
 edition_date: 2025-08-21
 sections:
+  - key: part-1
+    title: Part 1. Reason for Applying
+    fields:
+      - key: reason-for-applying
+        item_number: "1.a. - 1.c."
+        label: I am applying for (select only one box)
+        meaning: >-
+          Why you are filing. 1.a. is for permission to work for the first
+          time under this application. 1.b. is for replacing a lost, stolen or
+          damaged work permit card (EAD), or fixing an error on it that USCIS
+          did not cause. 1.c. is for renewing your permission to work.
+        why_asked: It tells USCIS what kind of request this is.
+        where_to_find: >-
+          Read the three choices on the form and select the one that best
+          describes your reason. If you select 1.c., the instructions say to
+          attach a copy of your previous EAD.
+        who_to_ask: If you aren't sure which one fits, ask your DSO.
+        source_url: &instructions https://www.uscis.gov/sites/default/files/document/forms/i-765instr.pdf
+        last_reviewed: 2026-12-26
+        page: 1
+        box: [5.9, 46.7, 42.2, 25.4]
+
   - key: part-2
     title: Part 2. Information About You
     fields:
@@ -17,7 +39,7 @@ sections:
         who_to_ask: >-
           If your documents show different names, ask your DSO or an
           immigration attorney.
-        source_url: &instructions https://www.uscis.gov/sites/default/files/document/forms/i-765instr.pdf
+        source_url: *instructions
         last_reviewed: 2026-12-26
         page: 1
         box: [19.61, 81.06, 28.43, 2.27]
@@ -38,6 +60,87 @@ sections:
         last_reviewed: 2026-12-26
         page: 1
         box: [19.61, 84.09, 28.43, 2.27]
+
+      - key: middle-name
+        item_number: "1.c."
+        label: Middle Name
+        meaning: >-
+          Your legal middle name. If a question doesn't apply to you, the
+          instructions say to enter "N/A".
+        why_asked: It identifies you and your application.
+        where_to_find: The same document you used for your first and last name.
+        example: KUMARI
+        who_to_ask: If your documents show it differently, ask your DSO.
+        source_url: *instructions
+        last_reviewed: 2026-12-26
+        page: 1
+        box: [19.61, 87.12, 28.43, 2.27]
+
+      - key: other-family-name
+        item_number: "2.a."
+        label: Other Names Used - Family Name (Last Name)
+        meaning: >-
+          A last name from any other name you have ever used, such as a maiden
+          name, alias or nickname.
+        why_asked: Your older records may be under a different name.
+        where_to_find: >-
+          Documents that show the other name, such as a birth or marriage
+          certificate, or government ID. The instructions ask you to submit
+          evidence of other names.
+        example: PATEL
+        who_to_ask: >-
+          If you aren't sure whether a name counts, ask your DSO or an
+          immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-26
+        page: 1
+        box: [65.69, 51.52, 28.43, 2.27]
+
+      - key: other-given-name
+        item_number: "2.b."
+        label: Other Names Used - Given Name (First Name)
+        meaning: The first name that goes with the other name in 2.a.
+        why_asked: Your older records may be under a different name.
+        where_to_find: The same document you used for 2.a.
+        example: PRIYA
+        who_to_ask: >-
+          If you aren't sure whether a name counts, ask your DSO or an
+          immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-26
+        page: 1
+        box: [65.69, 54.54, 28.43, 2.27]
+
+      - key: other-middle-name
+        item_number: "2.c."
+        label: Other Names Used - Middle Name
+        meaning: The middle name that goes with the other name in 2.a.
+        why_asked: Your older records may be under a different name.
+        where_to_find: The same document you used for 2.a.
+        example: KUMARI
+        who_to_ask: >-
+          If you aren't sure whether a name counts, ask your DSO or an
+          immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-26
+        page: 1
+        box: [65.69, 57.58, 28.43, 2.27]
+
+      - key: more-other-names
+        item_number: "3.a. - 4.c."
+        label: Other Names Used - more names
+        meaning: >-
+          Space for two more names, filled in the same way as 2.a. to 2.c. If
+          you need more room, use Part 6. Additional Information.
+        why_asked: Your older records may be under a different name.
+        where_to_find: Documents that show each name.
+        who_to_ask: >-
+          If you aren't sure whether a name counts, ask your DSO or an
+          immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-26
+        page: 1
+        box: [51.6, 61.0, 42.8, 18.9]
 
       - key: a-number
         item_number: "8."

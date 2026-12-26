@@ -11,10 +11,11 @@ GUIDANCE = settings.BASE_DIR.parent / "content/i-765/2025-08-21/guidance.yaml"
 class LoadGuidanceTests(TestCase):
     def test_loading_twice_does_not_duplicate_fields(self):
         call_command("load_guidance", GUIDANCE, verbosity=0)
+        count = Field.objects.count()
         call_command("load_guidance", GUIDANCE, verbosity=0)
 
-        self.assertEqual(Field.objects.count(), 5)
-        self.assertEqual(Field.objects.first().key, "family-name")
+        self.assertGreater(count, 0)
+        self.assertEqual(Field.objects.count(), count)
 
 
 class FormDetailTests(TestCase):
@@ -24,9 +25,9 @@ class FormDetailTests(TestCase):
         response = self.client.get(reverse("form-detail", args=["i-765"]))
 
         self.assertEqual(response.status_code, 200)
-        fields = response.json()["sections"][0]["fields"]
-        self.assertEqual(len(fields), 5)
-        self.assertEqual(fields[0]["example"], "SHARMA")
+        section = response.json()["sections"][0]
+        self.assertEqual(section["key"], "part-1")
+        self.assertEqual(section["fields"][0]["key"], "reason-for-applying")
 
     def test_unknown_form_returns_404(self):
         response = self.client.get(reverse("form-detail", args=["i-999"]))
