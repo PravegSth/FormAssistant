@@ -25,8 +25,10 @@ export type FormGuide = {
   sections: { key: string; title: string; fields: Field[] }[]
 }
 
+const API_URL = import.meta.env.VITE_API_URL ?? ''
+
 export async function getForm(code: string): Promise<FormGuide> {
-  const response = await fetch(`/api/forms/${code}/`)
+  const response = await fetch(`${API_URL}/api/forms/${code}/`)
   if (!response.ok) throw new Error(`HTTP ${response.status}`)
   return response.json()
 }

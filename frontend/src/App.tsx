@@ -20,7 +20,13 @@ function App() {
       </p>
     )
   }
-  if (!form) return <p className="message">Loading the guide...</p>
+  if (!form) {
+    return (
+      <p className="message">
+        Loading the guide... The first visit can take about a minute.
+      </p>
+    )
+  }
 
   return <Guide form={form} />
 }
