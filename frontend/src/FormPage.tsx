@@ -9,18 +9,28 @@ type Props = {
 }
 
 export function FormPage({ imageFolder, fields, current, onSelect }: Props) {
+  const viewport = useRef<HTMLDivElement>(null)
   const highlight = useRef<HTMLButtonElement>(null)
 
   useEffect(() => {
-    highlight.current?.scrollIntoView({
-      block: 'center',
-      inline: 'center',
+    const view = viewport.current
+    const box = highlight.current
+    if (!view || !box) return
+
+    // The form has two columns. Center the one this field is in.
+    const columnCenter = current.box_x < 50 ? 0.27 : 0.73
+    const isTall = box.offsetHeight + 24 > view.clientHeight
+    const space = isTall ? 12 : (view.clientHeight - box.offsetHeight) / 2
+
+    view.scrollTo({
+      left: view.scrollWidth * columnCenter - view.clientWidth / 2,
+      top: box.offsetTop - space,
       behavior: 'smooth',
     })
-  }, [current.key])
+  }, [current.key, current.box_x])
 
   return (
-    <div className="form-viewport">
+    <div className="form-viewport" ref={viewport}>
       <div className="form-page">
         <img
           src={`${imageFolder}/page-${current.page}.png`}

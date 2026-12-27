@@ -260,18 +260,58 @@ footer {
 }
 
 @media (max-width: 800px) {
+  .topbar {
+    padding: 0.5rem 0.75rem;
+  }
+
+  .topbar > span:not(.step-count) {
+    display: none;
+  }
+
   .guide {
     grid-template-columns: minmax(0, 1fr);
-    grid-template-rows: 40dvh minmax(0, 1fr);
-    gap: 0.75rem;
-    padding: 0.75rem;
+    grid-template-rows: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 0.5rem;
+    padding: 0.5rem;
+  }
+
+  .form-column {
+    gap: 0.5rem;
   }
 
   .form-page {
     width: 220%;
+    overflow: hidden;
+  }
+
+  .highlight {
+    z-index: 1;
+    box-shadow: 0 0 0 200vmax rgb(15 23 42 / 22%);
+  }
+
+  .highlight:not(.filled) {
+    background: transparent;
   }
 
   .panel-body {
-    padding: 1rem;
+    padding: 0.75rem;
+  }
+
+  .panel h1 {
+    margin-bottom: 0.75rem;
+    font-size: 1.2rem;
+  }
+
+  .panel nav {
+    padding: 0.5rem 0.75rem;
+  }
+
+  .panel nav button {
+    padding: 0.5rem 1rem;
+  }
+
+  footer {
+    padding: 0.25rem 0.75rem;
+    font-size: 0.7rem;
   }
 }
