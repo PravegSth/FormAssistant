@@ -1,0 +1,261 @@
+code: g-1650
+title: Authorization for ACH Transactions
+edition_date: 2025-06-03
+sections:
+  - key: applicant
+    title: Applicant's/Petitioner's/Requester's Information
+    fields:
+      - key: applicant-given-name
+        label: Applicant's/Petitioner's/Requester's Given Name (First Name)
+        meaning: >-
+          The first name of the person the application is for. If an employer or
+          relative is filing for someone, use the name of the person who is
+          filing.
+        note: >-
+          This form pays the fee straight from a U.S. bank account. ACH is the
+          name of that kind of payment. Use it only when you mail your
+          application. If you file online, you pay online instead.
+        why_asked: It tells USCIS which application this belongs to.
+        where_to_find: Copy it from the application you are sending.
+        example: JOHN
+        who_to_ask: >-
+          Ask the person helping you with the application, or call the USCIS
+          Contact Center at 1-800-375-5283.
+        source_url: &fees https://www.uscis.gov/forms/filing-fees
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [5.88, 49.24, 26.47, 2.27]
+
+      - key: applicant-middle-name
+        label: Applicant's/Petitioner's/Requester's Middle Name (if any)
+        meaning: >-
+          The middle name of the same person. If there isn't one, leave this
+          blank.
+        why_asked: It tells USCIS which application this belongs to.
+        where_to_find: Copy it from the application you are sending.
+        example: SMITH
+        who_to_ask: >-
+          Ask the person helping you with the application, or call the USCIS
+          Contact Center at 1-800-375-5283.
+        source_url: &form https://www.uscis.gov/g-1650
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [34.31, 49.24, 23.53, 2.27]
+
+      - key: applicant-family-name
+        label: Applicant's/Petitioner's/Requester's Family Name (Last Name)
+        meaning: The last name of the same person.
+        why_asked: It tells USCIS which application this belongs to.
+        where_to_find: Copy it from the application you are sending.
+        example: DOE
+        who_to_ask: >-
+          Ask the person helping you with the application, or call the USCIS
+          Contact Center at 1-800-375-5283.
+        source_url: *form
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [59.80, 49.24, 34.31, 2.27]
+
+  - key: account-holder
+    title: Bank Account Holder Information
+    fields:
+      - key: account-owner-type
+        label: Business Account or Personal Account
+        meaning: Whether the account belongs to a business or a person.
+        options:
+          - label: Business Account
+            text: Choose this if the account is in a company's name.
+          - label: Personal Account
+            text: Choose this if the account is in a person's name.
+        why_asked: >-
+          USCIS needs it to process the payment. It may reject the package if no
+          box is selected.
+        where_to_find: A bank statement or the bank's app.
+        who_to_ask: Ask the bank.
+        source_url: &pay https://www.uscis.gov/pay-by-ach-transaction
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [5.60, 56.00, 31.00, 2.40]
+
+      - key: holder-given-name
+        label: Account Holder's Given Name (First Name)
+        meaning: >-
+          The first name of the person who owns the account, as the bank has it.
+        note: >-
+          The account can belong to someone else, such as a parent or friend.
+          That person must sign the form. In this example, JANE MILLER is paying
+          for JOHN SMITH DOE.
+        why_asked: The bank checks that it matches the account.
+        where_to_find: A bank statement or the bank's app.
+        example: JANE
+        who_to_ask: Ask the bank.
+        source_url: *form
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [5.88, 62.88, 26.47, 2.27]
+
+      - key: holder-middle-name
+        label: Account Holder's Middle Name (if any)
+        meaning: >-
+          The account owner's middle name, if the bank has it on the account. If
+          it doesn't, leave this blank.
+        why_asked: The bank checks that it matches the account.
+        where_to_find: A bank statement or the bank's app.
+        who_to_ask: Ask the bank.
+        source_url: *form
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [34.31, 62.88, 23.53, 2.27]
+
+      - key: holder-family-name
+        label: Account Holder's Family Name (Last Name)
+        meaning: >-
+          The last name of the person who owns the account, as the bank has it.
+        why_asked: The bank checks that it matches the account.
+        where_to_find: A bank statement or the bank's app.
+        example: MILLER
+        who_to_ask: Ask the bank.
+        source_url: *form
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [59.80, 62.88, 34.31, 2.27]
+
+      - key: business-name
+        label: Business Name
+        meaning: The name of the business that owns the account.
+        options:
+          - label: It is a business account
+            text: Enter the business name as the bank has it.
+          - label: It is a personal account
+            text: This doesn't apply, so leave it blank.
+        why_asked: The bank checks that it matches the account.
+        where_to_find: A bank statement or the bank's app.
+        who_to_ask: Call the USCIS Contact Center at 1-800-375-5283.
+        source_url: *form
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [16.67, 65.91, 77.45, 2.27]
+
+  - key: account
+    title: Bank Account Information
+    fields:
+      - key: account-type
+        label: Checking Account or Savings Account
+        meaning: The type of bank account.
+        options:
+          - label: Checking Account
+            text: >-
+              Choose this for an everyday account, the kind that can have
+              checks.
+          - label: Savings Account
+            text: Choose this for an account used for saving.
+        note: >-
+          Some savings accounts don't allow this kind of payment, so check with
+          the bank first.
+        why_asked: >-
+          USCIS needs it to process the payment. It may reject the package if no
+          box is selected.
+        where_to_find: A bank statement or the bank's app.
+        who_to_ask: Ask the bank.
+        source_url: *pay
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [5.60, 72.70, 31.00, 2.40]
+
+      - key: payment-amount
+        label: Authorized Payment Amount
+        meaning: The exact fee for the form you are filing, in whole dollars.
+        options:
+          - label: You are filing more than one form
+            text: Pay for each form separately, with its own G-1650.
+          - label: You want to split one fee between accounts
+            text: >-
+              Complete one G-1650 for each account. Together, they must add up
+              to the exact fee. Don't mix bank account and card payments.
+        note: >-
+          000 isn't a real amount, because fees are different for each form and
+          can change. Keep enough money in the account until the payment goes
+          through, and check the daily limit. USCIS may reject the application
+          if the payment fails.
+        why_asked: >-
+          The amount must be exact. USCIS can reject an application with the
+          wrong fee.
+        where_to_find: >-
+          Use the Fee Calculator at uscis.gov/feecalculator, or Form G-1055.
+          Check it on the day you mail the application.
+        example: "000"
+        who_to_ask: Call the USCIS Contact Center at 1-800-375-5283.
+        source_url: *pay
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [73.82, 72.73, 12.45, 2.27]
+
+      - key: routing-number
+        label: Routing Number
+        meaning: The 9-digit number that identifies the bank.
+        note: >-
+          The account must be with a U.S. bank. Some banks have a different
+          routing number for wire transfers, so use the one for ACH or direct
+          deposit.
+        why_asked: It tells USCIS which bank to contact.
+        where_to_find: >-
+          The bank's app or website. On a check, it is usually the first number
+          at the bottom left.
+        example: "000000000"
+        who_to_ask: Ask the bank.
+        source_url: *pay
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [17.65, 75.76, 26.47, 2.27]
+
+      - key: account-number
+        label: Account Number
+        meaning: >-
+          The number of the account the fee will come from. This isn't the
+          number on a debit card.
+        note: >-
+          Check every digit. A wrong number can make the payment fail. Enter it
+          only on the official form, and keep any copy somewhere safe.
+        why_asked: It tells the bank which account to use.
+        where_to_find: The bank's app, a statement or a check.
+        example: "000000000000"
+        who_to_ask: Ask the bank.
+        source_url: *form
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [58.82, 75.76, 35.29, 2.27]
+
+      - key: bank-name
+        label: Bank Name
+        meaning: The name of the bank or credit union.
+        note: >-
+          Some accounts, mostly business ones, block this kind of payment. If
+          yours does, ask the bank to allow USCIS. The code numbers the bank
+          needs are at the top of this form.
+        why_asked: It identifies where the account is.
+        where_to_find: A bank statement or the bank's app.
+        example: EXAMPLE BANK
+        who_to_ask: Ask the bank.
+        source_url: *pay
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [17.65, 78.79, 76.47, 2.27]
+
+  - key: signature
+    title: Authorization and Signature
+    fields:
+      - key: holder-signature
+        label: Account Holder's Signature
+        meaning: The account owner signs here by hand, in black ink.
+        note: >-
+          This must be the account owner's signature, even if the application is
+          for someone else. The fee isn't refundable, whatever USCIS decides.
+          When you finish, put this form on top of your application.
+        why_asked: >-
+          The account owner gives permission to take the money from the account.
+        where_to_find: Print the form first, then sign it.
+        who_to_ask: Call the USCIS Contact Center at 1-800-375-5283.
+        source_url: *form
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [5.88, 87.12, 88.24, 2.27]

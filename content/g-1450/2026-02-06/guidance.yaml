@@ -1,0 +1,309 @@
+code: g-1450
+title: Authorization for Credit Card Transactions
+edition_date: 2026-02-06
+sections:
+  - key: applicant
+    title: Applicant's/Petitioner's/Requester's Information
+    fields:
+      - key: applicant-given-name
+        label: Applicant's/Petitioner's/Requester's Given Name (First Name)
+        meaning: >-
+          The first name of the person the application is for. If an employer or
+          relative is filing for someone, use the name of the person who is
+          filing.
+        note: >-
+          Use this form only when you mail your application. If you file online,
+          you pay online instead. USCIS generally doesn't accept checks or money
+          orders by mail anymore.
+        why_asked: It tells USCIS which application this belongs to.
+        where_to_find: Copy it from the application you are sending.
+        example: JOHN
+        who_to_ask: >-
+          Ask the person helping you with the application, or call the USCIS
+          Contact Center at 1-800-375-5283.
+        source_url: &fees https://www.uscis.gov/forms/filing-fees
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [6.67, 55.93, 26.47, 1.89]
+
+      - key: applicant-middle-name
+        label: Applicant's/Petitioner's/Requester's Middle Name (if any)
+        meaning: >-
+          The middle name of the same person. If there isn't one, leave this
+          blank.
+        why_asked: It tells USCIS which application this belongs to.
+        where_to_find: Copy it from the application you are sending.
+        example: SMITH
+        who_to_ask: >-
+          Ask the person helping you with the application, or call the USCIS
+          Contact Center at 1-800-375-5283.
+        source_url: &form https://www.uscis.gov/g-1450
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [35.29, 55.93, 23.53, 1.89]
+
+      - key: applicant-family-name
+        label: Applicant's/Petitioner's/Requester's Family Name (Last Name)
+        meaning: The last name of the same person.
+        why_asked: It tells USCIS which application this belongs to.
+        where_to_find: Copy it from the application you are sending.
+        example: DOE
+        who_to_ask: >-
+          Ask the person helping you with the application, or call the USCIS
+          Contact Center at 1-800-375-5283.
+        source_url: *form
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [60.78, 56.06, 33.33, 1.89]
+
+  - key: billing
+    title: Credit Card Billing Information
+    fields:
+      - key: holder-given-name
+        label: Credit Card Holder's Given Name (First Name)
+        meaning: >-
+          The first name of the person who owns the card, as it is printed on
+          the card.
+        note: >-
+          The card can belong to someone else, such as a parent or friend. That
+          person fills in their details and signs. In this example, JANE MILLER
+          is paying for JOHN SMITH DOE.
+        why_asked: The bank checks that it matches the card.
+        where_to_find: The front or back of the card.
+        example: JANE
+        who_to_ask: Ask the bank that issued the card.
+        source_url: *form
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [6.57, 62.00, 26.47, 1.89]
+
+      - key: holder-middle-name
+        label: Credit Card Holder's Middle Name (if any)
+        meaning: >-
+          The card owner's middle name, if it is printed on the card. If it
+          isn't, leave this blank.
+        why_asked: The bank checks that it matches the card.
+        where_to_find: The front or back of the card.
+        who_to_ask: Ask the bank that issued the card.
+        source_url: *form
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [35.29, 62.00, 23.53, 1.89]
+
+      - key: holder-family-name
+        label: Credit Card Holder's Family Name (Last Name)
+        meaning: >-
+          The last name of the person who owns the card, as it is printed on the
+          card.
+        why_asked: The bank checks that it matches the card.
+        where_to_find: The front or back of the card.
+        example: MILLER
+        who_to_ask: Ask the bank that issued the card.
+        source_url: *form
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [60.78, 62.00, 33.33, 1.89]
+
+      - key: billing-street
+        label: Billing Address - Street Number and Name
+        meaning: The street address the bank has for this card.
+        note: This can be different from the address on your application.
+        why_asked: The bank checks that it matches the card.
+        where_to_find: A recent card statement or the bank's app.
+        example: 123 MAIN STREET
+        who_to_ask: Ask the bank that issued the card.
+        source_url: *form
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [6.67, 68.08, 57.84, 1.89]
+
+      - key: billing-unit
+        label: Billing Address - Apt., Ste. or Flr.
+        meaning: >-
+          Whether the billing address has an apartment, suite or floor number.
+        options:
+          - label: The address has a unit number
+            text: Select the matching box and enter the number.
+          - label: The address has no unit number
+            text: Leave this blank.
+        why_asked: The bank checks that it matches the card.
+        where_to_find: A recent card statement or the bank's app.
+        who_to_ask: Ask the bank that issued the card.
+        source_url: *form
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [66.00, 66.40, 28.00, 3.90]
+
+      - key: billing-city
+        label: Billing Address - City or Town
+        meaning: The city or town of the billing address.
+        why_asked: The bank checks that it matches the card.
+        where_to_find: A recent card statement or the bank's app.
+        example: SPRINGFIELD
+        who_to_ask: Ask the bank that issued the card.
+        source_url: *form
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [6.67, 72.24, 57.84, 1.77]
+
+      - key: billing-state
+        label: Billing Address - State
+        meaning: The two-letter code for the state of the billing address.
+        why_asked: The bank checks that it matches the card.
+        where_to_find: Pick it from the list on the form.
+        example: IL
+        who_to_ask: Ask the bank that issued the card.
+        source_url: *form
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [66.99, 72.24, 8.82, 1.77]
+
+      - key: billing-zip
+        label: Billing Address - ZIP Code
+        meaning: The ZIP Code of the billing address.
+        why_asked: The bank checks that it matches the card.
+        where_to_find: A recent card statement or the bank's app.
+        example: "62701"
+        who_to_ask: Ask the bank that issued the card.
+        source_url: *form
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [77.45, 72.24, 15.67, 1.77]
+
+      - key: holder-signature
+        label: Credit Card Holder's Signature
+        meaning: The card owner signs here by hand, in black ink.
+        note: >-
+          This must be the card owner's signature, even if the application is
+          for someone else. The form says a payment can't be processed without
+          it. The fee isn't refundable, whatever USCIS decides.
+        why_asked: The card owner gives permission for the charge.
+        where_to_find: Print the form first, then sign it.
+        who_to_ask: Call the USCIS Contact Center at 1-800-375-5283.
+        source_url: *form
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [27.55, 77.53, 65.93, 2.27]
+
+      - key: holder-phone
+        label: Credit Card Holder's Daytime Telephone Number
+        meaning: A phone number where the card owner can be reached during the day.
+        why_asked: There may be a question about the payment.
+        where_to_find: Ask the card owner.
+        example: 217-555-0100
+        who_to_ask: Call the USCIS Contact Center at 1-800-375-5283.
+        source_url: *form
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [6.58, 82.07, 35.29, 1.77]
+
+      - key: holder-email
+        label: Credit Card Holder's Email Address
+        meaning: The card owner's email address.
+        why_asked: There may be a question about the payment.
+        where_to_find: Ask the card owner.
+        example: jane.miller@example.com
+        who_to_ask: Call the USCIS Contact Center at 1-800-375-5283.
+        source_url: *form
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [43.88, 82.07, 50.00, 1.77]
+
+  - key: card
+    title: Credit Card Information
+    fields:
+      - key: card-number
+        label: Credit Card Number
+        meaning: >-
+          The full number on the card. Credit, debit and prepaid cards are
+          allowed.
+        note: >-
+          The card must be from a U.S. bank. Cards from foreign banks and gift
+          cards aren't accepted. Enter your card number only on the official
+          form, and keep any copy somewhere safe.
+        why_asked: It is used to charge the fee.
+        where_to_find: The front or back of the card.
+        example: "0000 0000 0000 0000"
+        who_to_ask: Ask the bank that issued the card.
+        source_url: &pay https://www.uscis.gov/pay-with-a-credit-card
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [6.60, 88.26, 27.77, 1.89]
+
+      - key: card-type
+        label: Credit Card Type
+        meaning: The company whose logo is on the card.
+        options:
+          - label: Visa, MasterCard, American Express or Discover
+            text: Select the one that matches the card.
+          - label: The card has a different logo
+            text: USCIS doesn't accept it, so use another card.
+        note: >-
+          This applies to debit and prepaid cards too. Choose the logo, not the
+          name of the bank.
+        why_asked: It tells USCIS how to process the payment.
+        where_to_find: The logo on the front or back of the card.
+        who_to_ask: Ask the bank that issued the card.
+        source_url: *pay
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [35.80, 86.30, 30.40, 8.60]
+
+      - key: card-expiration
+        label: Credit Card Expiration Date (mm/yyyy)
+        meaning: The month and year the card expires. Use four digits for the year.
+        note: >-
+          It can take time for USCIS to open the package, so use a card that
+          won't expire soon.
+        why_asked: An expired card will be declined.
+        where_to_find: The front or back of the card.
+        example: 12/2030
+        who_to_ask: Ask the bank that issued the card.
+        source_url: *form
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [14.41, 93.01, 10.78, 1.89]
+
+      - key: card-cvv
+        label: CVV Code
+        meaning: The short security code on the card.
+        why_asked: It helps show that the person paying has the card.
+        where_to_find: >-
+          Usually 3 digits on the back. On American Express, it is usually 4
+          digits on the front.
+        example: "000"
+        who_to_ask: Ask the bank that issued the card.
+        source_url: *form
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [26.47, 93.00, 7.84, 1.89]
+
+      - key: payment-amount
+        label: Authorized Payment Amount
+        meaning: The exact fee for the form you are filing, in whole dollars.
+        options:
+          - label: You are filing more than one form
+            text: >-
+              USCIS recommends a separate payment for each one, so use a
+              separate G-1450 for each.
+          - label: You want to split one fee between cards
+            text: >-
+              Complete one G-1450 for each card. Together, they must add up to
+              the exact fee. Don't mix card and bank account payments.
+        note: >-
+          000 isn't a real amount, because fees are different for each form and
+          can change. Check the card's limit too. If the card is declined, USCIS
+          won't try again and may reject the application. When you finish, put
+          this form on top of your application.
+        why_asked: >-
+          The amount must be exact. USCIS can reject an application with the
+          wrong fee.
+        where_to_find: >-
+          Use the Fee Calculator at uscis.gov/feecalculator, or Form G-1055.
+          Check it on the day you mail the application.
+        example: "000"
+        who_to_ask: Call the USCIS Contact Center at 1-800-375-5283.
+        source_url: *pay
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [69.91, 88.26, 7.74, 1.89]

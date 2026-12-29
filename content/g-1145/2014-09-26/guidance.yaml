@@ -1,0 +1,92 @@
+code: g-1145
+title: e-Notification of Application/Petition Acceptance
+edition_date: 2014-09-26
+sections:
+  - key: e-notification
+    title: e-Notification Request
+    fields:
+      - key: last-name
+        label: Applicant/Petitioner Full Last Name
+        meaning: The last name of the person who is filing the application.
+        note: >-
+          This form is optional. It is only for forms mailed to
+          a USCIS Lockbox. If you file online, you don't need it.
+        why_asked: It tells USCIS which application this belongs to.
+        where_to_find: Copy it from the application you are sending.
+        example: DOE
+        who_to_ask: >-
+          Ask the person helping you with the application, or call the USCIS
+          Contact Center at 1-800-375-5283.
+        source_url: &form https://www.uscis.gov/g-1145
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [6.11, 82.94, 28.43, 1.91]
+
+      - key: first-name
+        label: Applicant/Petitioner Full First Name
+        meaning: The first name of the person who is filing the application.
+        why_asked: It tells USCIS which application this belongs to.
+        where_to_find: Copy it from the application you are sending.
+        example: JOHN
+        who_to_ask: >-
+          Ask the person helping you with the application, or call the USCIS
+          Contact Center at 1-800-375-5283.
+        source_url: *form
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [35.63, 82.94, 28.43, 1.91]
+
+      - key: middle-name
+        label: Applicant/Petitioner Full Middle Name
+        meaning: >-
+          The middle name of the person who is filing. If there isn't one, leave
+          this blank.
+        why_asked: It tells USCIS which application this belongs to.
+        where_to_find: Copy it from the application you are sending.
+        example: SMITH
+        who_to_ask: >-
+          Ask the person helping you with the application, or call the USCIS
+          Contact Center at 1-800-375-5283.
+        source_url: *form
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [65.69, 83.19, 28.10, 1.91]
+
+      - key: email
+        label: Email Address
+        meaning: The email address where you want to get the message.
+        note: >-
+          USCIS sends the message within 24 hours after it accepts your
+          application, not when the package arrives. The message has your
+          receipt number but not your name. Be careful with any message that
+          asks for personal details or money.
+        why_asked: >-
+          USCIS sends your receipt number here after it accepts your
+          application.
+        where_to_find: >-
+          Use an address you check often. Write it clearly, because USCIS can't
+          send the message again.
+        example: john.doe@example.com
+        who_to_ask: Call the USCIS Contact Center at 1-800-375-5283.
+        source_url: *form
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [6.11, 87.15, 48.66, 1.91]
+
+      - key: mobile-phone
+        label: Mobile Phone Number (Text Message)
+        meaning: The mobile number where you want to get a text message.
+        note: >-
+          The form says people overseas only get an email. When you finish, clip
+          this form to the front of your application. The message isn't proof of
+          filing. USCIS also mails a receipt notice (Form I-797C), so keep that.
+        why_asked: >-
+          USCIS texts your receipt number here after it accepts your
+          application.
+        where_to_find: Use a U.S. mobile number that can get texts.
+        example: 217-555-0123
+        who_to_ask: Call the USCIS Contact Center at 1-800-375-5283.
+        source_url: *form
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [56.43, 87.15, 37.42, 1.91]

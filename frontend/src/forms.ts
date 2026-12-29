@@ -3,6 +3,7 @@ export type FormInfo = {
   title: string
   usedFor: string
   filedBy: string
+  group: 'main' | 'extra'
   ready: boolean
 }
 
@@ -12,6 +13,7 @@ export const forms: FormInfo[] = [
     title: 'Application for Employment Authorization',
     usedFor: 'For OPT and the STEM OPT extension',
     filedBy: 'Filed by you, the student',
+    group: 'main',
     ready: true,
   },
   {
@@ -19,6 +21,31 @@ export const forms: FormInfo[] = [
     title: 'Petition for a Nonimmigrant Worker',
     usedFor: 'For H-1B',
     filedBy: 'Filed by your employer',
+    group: 'main',
+    ready: true,
+  },
+  {
+    code: 'g-1145',
+    title: 'e-Notification of Application/Petition Acceptance',
+    usedFor: 'Get a text or email when USCIS accepts your form',
+    filedBy: 'Optional, for forms sent by mail',
+    group: 'extra',
+    ready: true,
+  },
+  {
+    code: 'g-1450',
+    title: 'Authorization for Credit Card Transactions',
+    usedFor: 'Pay the filing fee with a card',
+    filedBy: 'For forms sent by mail',
+    group: 'extra',
+    ready: true,
+  },
+  {
+    code: 'g-1650',
+    title: 'Authorization for ACH Transactions',
+    usedFor: 'Pay the filing fee from a U.S. bank account',
+    filedBy: 'For forms sent by mail',
+    group: 'extra',
     ready: true,
   },
 ]

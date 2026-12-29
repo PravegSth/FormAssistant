@@ -57,9 +57,21 @@ export function Home() {
         <section className="home-section" id="forms">
           <h2>Choose your form</h2>
           <div className="cards">
-            {forms.map((form) => (
-              <FormCard key={form.code} form={form} />
-            ))}
+            {forms
+              .filter((form) => form.group === 'main')
+              .map((form) => (
+                <FormCard key={form.code} form={form} />
+              ))}
+          </div>
+
+          <h2 className="extras-title">Helpful extras</h2>
+          <p>Small forms you may need when you file by mail.</p>
+          <div className="cards">
+            {forms
+              .filter((form) => form.group === 'extra')
+              .map((form) => (
+                <FormCard key={form.code} form={form} />
+              ))}
           </div>
         </section>
 
