@@ -1,0 +1,2606 @@
+code: i-140
+title: Immigrant Petition for Alien Workers
+edition_date: 2024-06-07
+sections:
+  - key: attorney
+    title: To Be Completed by an Attorney or Accredited Representative
+    fields:
+      - key: attorney-box
+        label: For an Attorney or Accredited Representative
+        meaning: >-
+          Information about the attorney, if there is one. The attorney
+          completes this box.
+        options:
+          - label: An attorney or accredited representative is helping
+            text: They complete this box and attach Form G-28.
+          - label: Nobody is representing the petitioner
+            text: Leave this box blank.
+        note: >-
+          Form I-140 is one step toward an employment-based green card. Approval
+          doesn't give the worker a green card or permission to work. Those need
+          separate applications.
+        why_asked: It tells USCIS who represents the petitioner.
+        where_to_find: The attorney has this information.
+        who_to_ask: Ask an immigration attorney.
+        source_url: &instructions https://www.uscis.gov/sites/default/files/document/forms/i-140instr.pdf
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [25.60, 31.10, 68.60, 6.80]
+
+  - key: part-1
+    title: Part 1. Information About the Person or Organization Filing This Petition
+    fields:
+      - key: petitioner-family-name
+        item_number: "1.a."
+        label: Family Name (Last Name)
+        meaning: >-
+          The last name of the person filing. Use items 1.a. to 1.c. only if a
+          person is filing, not a company.
+        options:
+          - label: A company or organization is filing
+            text: Enter "N/A" here and complete item 2.
+          - label: You are filing for yourself
+            text: >-
+              Enter your own last name. This is possible only for extraordinary
+              ability or a National Interest Waiver.
+        why_asked: It shows who is filing the petition.
+        where_to_find: Passport or other government ID.
+        example: N/A
+        who_to_ask: Ask an immigration attorney.
+        source_url: &categories https://www.uscis.gov/working-in-the-united-states/permanent-workers
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [19.61, 50.00, 28.43, 2.27]
+
+      - key: petitioner-given-name
+        item_number: "1.b."
+        label: Given Name (First Name)
+        meaning: >-
+          The first name of the person filing. If a company is filing, enter
+          "N/A".
+        why_asked: It shows who is filing the petition.
+        where_to_find: Passport or other government ID.
+        example: N/A
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [19.61, 53.03, 28.43, 2.27]
+
+      - key: petitioner-middle-name
+        item_number: "1.c."
+        label: Middle Name
+        meaning: >-
+          The middle name of the person filing. If a company is filing, or the
+          person has no middle name, enter "N/A".
+        why_asked: It shows who is filing the petition.
+        where_to_find: Passport or other government ID.
+        example: N/A
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [19.61, 56.06, 28.43, 2.27]
+
+      - key: company-name
+        item_number: "2."
+        label: Company or Organization Name
+        meaning: >-
+          The full legal name of the company or organization filing. If a person
+          is filing instead, enter "N/A".
+        note: >-
+          If there is a labor certification, the name should match the
+          employer's name on it. If the company has changed its name or was
+          sold, ask an immigration attorney.
+        why_asked: It shows who is filing the petition.
+        where_to_find: >-
+          Business registration papers, tax returns or the IRS letter with the
+          EIN.
+        example: EXAMPLE SOFTWARE INC.
+        who_to_ask: Ask the company's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [9.80, 60.85, 38.24, 2.03]
+
+      - key: petitioner-in-care-of
+        item_number: "3.a."
+        label: In Care Of Name
+        meaning: >-
+          A person or department that should receive the mail for the
+          petitioner. If there isn't one, enter "N/A".
+        why_asked: USCIS sends its notices to this address.
+        where_to_find: Ask who handles immigration mail at the company.
+        example: JANE MILLER
+        who_to_ask: Ask the company's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [9.80, 68.94, 38.25, 2.27]
+
+      - key: petitioner-street
+        item_number: "3.b."
+        label: Street Number and Name
+        meaning: The street address where the petitioner gets mail.
+        why_asked: USCIS sends its notices to this address.
+        where_to_find: >-
+          The company's official records. If you are filing for yourself, use
+          your own address.
+        example: 500 MARKET STREET
+        who_to_ask: Ask the company's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [19.61, 71.97, 28.43, 2.27]
+
+      - key: petitioner-unit
+        item_number: "3.c."
+        label: Apt. Ste. Flr.
+        meaning: >-
+          The apartment, suite or floor number. Select one box and enter the
+          number. If there isn't one, enter "N/A".
+        why_asked: USCIS sends its notices to this address.
+        where_to_find: >-
+          The company's official records. If you are filing for yourself, use
+          your own address.
+        who_to_ask: Ask the company's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [9.30, 74.80, 39.00, 2.70]
+
+      - key: petitioner-city
+        item_number: "3.d."
+        label: City or Town
+        meaning: The city of that address.
+        why_asked: USCIS sends its notices to this address.
+        where_to_find: >-
+          The company's official records. If you are filing for yourself, use
+          your own address.
+        example: SPRINGFIELD
+        who_to_ask: Ask the company's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [19.61, 78.03, 28.43, 2.27]
+
+      - key: petitioner-state
+        item_number: "3.e."
+        label: State
+        meaning: The two-letter code for the state.
+        why_asked: USCIS sends its notices to this address.
+        where_to_find: >-
+          The company's official records. If you are filing for yourself, use
+          your own address.
+        example: IL
+        who_to_ask: Ask the company's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [13.73, 81.06, 5.88, 2.27]
+
+      - key: petitioner-zip
+        item_number: "3.f."
+        label: ZIP Code
+        meaning: The ZIP Code of that address.
+        why_asked: USCIS sends its notices to this address.
+        where_to_find: >-
+          The company's official records. If you are filing for yourself, use
+          your own address.
+        example: "62701"
+        who_to_ask: Ask the company's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [31.37, 81.06, 16.67, 2.27]
+
+      - key: petitioner-province
+        item_number: "3.g."
+        label: Province
+        meaning: >-
+          Only for addresses outside the United States. For a U.S. address,
+          enter "N/A".
+        why_asked: USCIS sends its notices to this address.
+        where_to_find: >-
+          The company's official records. If you are filing for yourself, use
+          your own address.
+        example: N/A
+        who_to_ask: Ask the company's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [18.63, 84.09, 29.41, 2.27]
+
+      - key: petitioner-postal-code
+        item_number: "3.h."
+        label: Postal Code
+        meaning: >-
+          Only for addresses outside the United States. For a U.S. address,
+          enter "N/A".
+        why_asked: USCIS sends its notices to this address.
+        where_to_find: >-
+          The company's official records. If you are filing for yourself, use
+          your own address.
+        example: N/A
+        who_to_ask: Ask the company's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [18.63, 87.12, 29.41, 2.27]
+
+      - key: petitioner-country
+        item_number: "3.i."
+        label: Country
+        meaning: The country of that address.
+        why_asked: USCIS sends its notices to this address.
+        where_to_find: >-
+          The company's official records. If you are filing for yourself, use
+          your own address.
+        example: UNITED STATES
+        who_to_ask: Ask the company's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [9.80, 91.91, 38.24, 2.03]
+
+      - key: petitioner-ein
+        item_number: "4."
+        label: IRS Employer Identification Number (EIN)
+        meaning: The employer's 9-digit tax number from the IRS.
+        note: >-
+          An employer must enter an EIN here or a Social Security number in item
+          7, or USCIS will reject the petition. If you are filing for yourself
+          and don't have an EIN, enter "N/A".
+        why_asked: It identifies the employer.
+        where_to_find: The IRS letter with the EIN, or the company's tax returns.
+        example: "123456789"
+        who_to_ask: Ask the company's accountant or finance team.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [73.03, 44.94, 21.08, 2.03]
+
+      - key: petitioner-nonprofit
+        item_number: "5."
+        label: >-
+          Are you a nonprofit organized as tax exempt or a governmental research
+          organization?
+        meaning: >-
+          Whether the petitioner is one of these organizations. They don't pay
+          the Asylum Program Fee, which is charged on top of the filing fee.
+        options:
+          - label: "Yes"
+            text: >-
+              Choose this for a nonprofit school or university, a 501(c)(3)
+              organization or a government research organization. Include proof.
+          - label: "No"
+            text: >-
+              Choose this for other employers, or if you are filing for
+              yourself.
+        note: >-
+          Don't skip this item or item 6. USCIS says it will reject a petition
+          without these answers.
+        why_asked: >-
+          It helps USCIS decide how much of the Asylum Program Fee the
+          petitioner pays.
+        where_to_find: The IRS letter about the organization's tax-exempt status.
+        who_to_ask: Ask the company's accountant or finance team.
+        source_url: &form_page https://www.uscis.gov/i-140
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [51.80, 47.60, 42.60, 4.60]
+
+      - key: petitioner-small-employer
+        item_number: "6."
+        label: >-
+          Do you currently employ a total of 25 or fewer full-time equivalent
+          employees in the United States?
+        meaning: >-
+          Whether the petitioner has 25 or fewer full-time equivalent employees
+          in the United States. Small employers pay a lower Asylum Program Fee.
+        options:
+          - label: "Yes"
+            text: >-
+              Choose this for 25 or fewer. USCIS also tells people filing for
+              themselves to choose this.
+          - label: "No"
+            text: Choose this for more than 25.
+        note: >-
+          "Full-time equivalent" means part-time jobs are added together to make
+          full-time ones. Count affiliates and subsidiaries, which are related
+          companies.
+        why_asked: >-
+          It helps USCIS decide how much of the Asylum Program Fee the
+          petitioner pays.
+        where_to_find: Payroll records or the latest IRS Form 941.
+        who_to_ask: Ask the company's accountant or finance team.
+        source_url: *form_page
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [51.80, 52.90, 42.60, 7.60]
+
+      - key: petitioner-ssn
+        item_number: "7."
+        label: U.S. Social Security Number (SSN) (if any)
+        meaning: >-
+          The Social Security number of the person filing. If a company is
+          filing, enter "N/A".
+        why_asked: It shows who is filing the petition.
+        where_to_find: The person's Social Security card.
+        example: N/A
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [73.03, 63.12, 21.08, 2.03]
+
+      - key: petitioner-online-account
+        item_number: "8."
+        label: USCIS Online Account Number (if any)
+        meaning: >-
+          The petitioner's USCIS online account number. If there isn't one,
+          enter "N/A".
+        note: >-
+          The petitioner has one only if they filed a form before that has a
+          receipt number starting with IOE. It isn't the same as an A-Number.
+        why_asked: It helps USCIS connect the petition to an existing account.
+        where_to_find: >-
+          The petitioner's online account profile, or the Account Access Notice
+          from USCIS.
+        example: N/A
+        who_to_ask: Ask the company's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [65.69, 67.54, 28.43, 2.15]
+
+  - key: part-2
+    title: Part 2. Petition Type
+    fields:
+      - key: petition-type
+        item_number: "1.a. - 1.e."
+        label: This petition is being filed for (select only one box)
+        meaning: >-
+          The green card category for this petition. Select only one box from
+          1.a. to 1.h. Items 1.f. to 1.h. are on the next page.
+        options:
+          - label: 1.a. Extraordinary ability
+            text: >-
+              For people at the very top of their field, with national or
+              international recognition. No job offer is needed.
+          - label: 1.b. Outstanding professor or researcher
+            text: >-
+              For people known internationally for their academic work, with at
+              least three years of teaching or research.
+          - label: 1.c. Multinational executive or manager
+            text: >-
+              For executives and managers who worked for the same company, or a
+              related one, outside the United States.
+          - label: 1.d. Advanced degree or exceptional ability
+            text: >-
+              For jobs that need a master's degree or higher, or a bachelor's
+              degree plus five years of progressive experience. It is also for
+              people with exceptional ability.
+          - label: 1.e. Professional
+            text: For jobs that need at least a bachelor's degree.
+        note: >-
+          This is one of the most important choices on the form. The wrong box
+          can lead to a denial. Ask an immigration attorney which category fits.
+        why_asked: Each category has its own requirements and evidence.
+        where_to_find: >-
+          The job's requirements on the labor certification, and the worker's
+          degrees and experience.
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [51.80, 74.70, 42.60, 19.20]
+
+      - key: petition-type-more
+        item_number: "1.f. - 1.h."
+        label: This petition is being filed for (continued)
+        meaning: >-
+          More green card categories. If you already selected a box on page 1,
+          don't select one here.
+        options:
+          - label: 1.f. Skilled worker
+            text: For jobs that need at least two years of training or experience.
+          - label: 1.g. Any other worker
+            text: For jobs that need less than two years of training or experience.
+          - label: 1.h. National Interest Waiver (NIW)
+            text: >-
+              For people with an advanced degree or exceptional ability who ask
+              USCIS to waive the job offer because their work benefits the
+              United States. You can file this for yourself.
+        note: >-
+          Items 1.d. to 1.g. usually need a labor certification. That is the
+          U.S. Department of Labor's approval showing that no qualified U.S.
+          worker is available for the job.
+        why_asked: Each category has its own requirements and evidence.
+        where_to_find: >-
+          The job's requirements on the labor certification, and the worker's
+          degrees and experience.
+        who_to_ask: Ask an immigration attorney.
+        source_url: *categories
+        last_reviewed: 2026-12-29
+        page: 2
+        box: [5.60, 9.60, 42.80, 12.30]
+
+      - key: amend-petition
+        item_number: "2.a."
+        label: To amend a previously filed petition
+        meaning: Whether this petition changes one that was already filed.
+        options:
+          - label: This petition changes an earlier one
+            text: Select this box and enter the receipt number below.
+          - label: This is a new petition
+            text: Don't select this box.
+        why_asked: It lets USCIS match this petition to the earlier one.
+        where_to_find: The receipt notice (Form I-797) for the earlier petition.
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 2
+        box: [5.60, 24.70, 42.80, 2.10]
+
+      - key: previous-receipt
+        item_number: "2.a."
+        label: Previous Petition Receipt Number
+        meaning: >-
+          The receipt number of the petition being changed. If this is a new
+          petition, enter "N/A".
+        note: "A receipt number has 13 characters: 3 letters and 10 numbers."
+        why_asked: It lets USCIS find the earlier petition.
+        where_to_find: The receipt notice (Form I-797) for the earlier petition.
+        example: N/A
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 2
+        box: [15.69, 28.90, 30.78, 2.16]
+
+      - key: schedule-a
+        item_number: "2.b."
+        label: For the Schedule A, Group I or II designation
+        meaning: >-
+          Whether the job is on Schedule A. That is the Department of Labor's
+          short list of jobs that already have too few U.S. workers, such as
+          nurses and physical therapists.
+        options:
+          - label: The job is on Schedule A
+            text: Select this box.
+          - label: The job isn't on Schedule A
+            text: Don't select this box. This is the case for most jobs.
+        why_asked: >-
+          These jobs don't need an individual labor certification from the
+          Department of Labor.
+        where_to_find: The Department of Labor's rules for Schedule A.
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 2
+        box: [5.60, 31.40, 42.80, 2.60]
+
+  - key: part-3
+    title: Part 3. Information About the Person for Whom You Are Filing
+    fields:
+      - key: worker-family-name
+        item_number: "1.a."
+        label: Family Name (Last Name)
+        meaning: The worker's last name, as it is on the passport.
+        note: >-
+          If you are filing for yourself, you are the worker. Enter your own
+          information in this part.
+        why_asked: It identifies the worker.
+        where_to_find: The worker's passport.
+        example: DOE
+        who_to_ask: Ask the worker.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 2
+        box: [19.61, 39.39, 28.43, 2.27]
+
+      - key: worker-given-name
+        item_number: "1.b."
+        label: Given Name (First Name)
+        meaning: The worker's first name, as it is on the passport.
+        why_asked: It identifies the worker.
+        where_to_find: The worker's passport.
+        example: JOHN
+        who_to_ask: Ask the worker.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 2
+        box: [19.61, 42.42, 28.43, 2.27]
+
+      - key: worker-middle-name
+        item_number: "1.c."
+        label: Middle Name
+        meaning: The worker's middle name. If there isn't one, enter "N/A".
+        why_asked: It identifies the worker.
+        where_to_find: The worker's passport.
+        example: SMITH
+        who_to_ask: Ask the worker.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 2
+        box: [19.61, 45.45, 28.43, 2.27]
+
+      - key: worker-in-care-of
+        item_number: "2.a."
+        label: In Care Of Name
+        meaning: >-
+          Someone else who receives mail for the worker at this address. If
+          there isn't anyone, enter "N/A".
+        why_asked: It shows where the worker gets mail.
+        where_to_find: The worker's lease or a recent bill.
+        example: N/A
+        who_to_ask: Ask the worker.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 2
+        box: [9.80, 53.79, 38.25, 2.27]
+
+      - key: worker-street
+        item_number: "2.b."
+        label: Street Number and Name
+        meaning: The street address where the worker gets mail.
+        note: The worker can live in the United States or in another country.
+        why_asked: It shows where the worker gets mail.
+        where_to_find: The worker's lease or a recent bill.
+        example: 123 MAIN STREET
+        who_to_ask: Ask the worker.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 2
+        box: [19.61, 56.82, 28.43, 2.27]
+
+      - key: worker-unit
+        item_number: "2.c."
+        label: Apt. Ste. Flr.
+        meaning: >-
+          The apartment, suite or floor number. Select one box and enter the
+          number. If there isn't one, enter "N/A".
+        why_asked: It shows where the worker gets mail.
+        where_to_find: The worker's lease or a recent bill.
+        who_to_ask: Ask the worker.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 2
+        box: [9.30, 59.65, 39.00, 2.70]
+
+      - key: worker-city
+        item_number: "2.d."
+        label: City or Town
+        meaning: The city of that address.
+        why_asked: It shows where the worker gets mail.
+        where_to_find: The worker's lease or a recent bill.
+        example: SPRINGFIELD
+        who_to_ask: Ask the worker.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 2
+        box: [19.61, 62.88, 28.43, 2.27]
+
+      - key: worker-state
+        item_number: "2.e."
+        label: State
+        meaning: >-
+          The two-letter code for the state. For an address outside the United
+          States, leave it blank.
+        why_asked: It shows where the worker gets mail.
+        where_to_find: The worker's lease or a recent bill.
+        example: IL
+        who_to_ask: Ask the worker.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 2
+        box: [13.73, 65.91, 5.88, 2.27]
+
+      - key: worker-zip
+        item_number: "2.f."
+        label: ZIP Code
+        meaning: >-
+          The ZIP Code of that address. For an address outside the United
+          States, enter "N/A".
+        why_asked: It shows where the worker gets mail.
+        where_to_find: The worker's lease or a recent bill.
+        example: "62701"
+        who_to_ask: Ask the worker.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 2
+        box: [31.37, 65.91, 16.67, 2.27]
+
+      - key: worker-province
+        item_number: "2.g."
+        label: Province
+        meaning: >-
+          Only for addresses outside the United States. For a U.S. address,
+          enter "N/A".
+        why_asked: It shows where the worker gets mail.
+        where_to_find: The worker's lease or a recent bill.
+        example: N/A
+        who_to_ask: Ask the worker.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 2
+        box: [18.63, 68.94, 29.41, 2.27]
+
+      - key: worker-postal-code
+        item_number: "2.h."
+        label: Postal Code
+        meaning: >-
+          Only for addresses outside the United States. For a U.S. address,
+          enter "N/A".
+        why_asked: It shows where the worker gets mail.
+        where_to_find: The worker's lease or a recent bill.
+        example: N/A
+        who_to_ask: Ask the worker.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 2
+        box: [18.63, 71.97, 29.41, 2.27]
+
+      - key: worker-country
+        item_number: "2.i."
+        label: Country
+        meaning: The country of that address.
+        why_asked: It shows where the worker gets mail.
+        where_to_find: The worker's lease or a recent bill.
+        example: UNITED STATES
+        who_to_ask: Ask the worker.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 2
+        box: [9.80, 76.63, 38.24, 2.16]
+
+      - key: birth-date
+        item_number: "3."
+        label: Date of Birth (mm/dd/yyyy)
+        meaning: The worker's date of birth. Enter the month first, then the day.
+        note: USCIS says it will reject a petition without this date.
+        why_asked: It identifies the worker.
+        where_to_find: The worker's passport.
+        example: 01/15/2002
+        who_to_ask: Ask the worker.
+        source_url: *form_page
+        last_reviewed: 2026-12-29
+        page: 2
+        box: [34.31, 83.33, 13.73, 2.27]
+
+      - key: birth-city
+        item_number: "4."
+        label: City/Town/Village of Birth
+        meaning: The city, town or village where the worker was born.
+        why_asked: It identifies the worker.
+        where_to_find: The worker's birth certificate or passport.
+        example: TORONTO
+        who_to_ask: Ask the worker.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 2
+        box: [9.80, 87.99, 38.21, 2.16]
+
+      - key: birth-province
+        item_number: "5."
+        label: State or Province of Birth
+        meaning: >-
+          The state or province where the worker was born. If there isn't one,
+          enter "N/A".
+        why_asked: It identifies the worker.
+        where_to_find: The worker's birth certificate or passport.
+        example: ONTARIO
+        who_to_ask: Ask the worker.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 2
+        box: [9.83, 92.42, 38.21, 2.27]
+
+      - key: birth-country
+        item_number: "6."
+        label: Country of Birth
+        meaning: >-
+          The country where the worker was born. Use the country's current name.
+        why_asked: >-
+          Green card waiting times usually depend on the country of birth, not
+          citizenship.
+        where_to_find: The worker's birth certificate or passport.
+        example: CANADA
+        who_to_ask: Ask the worker.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 2
+        box: [55.88, 8.57, 38.24, 2.03]
+
+      - key: citizenship
+        item_number: "7."
+        label: Country of Citizenship or Nationality
+        meaning: >-
+          The country where the worker is a citizen now. Use the country's
+          current name.
+        note: >-
+          If the worker isn't a citizen of any country, enter "stateless" and
+          explain in Part 11.
+        why_asked: It identifies the worker.
+        where_to_find: The worker's passport.
+        example: CANADA
+        who_to_ask: Ask the worker.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 2
+        box: [55.88, 13.12, 38.24, 2.03]
+
+      - key: a-number
+        item_number: "8."
+        label: Alien Registration Number (A-Number) (if any)
+        meaning: >-
+          A number that identifies the worker's immigration records. Not
+          everyone has one. If the worker doesn't, enter "N/A".
+        why_asked: It identifies the worker.
+        where_to_find: The "USCIS#" on an EAD, or letters from USCIS.
+        example: "012345678"
+        who_to_ask: Ask the worker.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 2
+        box: [73.06, 17.66, 21.08, 2.03]
+
+      - key: worker-ssn
+        item_number: "9."
+        label: U.S. SSN (if any)
+        meaning: >-
+          The worker's 9-digit Social Security number. If the worker doesn't
+          have one, enter "N/A".
+        why_asked: It identifies the worker.
+        where_to_find: The worker's Social Security card.
+        example: "000123456"
+        who_to_ask: Ask the worker.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 2
+        box: [73.03, 20.45, 21.08, 2.27]
+
+      - key: arrival-date
+        item_number: "10."
+        label: Date of Last Arrival (mm/dd/yyyy)
+        meaning: >-
+          The last date the worker entered the United States. If the worker is
+          outside the United States, enter "N/A".
+        note: Items 10 to 15 are for workers who are in the United States now.
+        why_asked: It shows how the worker last entered the United States.
+        where_to_find: The worker's I-94, at cbp.gov/i94.
+        example: 01/05/2029
+        who_to_ask: Ask the worker.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 2
+        box: [80.39, 32.58, 13.73, 2.27]
+
+      - key: i94-number
+        item_number: "11.a."
+        label: Form I-94 Arrival-Departure Record Number
+        meaning: >-
+          The 11-character number on the worker's most recent I-94. The I-94 is
+          the record of entering the United States. If the worker is outside the
+          United States, enter "N/A".
+        note: >-
+          If USCIS gave the worker a newer I-94, such as one attached to an
+          approval notice, ask an immigration attorney which number to use.
+        why_asked: It shows how the worker last entered the United States.
+        where_to_find: The worker's I-94, at cbp.gov/i94.
+        example: 123456789A1
+        who_to_ask: Ask the worker.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 2
+        box: [67.89, 37.24, 26.23, 2.15]
+
+      - key: i94-expires
+        item_number: "11.b."
+        label: Expiration Date of Authorized Stay Shown on Form I-94 (mm/dd/yyyy)
+        meaning: >-
+          The date the worker's permission to stay ends, as shown on the I-94.
+          If the worker is outside the United States, enter "N/A".
+        note: >-
+          This isn't the visa's expiration date. If the I-94 shows "D/S", which
+          is common for students, enter "D/S".
+        why_asked: It shows how long the worker may stay.
+        where_to_find: The worker's I-94, at cbp.gov/i94.
+        example: 09/30/2030
+        who_to_ask: Ask the worker.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 2
+        box: [80.39, 41.67, 13.73, 2.27]
+
+      - key: i94-status
+        item_number: "11.c."
+        label: Status on Form I-94
+        meaning: >-
+          The status shown on the worker's I-94, such as H-1B or F-1. If the
+          worker is outside the United States, enter "N/A".
+        note: >-
+          If the worker was paroled into the United States, enter "paroled".
+          Parole is permission to enter without a regular visa status.
+        why_asked: It shows how the worker last entered the United States.
+        where_to_find: The worker's I-94, at cbp.gov/i94.
+        example: H-1B
+        who_to_ask: Ask the worker.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 2
+        box: [55.88, 47.84, 38.24, 2.16]
+
+      - key: passport-number
+        item_number: "12."
+        label: Passport Number
+        meaning: >-
+          The number of the passport the worker used to travel to the United
+          States. If the worker is outside the United States, enter "N/A".
+        note: Enter it even if that passport has expired.
+        why_asked: It identifies the document the worker traveled with.
+        where_to_find: The worker's passport.
+        example: AB123456
+        who_to_ask: Ask the worker.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 2
+        box: [55.88, 52.51, 38.24, 2.03]
+
+      - key: travel-document
+        item_number: "13."
+        label: Travel Document Number
+        meaning: >-
+          The number of a travel document used instead of a passport, such as a
+          refugee travel document. If the worker used a passport, enter "N/A".
+        why_asked: It identifies the document the worker traveled with.
+        where_to_find: The travel document.
+        example: N/A
+        who_to_ask: Ask the worker.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 2
+        box: [55.88, 56.82, 38.24, 2.27]
+
+      - key: passport-country
+        item_number: "14."
+        label: Country of Issuance for Passport or Travel Document
+        meaning: >-
+          The country that issued the passport or travel document. If the worker
+          is outside the United States, enter "N/A".
+        why_asked: It identifies the document the worker traveled with.
+        where_to_find: The worker's passport.
+        example: CANADA
+        who_to_ask: Ask the worker.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 2
+        box: [55.96, 61.48, 38.18, 2.15]
+
+      - key: passport-expires
+        item_number: "15."
+        label: Expiration Date for Passport or Travel Document (mm/dd/yyyy)
+        meaning: >-
+          The date the passport or travel document expires. If the worker is
+          outside the United States, enter "N/A".
+        why_asked: It identifies the document the worker traveled with.
+        where_to_find: The worker's passport.
+        example: 06/30/2030
+        who_to_ask: Ask the worker.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 2
+        box: [80.39, 65.91, 13.73, 2.27]
+
+  - key: part-4
+    title: Part 4. Processing Information
+    fields:
+      - key: visa-abroad
+        item_number: "1.a."
+        label: >-
+          Alien will apply for a visa abroad at a U.S. Embassy or U.S. Consulate
+        meaning: >-
+          How the worker plans to get the green card after this petition is
+          approved. Select only one box: 1.a. or 2.a.
+        options:
+          - label: 1.a. Visa abroad
+            text: >-
+              Choose this if the worker will apply at a U.S. embassy or
+              consulate in another country.
+          - label: 2.a. Adjustment of status
+            text: >-
+              Choose this if the worker is in the United States and will apply
+              here with Form I-485. The box is at the bottom of this page.
+        why_asked: It tells USCIS where to send the case after approval.
+        where_to_find: Ask the worker about their plans.
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 2
+        box: [51.80, 76.30, 42.60, 3.70]
+
+      - key: consulate-city
+        item_number: "1.b."
+        label: City or Town
+        meaning: >-
+          The city of the U.S. embassy or consulate. If you selected 2.a., enter
+          "N/A".
+        why_asked: It tells USCIS where to send the case after approval.
+        where_to_find: The list of embassies at usembassy.gov.
+        example: N/A
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 2
+        box: [55.88, 81.93, 38.24, 2.16]
+
+      - key: consulate-country
+        item_number: "1.c."
+        label: Country
+        meaning: >-
+          The country of the U.S. embassy or consulate. If you selected 2.a.,
+          enter "N/A".
+        why_asked: It tells USCIS where to send the case after approval.
+        where_to_find: The list of embassies at usembassy.gov.
+        example: N/A
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 2
+        box: [55.88, 86.48, 38.24, 2.15]
+
+      - key: adjust-status
+        item_number: "2.a."
+        label: Alien is in the United States and will apply for adjustment of status
+        meaning: >-
+          Select this if the worker will apply for the green card from inside
+          the United States. This is called adjustment of status.
+        note: >-
+          Select this or 1.a., not both. Not everyone in the United States can
+          use this option. If the worker ever stayed or worked without
+          permission, ask an immigration attorney.
+        why_asked: It tells USCIS where to send the case after approval.
+        where_to_find: Ask the worker about their plans.
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 2
+        box: [51.80, 89.20, 42.60, 4.70]
+
+      - key: residence-country
+        item_number: "2.b."
+        label: >-
+          Alien's current country of residence, or last country of permanent
+          residence abroad
+        meaning: >-
+          The country where the worker lives now. If the worker is in the United
+          States, enter the last country where they lived permanently.
+        why_asked: It tells USCIS where to send the case after approval.
+        where_to_find: Ask the worker.
+        example: CANADA
+        who_to_ask: Ask the worker.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 3
+        box: [9.80, 12.99, 38.24, 2.16]
+
+      - key: foreign-street
+        item_number: "3.a."
+        label: Foreign Address - Street Number and Name
+        meaning: >-
+          The worker's street address outside the United States. Complete 3.a.
+          to 3.f. only if you entered a U.S. address in Part 3. If you didn't,
+          enter "N/A".
+        why_asked: It gives USCIS the worker's address outside the United States.
+        where_to_find: Ask the worker.
+        example: 25 KING STREET
+        who_to_ask: Ask the worker.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 3
+        box: [19.61, 19.70, 28.43, 2.27]
+
+      - key: foreign-unit
+        item_number: "3.b."
+        label: Foreign Address - Apt. Ste. Flr.
+        meaning: >-
+          The apartment, suite or floor number. Select one box and enter the
+          number. If there isn't one, enter "N/A".
+        why_asked: It gives USCIS the worker's address outside the United States.
+        where_to_find: Ask the worker.
+        who_to_ask: Ask the worker.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 3
+        box: [9.30, 22.53, 39.00, 2.70]
+
+      - key: foreign-city
+        item_number: "3.c."
+        label: Foreign Address - City or Town
+        meaning: The city or town of the foreign address.
+        why_asked: It gives USCIS the worker's address outside the United States.
+        where_to_find: Ask the worker.
+        example: TORONTO
+        who_to_ask: Ask the worker.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 3
+        box: [19.61, 25.76, 28.43, 2.27]
+
+      - key: foreign-province
+        item_number: "3.d."
+        label: Foreign Address - Province
+        meaning: >-
+          The province of the foreign address. If there isn't one, enter "N/A".
+        why_asked: It gives USCIS the worker's address outside the United States.
+        where_to_find: Ask the worker.
+        example: ONTARIO
+        who_to_ask: Ask the worker.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 3
+        box: [18.63, 28.79, 29.41, 2.27]
+
+      - key: foreign-postal-code
+        item_number: "3.e."
+        label: Foreign Address - Postal Code
+        meaning: >-
+          The postal code of the foreign address. If there isn't one, enter
+          "N/A".
+        why_asked: It gives USCIS the worker's address outside the United States.
+        where_to_find: Ask the worker.
+        example: M1M 1M1
+        who_to_ask: Ask the worker.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 3
+        box: [18.63, 31.82, 29.41, 2.27]
+
+      - key: foreign-country
+        item_number: "3.f."
+        label: Foreign Address - Country
+        meaning: The country of the foreign address.
+        why_asked: It gives USCIS the worker's address outside the United States.
+        where_to_find: Ask the worker.
+        example: CANADA
+        who_to_ask: Ask the worker.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 3
+        box: [9.80, 36.48, 38.24, 2.15]
+
+      - key: native-name
+        item_number: "4.a. - 4.c."
+        label: Name in the Person's Native Alphabet
+        meaning: >-
+          The worker's name written in their own alphabet, if that alphabet
+          doesn't use Roman letters (A, B, C).
+        options:
+          - label: The native alphabet uses other letters
+            text: >-
+              Write the name in that alphabet. Examples are Chinese, Arabic,
+              Hindi and Russian.
+          - label: The native alphabet uses Roman letters
+            text: Enter "N/A". Examples are Spanish, French and Vietnamese.
+        why_asked: It helps offices in other countries match the worker's records.
+        where_to_find: The worker's birth certificate or passport.
+        who_to_ask: Ask the worker.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 3
+        box: [5.60, 44.30, 42.80, 9.00]
+
+      - key: native-address
+        item_number: "5.a. - 5.g."
+        label: Mailing Address in the Person's Native Alphabet
+        meaning: >-
+          The worker's foreign address written in their own alphabet. If the
+          alphabet uses Roman letters, enter "N/A".
+        note: >-
+          If the form won't let you type those letters, ask an immigration
+          attorney about writing them by hand in black ink.
+        why_asked: It helps offices in other countries match the worker's records.
+        where_to_find: Ask the worker to write it.
+        who_to_ask: Ask the worker.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 3
+        box: [5.60, 57.60, 42.80, 23.70]
+
+      - key: other-filings
+        item_number: "6.a."
+        label: >-
+          Are you filing any other petitions or applications with this Form
+          I-140?
+        meaning: Whether other forms are in the same package as this one.
+        options:
+          - label: "Yes"
+            text: Choose this if another form is included, such as Form I-485.
+          - label: "No"
+            text: Choose this if you are sending only Form I-140.
+        note: >-
+          Some workers can file Form I-485 at the same time, but only when a
+          green card number is available. The State Department's Visa Bulletin
+          shows this each month.
+        why_asked: It helps USCIS keep the forms together.
+        where_to_find: Look at everything you plan to send.
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 3
+        box: [5.60, 88.50, 42.80, 3.50]
+
+      - key: other-filings-list
+        item_number: "6.b."
+        label: If you answered Yes to Item Number 6.a., select all applicable boxes
+        meaning: >-
+          Which forms are in the package. If you answered No to item 6.a., don't
+          select anything.
+        options:
+          - label: Form I-485
+            text: The application for a green card from inside the United States.
+          - label: Form I-131
+            text: The application for a travel document.
+          - label: Form I-765
+            text: The application for a work permit (EAD).
+          - label: Other
+            text: Any other form. Explain in Part 11.
+        why_asked: It helps USCIS keep the forms together.
+        where_to_find: Look at everything you plan to send.
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 3
+        box: [51.80, 6.80, 42.90, 13.60]
+
+      - key: removal-proceedings
+        item_number: "7."
+        label: Is the person for whom you are filing in removal proceedings?
+        meaning: >-
+          Whether the worker has a case in immigration court about being removed
+          (deported) from the United States.
+        note: >-
+          If the answer is Yes, or you aren't sure, talk to an immigration
+          attorney before filing. If you answer Yes, use Part 11 to give the
+          case number, office location, date of the decision and the result.
+        why_asked: It can affect how the worker applies for a green card.
+        where_to_find: Any notices from an immigration court.
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 3
+        box: [51.80, 21.10, 42.60, 3.50]
+
+      - key: earlier-petitions
+        item_number: "8."
+        label: >-
+          Has any immigrant visa petition ever been filed by or on behalf of
+          this person?
+        meaning: >-
+          Whether anyone ever filed a green card petition for the worker, or the
+          worker filed one. It counts even if it was denied or withdrawn.
+        options:
+          - label: "Yes"
+            text: >-
+              Choose this if an employer, a family member or the worker filed
+              one before.
+          - label: "No"
+            text: Choose this if nobody ever did.
+        note: >-
+          Petitions for temporary status, such as Form I-129 for H-1B, don't
+          count. If you answer Yes, use Part 11 to give the case number, office
+          location, date of the decision and the result.
+        why_asked: >-
+          An earlier petition can affect this one. It may also give the worker
+          an earlier place in line.
+        where_to_find: Ask the worker about earlier Forms I-130, I-140 or I-360.
+        who_to_ask: Ask the worker.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 3
+        box: [51.80, 24.90, 42.60, 3.40]
+
+      - key: no-original-labor-certification
+        item_number: "9."
+        label: >-
+          Are you filing without an original labor certification because it was
+          previously submitted with another Form I-140?
+        meaning: >-
+          Whether the original labor certification was already sent to USCIS
+          with another Form I-140.
+        options:
+          - label: "Yes"
+            text: Choose this if the original went with an earlier Form I-140.
+          - label: "No"
+            text: >-
+              Choose this if the original is in this package, or this category
+              doesn't need one.
+        note: >-
+          If you answer Yes, use Part 11 to give the case number, office
+          location, date of the decision and the result.
+        why_asked: USCIS normally needs the original.
+        where_to_find: The company's immigration file.
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 3
+        box: [51.80, 28.70, 42.60, 6.40]
+
+      - key: duplicate-labor-certification
+        item_number: "10."
+        label: >-
+          Are you requesting that USCIS request a duplicate labor certification
+          from DOL?
+        meaning: >-
+          Whether you want USCIS to ask the Department of Labor (DOL) for a copy
+          of the labor certification.
+        options:
+          - label: "Yes"
+            text: >-
+              Choose this if the original isn't in this package and you need
+              USCIS to get a copy.
+          - label: "No"
+            text: >-
+              Choose this if the original is in this package, or this category
+              doesn't need one.
+        why_asked: USCIS needs to see the labor certification before it can decide.
+        where_to_find: The company's immigration file.
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 3
+        box: [51.80, 35.50, 42.60, 7.80]
+
+  - key: part-5
+    title: Part 5. Additional Information About the Petitioner
+    fields:
+      - key: petitioner-type
+        item_number: "1.a. - 1.c."
+        label: Type of petitioner (select only one box)
+        meaning: Who is filing this petition.
+        options:
+          - label: 1.a. Employer
+            text: Choose this if the company offering the job is filing.
+          - label: 1.b. Self
+            text: Choose this if you are filing for yourself.
+          - label: 1.c. Other
+            text: >-
+              Choose this if someone else is filing for the worker. Then explain
+              who in the blank below.
+        note: >-
+          Self and Other are possible only for extraordinary ability (Part 2,
+          1.a.) or a National Interest Waiver (Part 2, 1.h.).
+        why_asked: It shows who is filing the petition.
+        where_to_find: Look at Part 1.
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 3
+        box: [51.80, 49.20, 42.60, 11.30]
+
+      - key: petitioner-type-other
+        item_number: "1.c."
+        label: Other - Explanation
+        meaning: >-
+          Who the person filing is, such as a U.S. citizen or a permanent
+          resident. If you didn't select 1.c., enter "N/A".
+        why_asked: It shows who is filing the petition.
+        where_to_find: Look at Part 1.
+        example: N/A
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 3
+        box: [58.88, 60.61, 35.24, 2.27]
+
+      - key: business-type
+        item_number: "2."
+        label: Type of Business
+        meaning: >-
+          What the company does, in a few words. If a person is filing instead
+          of a company, enter "N/A".
+        why_asked: It helps show that the employer is real and can pay the worker.
+        where_to_find: The company's website or tax returns.
+        example: SOFTWARE DEVELOPMENT
+        who_to_ask: Ask the company's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 3
+        box: [55.94, 69.05, 38.17, 2.16]
+
+      - key: date-established
+        item_number: "3."
+        label: Date Established (mm/dd/yyyy)
+        meaning: >-
+          The date the company was started. If a person is filing instead of a
+          company, enter "N/A".
+        why_asked: It helps show that the employer is real and can pay the worker.
+        where_to_find: Business registration papers.
+        example: 03/01/2010
+        who_to_ask: Ask the company's accountant or finance team.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 3
+        box: [80.41, 71.97, 13.70, 2.27]
+
+      - key: employee-count
+        item_number: "4."
+        label: Current Number of U.S. Employees
+        meaning: >-
+          How many people work for the company in the United States now. If a
+          person is filing instead of a company, enter "N/A".
+        why_asked: It helps show that the employer is real and can pay the worker.
+        where_to_find: Payroll records.
+        example: "120"
+        who_to_ask: Ask the company's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 3
+        box: [81.38, 75.00, 12.74, 2.27]
+
+      - key: gross-income
+        item_number: "5."
+        label: Gross Annual Income
+        meaning: >-
+          All the money the company received in a year, before expenses. If a
+          person is filing instead of a company, enter "N/A".
+        why_asked: It helps show that the employer is real and can pay the worker.
+        where_to_find: The company's latest federal tax return.
+        example: "15,000,000"
+        who_to_ask: Ask the company's accountant or finance team.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 3
+        box: [73.55, 78.03, 20.57, 2.27]
+
+      - key: net-income
+        item_number: "6."
+        label: Net Annual Income
+        meaning: >-
+          What was left in the year after expenses. If a person is filing
+          instead of a company, enter "N/A".
+        note: >-
+          For most categories, the employer must also send proof that it can pay
+          the offered wage, such as tax returns, annual reports or audited
+          financial statements.
+        why_asked: It helps show that the employer is real and can pay the worker.
+        where_to_find: The company's latest federal tax return.
+        example: "1,200,000"
+        who_to_ask: Ask the company's accountant or finance team.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 3
+        box: [73.55, 81.06, 20.57, 2.27]
+
+      - key: naics-code
+        item_number: "7."
+        label: NAICS Code
+        meaning: >-
+          The 6-digit government code for the company's type of business. If a
+          person is filing instead of a company, enter "N/A".
+        note: If the code has fewer than 6 digits, add zeros at the end.
+        why_asked: It shows what industry the company is in.
+        where_to_find: The company's tax return, or the list at census.gov/naics.
+        example: "541511"
+        who_to_ask: Ask the company's accountant or finance team.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 3
+        box: [79.67, 84.09, 14.45, 2.27]
+
+      - key: labor-case-number
+        item_number: "8."
+        label: Labor Certification DOL Case Number
+        meaning: >-
+          The Department of Labor's case number for the labor certification. If
+          this category doesn't need one, enter "N/A".
+        why_asked: It connects this petition to the labor certification.
+        where_to_find: The approved labor certification (Form ETA-9089).
+        example: G-100-28061-123456
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 3
+        box: [55.91, 88.64, 38.20, 2.27]
+
+      - key: labor-filing-date
+        item_number: "9."
+        label: Labor Certification DOL Filing Date (mm/dd/yyyy)
+        meaning: >-
+          The date the Department of Labor accepted the labor certification
+          application. If this category doesn't need one, enter "N/A".
+        note: >-
+          This date usually becomes the worker's priority date, which is their
+          place in line for a green card.
+        why_asked: It connects this petition to the labor certification.
+        where_to_find: The approved labor certification.
+        example: 03/01/2028
+        who_to_ask: Ask an immigration attorney.
+        source_url: &regulation https://www.ecfr.gov/current/title-8/section-204.5
+        last_reviewed: 2026-12-29
+        page: 4
+        box: [34.31, 12.99, 13.73, 2.16]
+
+      - key: labor-expiration-date
+        item_number: "10."
+        label: Labor Certification Expiration Date (mm/dd/yyyy)
+        meaning: >-
+          The last day the labor certification is valid. It is 180 days after
+          the Department of Labor approved it. If this category doesn't need
+          one, enter "N/A".
+        note: >-
+          USCIS must receive this petition before the 180 days end. If the last
+          day is a weekend or federal holiday, the next business day is
+          accepted.
+        why_asked: USCIS can't accept an expired labor certification.
+        where_to_find: The approved labor certification.
+        example: 01/15/2030
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 4
+        box: [34.31, 17.54, 13.73, 2.15]
+
+      - key: individual-occupation
+        item_number: "11."
+        label: Occupation
+        meaning: The job of the person filing. If a company is filing, enter "N/A".
+        note: >-
+          Items 11 and 12 are only for a person who is filing, including someone
+          filing for themselves.
+        why_asked: It gives USCIS basic facts about a person who files.
+        where_to_find: The person's current job.
+        example: N/A
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 4
+        box: [9.80, 26.00, 38.24, 2.03]
+
+      - key: individual-income
+        item_number: "12."
+        label: Annual Income
+        meaning: >-
+          How much the person filing earns in a year. If a company is filing,
+          enter "N/A".
+        why_asked: It gives USCIS basic facts about a person who files.
+        where_to_find: The person's latest tax return or Form W-2.
+        example: N/A
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 4
+        box: [27.45, 28.79, 20.59, 2.27]
+
+  - key: part-6
+    title: Part 6. Basic Information About the Proposed Employment
+    fields:
+      - key: job-title
+        item_number: "1."
+        label: Job Title
+        meaning: The title of the job.
+        note: >-
+          If there is a labor certification, the answers in this part should
+          match it. If you are filing for yourself, describe the work you plan
+          to do.
+        why_asked: It tells USCIS about the job offered to the worker.
+        where_to_find: The labor certification or the job offer letter.
+        example: SOFTWARE DEVELOPER
+        who_to_ask: Ask the company's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 4
+        box: [9.80, 38.64, 38.24, 2.27]
+
+      - key: soc-code
+        item_number: "2."
+        label: SOC Code
+        meaning: The 6-digit government code for this type of job.
+        note: If the code has fewer than 6 digits, add zeros at the end.
+        why_asked: It tells USCIS about the job offered to the worker.
+        where_to_find: The labor certification, or the list at bls.gov/soc.
+        example: 15-1252
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 4
+        box: [31.37, 41.67, 16.67, 2.27]
+
+      - key: job-description
+        item_number: "3."
+        label: Nontechnical Job Description
+        meaning: >-
+          What the worker will do, in simple words. Someone outside the field
+          should understand it.
+        note: Don't copy the example. Describe the real job.
+        why_asked: It tells USCIS about the job offered to the worker.
+        where_to_find: The labor certification or the job offer letter.
+        example: Design, build and test web applications. Find and fix problems. Work with other teams to plan new features.
+        who_to_ask: Ask the company's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 4
+        box: [9.80, 46.52, 38.24, 8.89]
+
+      - key: full-time
+        item_number: "4."
+        label: Is this a full-time position?
+        meaning: Whether the job is full time.
+        options:
+          - label: "Yes"
+            text: Choose this if the job is full time.
+          - label: "No"
+            text: >-
+              Choose this if it is part time. Then enter the weekly hours in
+              item 5.
+        note: >-
+          A labor certification is only for permanent, full-time jobs. If the
+          job is part time, ask an immigration attorney.
+        why_asked: It tells USCIS about the job offered to the worker.
+        where_to_find: The labor certification or the job offer letter.
+        who_to_ask: Ask the company's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 4
+        box: [5.60, 55.80, 42.80, 2.00]
+
+      - key: weekly-hours
+        item_number: "5."
+        label: >-
+          If the answer to Item Number 4. is No, how many hours per week for the
+          position?
+        meaning: >-
+          The number of hours each week for a part-time job. If the job is full
+          time, enter "N/A".
+        why_asked: It tells USCIS about the job offered to the worker.
+        where_to_find: The labor certification or the job offer letter.
+        example: N/A
+        who_to_ask: Ask the company's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 4
+        box: [9.80, 61.48, 38.24, 2.15]
+
+      - key: permanent-position
+        item_number: "6."
+        label: Is this a permanent position?
+        meaning: Whether the job has no planned end date.
+        options:
+          - label: "Yes"
+            text: Choose this if the job has no planned end date.
+          - label: "No"
+            text: Choose this if it ends on a certain date or after a project.
+        why_asked: Most categories need a permanent job offer.
+        where_to_find: The labor certification or the job offer letter.
+        who_to_ask: Ask the company's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 4
+        box: [5.60, 64.20, 42.80, 2.00]
+
+      - key: new-position
+        item_number: "7."
+        label: Is this a new position?
+        meaning: >-
+          Whether the company created this job recently, or it existed before.
+        options:
+          - label: "Yes"
+            text: Choose this if nobody had this job before.
+          - label: "No"
+            text: Choose this if someone has or had this job, including the worker.
+        why_asked: It tells USCIS about the job offered to the worker.
+        where_to_find: Ask the hiring manager.
+        who_to_ask: Ask the company's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 4
+        box: [5.60, 66.50, 42.80, 2.00]
+
+      - key: wages
+        item_number: "8."
+        label: Wages
+        meaning: How much the worker will be paid for this job.
+        note: >-
+          If there is a labor certification, the pay can't be lower than the
+          wage offered on it.
+        why_asked: USCIS checks that the employer can pay this amount.
+        where_to_find: The labor certification or the job offer letter.
+        example: "110,000"
+        who_to_ask: Ask the company's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 4
+        box: [11.76, 70.70, 13.73, 2.02]
+
+      - key: wage-period
+        item_number: "8."
+        label: Wages - Per (hour, week, month, or year)
+        meaning: "The period that amount covers: hour, week, month or year."
+        why_asked: USCIS needs it to understand the amount.
+        where_to_find: The labor certification or the job offer letter.
+        example: YEAR
+        who_to_ask: Ask the company's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 4
+        box: [28.43, 70.70, 19.61, 2.02]
+
+      - key: worksite-street
+        item_number: "9.a."
+        label: Worksite - Street Number and Name
+        meaning: >-
+          The street address where the worker will work. If the worker will work
+          at the address in Part 1, enter "N/A".
+        note: >-
+          A labor certification covers a certain work area. If the job has
+          moved, or the worker will work from home, ask an immigration attorney.
+        why_asked: It shows where the job is.
+        where_to_find: The labor certification or the job offer letter.
+        example: 200 RIVER ROAD
+        who_to_ask: Ask the company's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 4
+        box: [19.60, 81.06, 28.41, 2.27]
+
+      - key: worksite-unit
+        item_number: "9.b."
+        label: Worksite - Apt. Ste. Flr.
+        meaning: >-
+          The apartment, suite or floor number. Select one box and enter the
+          number. If there isn't one, enter "N/A".
+        why_asked: It shows where the job is.
+        where_to_find: The labor certification or the job offer letter.
+        who_to_ask: Ask the company's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 4
+        box: [9.30, 83.89, 39.00, 2.70]
+
+      - key: worksite-city
+        item_number: "9.c."
+        label: Worksite - City or Town
+        meaning: The city where the worker will work.
+        why_asked: It shows where the job is.
+        where_to_find: The labor certification or the job offer letter.
+        example: SPRINGFIELD
+        who_to_ask: Ask the company's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 4
+        box: [19.60, 87.12, 28.41, 2.27]
+
+      - key: worksite-state
+        item_number: "9.d."
+        label: Worksite - State
+        meaning: The two-letter code for the state where the worker will work.
+        why_asked: It shows where the job is.
+        where_to_find: The labor certification or the job offer letter.
+        example: IL
+        who_to_ask: Ask the company's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 4
+        box: [14.05, 90.15, 5.55, 2.27]
+
+      - key: worksite-zip
+        item_number: "9.e."
+        label: Worksite - ZIP Code
+        meaning: The ZIP Code where the worker will work.
+        why_asked: It shows where the job is.
+        where_to_find: The labor certification or the job offer letter.
+        example: "62702"
+        who_to_ask: Ask the company's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 4
+        box: [31.35, 90.15, 16.65, 2.27]
+
+  - key: part-7
+    title: >-
+      Part 7. Information About the Spouse and All Children of the Person for
+      Whom You Are Filing
+    fields:
+      - key: person1-family-name
+        item_number: "1.a."
+        label: Person 1 - Family Name (Last Name)
+        meaning: The last name of the first family member. Start with the spouse.
+        note: >-
+          List the worker's spouse and all of the worker's children, even if
+          they won't move to the United States. If the worker has no spouse or
+          children, enter "N/A".
+        why_asked: >-
+          It helps the government plan how many green cards the family will
+          need.
+        where_to_find: Their passport or birth certificate.
+        example: DOE
+        who_to_ask: Ask the worker.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 4
+        box: [65.71, 25.00, 28.41, 2.27]
+
+      - key: person1-given-name
+        item_number: "1.b."
+        label: Person 1 - Given Name (First Name)
+        meaning: That person's first name.
+        why_asked: >-
+          It helps the government plan how many green cards the family will
+          need.
+        where_to_find: Their passport or birth certificate.
+        example: EMILY
+        who_to_ask: Ask the worker.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 4
+        box: [65.71, 28.03, 28.41, 2.27]
+
+      - key: person1-middle-name
+        item_number: "1.c."
+        label: Person 1 - Middle Name
+        meaning: That person's middle name. If there isn't one, enter "N/A".
+        why_asked: >-
+          It helps the government plan how many green cards the family will
+          need.
+        where_to_find: Their passport or birth certificate.
+        example: JONES
+        who_to_ask: Ask the worker.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 4
+        box: [65.71, 31.06, 28.41, 2.27]
+
+      - key: person1-birth-date
+        item_number: "2."
+        label: Person 1 - Date of Birth (mm/dd/yyyy)
+        meaning: That person's date of birth. Enter the month first, then the day.
+        why_asked: >-
+          It helps the government plan how many green cards the family will
+          need.
+        where_to_find: Their passport or birth certificate.
+        example: 03/20/2002
+        who_to_ask: Ask the worker.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 4
+        box: [80.40, 34.09, 13.71, 2.27]
+
+      - key: person1-birth-country
+        item_number: "3."
+        label: Person 1 - Country of Birth
+        meaning: >-
+          The country where that person was born. Use the country's current
+          name.
+        why_asked: >-
+          It helps the government plan how many green cards the family will
+          need.
+        where_to_find: Their passport or birth certificate.
+        example: CANADA
+        who_to_ask: Ask the worker.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 4
+        box: [55.91, 38.88, 38.20, 2.03]
+
+      - key: person1-relationship
+        item_number: "4."
+        label: Person 1 - Relationship
+        meaning: How that person is related to the worker.
+        why_asked: >-
+          It helps the government plan how many green cards the family will
+          need.
+        where_to_find: Ask the worker.
+        example: SPOUSE
+        who_to_ask: Ask the worker.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 4
+        box: [65.71, 41.67, 28.41, 2.27]
+
+      - key: person1-adjustment
+        item_number: "5."
+        label: Person 1 - Is he or she applying for adjustment of status?
+        meaning: >-
+          Whether that person plans to apply for a green card from inside the
+          United States with Form I-485.
+        options:
+          - label: "Yes"
+            text: >-
+              Choose this if they are in the United States and plan to apply
+              here.
+          - label: "No"
+            text: >-
+              Choose this if they will apply at a U.S. consulate, or won't
+              apply.
+        note: >-
+          This answer isn't binding, so plans can change later. It should be
+          true when you file.
+        why_asked: >-
+          It helps the government plan how many green cards the family will
+          need.
+        where_to_find: Ask the worker about the family's plans.
+        who_to_ask: Ask the worker.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 4
+        box: [51.80, 44.80, 42.60, 3.20]
+
+      - key: person1-visa
+        item_number: "6."
+        label: Person 1 - Is he or she applying for a visa abroad?
+        meaning: >-
+          Whether that person plans to apply for an immigrant visa at a U.S.
+          embassy or consulate in another country.
+        options:
+          - label: "Yes"
+            text: Choose this if they will apply outside the United States.
+          - label: "No"
+            text: >-
+              Choose this if they will apply inside the United States, or won't
+              apply.
+        why_asked: >-
+          It helps the government plan how many green cards the family will
+          need.
+        where_to_find: Ask the worker about the family's plans.
+        who_to_ask: Ask the worker.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 4
+        box: [51.80, 48.60, 42.60, 3.20]
+
+      - key: person2-family-name
+        item_number: "7.a."
+        label: Person 2 - Family Name (Last Name)
+        meaning: The last name of the next family member.
+        note: If there is nobody else to list, enter "N/A" and skip to Part 8.
+        why_asked: >-
+          It helps the government plan how many green cards the family will
+          need.
+        where_to_find: Their passport or birth certificate.
+        example: DOE
+        who_to_ask: Ask the worker.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 4
+        box: [65.71, 55.30, 28.41, 2.27]
+
+      - key: person2-given-name
+        item_number: "7.b."
+        label: Person 2 - Given Name (First Name)
+        meaning: That person's first name.
+        why_asked: >-
+          It helps the government plan how many green cards the family will
+          need.
+        where_to_find: Their passport or birth certificate.
+        example: EMMA
+        who_to_ask: Ask the worker.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 4
+        box: [65.71, 58.33, 28.41, 2.27]
+
+      - key: person2-middle-name
+        item_number: "7.c."
+        label: Person 2 - Middle Name
+        meaning: That person's middle name. If there isn't one, enter "N/A".
+        why_asked: >-
+          It helps the government plan how many green cards the family will
+          need.
+        where_to_find: Their passport or birth certificate.
+        example: GRACE
+        who_to_ask: Ask the worker.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 4
+        box: [65.71, 61.36, 28.41, 2.27]
+
+      - key: person2-birth-date
+        item_number: "8."
+        label: Person 2 - Date of Birth (mm/dd/yyyy)
+        meaning: That person's date of birth. Enter the month first, then the day.
+        note: >-
+          Children can usually get a green card with the worker only if they are
+          unmarried and under 21. If a child is close to 21, ask an immigration
+          attorney soon.
+        why_asked: >-
+          It helps the government plan how many green cards the family will
+          need.
+        where_to_find: Their passport or birth certificate.
+        example: 06/10/2024
+        who_to_ask: Ask the worker.
+        source_url: *categories
+        last_reviewed: 2026-12-29
+        page: 4
+        box: [80.40, 64.39, 13.71, 2.27]
+
+      - key: person2-birth-country
+        item_number: "9."
+        label: Person 2 - Country of Birth
+        meaning: >-
+          The country where that person was born. Use the country's current
+          name.
+        why_asked: >-
+          It helps the government plan how many green cards the family will
+          need.
+        where_to_find: Their passport or birth certificate.
+        example: CANADA
+        who_to_ask: Ask the worker.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 4
+        box: [55.91, 69.05, 38.20, 2.16]
+
+      - key: person2-relationship
+        item_number: "10."
+        label: Person 2 - Relationship
+        meaning: How that person is related to the worker.
+        why_asked: >-
+          It helps the government plan how many green cards the family will
+          need.
+        where_to_find: Ask the worker.
+        example: CHILD
+        who_to_ask: Ask the worker.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 4
+        box: [65.71, 71.97, 28.41, 2.27]
+
+      - key: person2-adjustment
+        item_number: "11."
+        label: Person 2 - Is he or she applying for adjustment of status?
+        meaning: >-
+          Whether that person plans to apply for a green card from inside the
+          United States with Form I-485.
+        options:
+          - label: "Yes"
+            text: >-
+              Choose this if they are in the United States and plan to apply
+              here.
+          - label: "No"
+            text: >-
+              Choose this if they will apply at a U.S. consulate, or won't
+              apply.
+        note: >-
+          This answer isn't binding, so plans can change later. It should be
+          true when you file.
+        why_asked: >-
+          It helps the government plan how many green cards the family will
+          need.
+        where_to_find: Ask the worker about the family's plans.
+        who_to_ask: Ask the worker.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 4
+        box: [51.80, 75.10, 42.60, 3.20]
+
+      - key: person2-visa
+        item_number: "12."
+        label: Person 2 - Is he or she applying for a visa abroad?
+        meaning: >-
+          Whether that person plans to apply for an immigrant visa at a U.S.
+          embassy or consulate in another country.
+        options:
+          - label: "Yes"
+            text: Choose this if they will apply outside the United States.
+          - label: "No"
+            text: >-
+              Choose this if they will apply inside the United States, or won't
+              apply.
+        why_asked: >-
+          It helps the government plan how many green cards the family will
+          need.
+        where_to_find: Ask the worker about the family's plans.
+        who_to_ask: Ask the worker.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 4
+        box: [51.80, 78.90, 42.60, 3.20]
+
+      - key: person3
+        item_number: "13.a. - 18."
+        label: Person 3
+        meaning: >-
+          The same information for family member number 3: name, date of birth,
+          country of birth, relationship and plans to apply. If there isn't one,
+          enter "N/A".
+        why_asked: >-
+          It helps the government plan how many green cards the family will
+          need.
+        where_to_find: Their passport or birth certificate.
+        who_to_ask: Ask the worker.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 5
+        box: [5.60, 13.70, 42.80, 29.00]
+
+      - key: person4
+        item_number: "19.a. - 24."
+        label: Person 4
+        meaning: >-
+          The same information for family member number 4: name, date of birth,
+          country of birth, relationship and plans to apply. If there isn't one,
+          enter "N/A".
+        why_asked: >-
+          It helps the government plan how many green cards the family will
+          need.
+        where_to_find: Their passport or birth certificate.
+        who_to_ask: Ask the worker.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 5
+        box: [5.60, 44.00, 42.80, 29.00]
+
+      - key: person5
+        item_number: "25.a. - 30."
+        label: Person 5
+        meaning: >-
+          The same information for family member number 5: name, date of birth,
+          country of birth, relationship and plans to apply. If there isn't one,
+          enter "N/A".
+        why_asked: >-
+          It helps the government plan how many green cards the family will
+          need.
+        where_to_find: Their passport or birth certificate.
+        who_to_ask: Ask the worker.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 5
+        box: [51.80, 6.90, 42.60, 29.00]
+
+      - key: person6
+        item_number: "31.a. - 36."
+        label: Person 6
+        meaning: >-
+          The same information for family member number 6: name, date of birth,
+          country of birth, relationship and plans to apply. If there isn't one,
+          enter "N/A".
+        note: >-
+          If the worker has more than six family members, list the others in
+          Part 11.
+        why_asked: >-
+          It helps the government plan how many green cards the family will
+          need.
+        where_to_find: Their passport or birth certificate.
+        who_to_ask: Ask the worker.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 5
+        box: [51.80, 37.20, 42.60, 28.90]
+
+  - key: part-8
+    title: >-
+      Part 8. Contact Information, Certification, and Signature of the
+      Petitioner or Authorized Signatory
+    fields:
+      - key: signer-family-name
+        item_number: "1.a."
+        label: Petitioner's or Authorized Signatory's Family Name (Last Name)
+        meaning: The last name of the person who signs this petition.
+        options:
+          - label: A company is filing
+            text: >-
+              Enter the name of an officer or employee who knows the facts and
+              is allowed to sign for the company.
+          - label: You are filing for yourself
+            text: Enter your own name.
+        why_asked: It shows who is responsible for this petition.
+        where_to_find: The company's list of people who can sign for it.
+        example: MILLER
+        who_to_ask: Ask the company's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 6
+        box: [9.80, 21.97, 38.23, 2.27]
+
+      - key: signer-given-name
+        item_number: "1.b."
+        label: Petitioner's or Authorized Signatory's Given Name (First Name)
+        meaning: The first name of the person who signs.
+        why_asked: It shows who is responsible for this petition.
+        where_to_find: The company's list of people who can sign for it.
+        example: JANE
+        who_to_ask: Ask the company's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 6
+        box: [9.80, 28.03, 38.24, 2.27]
+
+      - key: signer-title
+        item_number: "2."
+        label: Petitioner's or Authorized Signatory's Title
+        meaning: >-
+          The job title of the person who signs. If you are filing for yourself,
+          enter "N/A".
+        why_asked: It shows who is responsible for this petition.
+        where_to_find: The company's list of people who can sign for it.
+        example: HUMAN RESOURCES MANAGER
+        who_to_ask: Ask the company's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 6
+        box: [9.80, 32.82, 38.24, 2.03]
+
+      - key: signer-phone
+        item_number: "3."
+        label: Petitioner's or Authorized Signatory's Daytime Telephone Number
+        meaning: A phone number where USCIS can reach the signer during the day.
+        why_asked: USCIS may have questions.
+        where_to_find: Ask the signer.
+        example: 217-555-0100
+        who_to_ask: Ask the company's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 6
+        box: [9.80, 38.64, 38.24, 2.27]
+
+      - key: signer-mobile
+        item_number: "4."
+        label: >-
+          Petitioner's or Authorized Signatory's Mobile Telephone Number (if
+          any)
+        meaning: The signer's mobile phone number. If there isn't one, enter "N/A".
+        why_asked: USCIS may have questions.
+        where_to_find: Ask the signer.
+        example: 217-555-0101
+        who_to_ask: Ask the company's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 6
+        box: [9.80, 44.94, 38.24, 2.03]
+
+      - key: signer-email
+        item_number: "5."
+        label: Petitioner's or Authorized Signatory's Email Address (if any)
+        meaning: The signer's email address. If there isn't one, enter "N/A".
+        why_asked: USCIS may have questions.
+        where_to_find: Ask the signer.
+        example: jane.miller@example.com
+        who_to_ask: Ask the company's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 6
+        box: [9.80, 50.87, 38.24, 2.16]
+
+      - key: signer-signature
+        item_number: "6.a."
+        label: Petitioner's or Authorized Signatory's Signature
+        meaning: The person named in item 1 signs here by hand, in black ink.
+        note: >-
+          USCIS will reject a petition that isn't signed. A stamped or typed
+          name isn't accepted, and an attorney or family member can't sign in
+          the signer's place.
+        why_asked: >-
+          The signer confirms that everything in the petition is complete, true
+          and correct.
+        where_to_find: >-
+          Read the whole petition and the statements above the blank first.
+        who_to_ask: Ask the company's human resources team.
+        source_url: *form_page
+        last_reviewed: 2026-12-29
+        page: 6
+        box: [9.80, 85.85, 38.24, 2.06]
+
+      - key: signer-date
+        item_number: "6.b."
+        label: Date of Signature (mm/dd/yyyy)
+        meaning: The date that person signs.
+        note: >-
+          Before sending, check the fees and the mailing address at
+          uscis.gov/i-140. For a faster decision, some petitioners also file
+          Form I-907, which has its own fee.
+        why_asked: It shows when the petition was signed.
+        where_to_find: Use the actual date of signing.
+        example: 09/10/2029
+        who_to_ask: Ask the company's human resources team.
+        source_url: *form_page
+        last_reviewed: 2026-12-29
+        page: 6
+        box: [34.31, 88.67, 13.73, 2.27]
+
+  - key: part-9
+    title: Part 9. Interpreter's Contact Information, Certification, and Signature
+    fields:
+      - key: interpreter-family-name
+        item_number: "1.a."
+        label: Interpreter's Family Name (Last Name)
+        meaning: >-
+          The last name of the person who translated this form for the signer.
+        options:
+          - label: Someone translated the form
+            text: The interpreter completes and signs this part.
+          - label: Nobody translated the form
+            text: Enter "N/A" in this part.
+        why_asked: It shows who translated the form.
+        where_to_find: Ask the interpreter.
+        example: N/A
+        who_to_ask: Ask the interpreter.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 6
+        box: [55.88, 16.84, 38.23, 2.06]
+
+      - key: interpreter-given-name
+        item_number: "1.b."
+        label: Interpreter's Given Name (First Name)
+        meaning: >-
+          The interpreter's first name. If there is no interpreter, or this
+          doesn't apply, enter "N/A".
+        why_asked: It shows who translated the form.
+        where_to_find: Ask the interpreter.
+        example: N/A
+        who_to_ask: Ask the interpreter.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 6
+        box: [55.88, 21.39, 38.24, 2.05]
+
+      - key: interpreter-business
+        item_number: "2."
+        label: Interpreter's Business or Organization Name
+        meaning: >-
+          The interpreter's company or organization. If there is no interpreter,
+          or this doesn't apply, enter "N/A".
+        why_asked: It shows who translated the form.
+        where_to_find: Ask the interpreter.
+        example: N/A
+        who_to_ask: Ask the interpreter.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 6
+        box: [55.88, 25.94, 38.24, 2.05]
+
+      - key: interpreter-phone
+        item_number: "3."
+        label: Interpreter's Daytime Telephone Number
+        meaning: >-
+          A phone number for the interpreter during the day. If there is no
+          interpreter, or this doesn't apply, enter "N/A".
+        why_asked: It shows who translated the form.
+        where_to_find: Ask the interpreter.
+        example: N/A
+        who_to_ask: Ask the interpreter.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 6
+        box: [55.88, 34.21, 38.24, 2.15]
+
+      - key: interpreter-mobile
+        item_number: "4."
+        label: Interpreter's Mobile Telephone Number (if any)
+        meaning: >-
+          The interpreter's mobile phone number. If there is no interpreter, or
+          this doesn't apply, enter "N/A".
+        why_asked: It shows who translated the form.
+        where_to_find: Ask the interpreter.
+        example: N/A
+        who_to_ask: Ask the interpreter.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 6
+        box: [55.88, 38.75, 38.24, 2.16]
+
+      - key: interpreter-email
+        item_number: "5."
+        label: Interpreter's Email Address (if any)
+        meaning: >-
+          The interpreter's email address. If there is no interpreter, or this
+          doesn't apply, enter "N/A".
+        why_asked: It shows who translated the form.
+        where_to_find: Ask the interpreter.
+        example: N/A
+        who_to_ask: Ask the interpreter.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 6
+        box: [55.88, 43.30, 38.24, 2.15]
+
+      - key: interpreter-language
+        label: Interpreter's Certification - Language
+        meaning: >-
+          The language the interpreter used, besides English. If there is no
+          interpreter, or this doesn't apply, enter "N/A".
+        why_asked: It shows who translated the form.
+        where_to_find: Ask the interpreter.
+        example: N/A
+        who_to_ask: Ask the interpreter.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 6
+        box: [54.90, 52.27, 38.28, 2.27]
+
+      - key: interpreter-signature
+        item_number: "6.a."
+        label: Interpreter's Signature
+        meaning: >-
+          The interpreter signs here by hand. If there was no interpreter,
+          nobody signs here.
+        why_asked: >-
+          The interpreter confirms that the translation was complete and
+          correct.
+        where_to_find: Ask the interpreter.
+        who_to_ask: Ask the interpreter.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 6
+        box: [55.93, 66.15, 38.24, 2.03]
+
+      - key: interpreter-date
+        item_number: "6.b."
+        label: Date of Signature (mm/dd/yyyy)
+        meaning: >-
+          The date the interpreter signs. If there was no interpreter, enter
+          "N/A".
+        why_asked: It shows who translated the form.
+        where_to_find: Ask the interpreter.
+        example: N/A
+        who_to_ask: Ask the interpreter.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 6
+        box: [80.44, 68.94, 13.73, 2.27]
+
+  - key: part-10
+    title: >-
+      Part 10. Contact Information, Certification, and Signature of the Person
+      Preparing this Petition, if Other Than the Petitioner or Authorized
+      Signatory
+    fields:
+      - key: preparer-family-name
+        item_number: "1."
+        label: Preparer's Family Name (Last Name)
+        meaning: >-
+          The last name of the person who completed this form, if someone other
+          than the signer did.
+        options:
+          - label: An attorney or someone else completed the form
+            text: They complete and sign this part.
+          - label: The signer completed the form
+            text: Enter "N/A" in this part.
+        why_asked: It shows who completed the form.
+        where_to_find: Ask the preparer.
+        example: BROWN
+        who_to_ask: Ask the preparer.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 7
+        box: [9.80, 21.45, 38.23, 2.03]
+
+      - key: preparer-given-name
+        item_number: "1."
+        label: Preparer's Given Name (First Name)
+        meaning: >-
+          The preparer's first name. If there is no preparer, or this doesn't
+          apply, enter "N/A".
+        why_asked: It shows who completed the form.
+        where_to_find: Ask the preparer.
+        example: MARY
+        who_to_ask: Ask the preparer.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 7
+        box: [9.80, 26.00, 38.24, 2.03]
+
+      - key: preparer-business
+        item_number: "2."
+        label: Preparer's Business or Organization Name
+        meaning: >-
+          The preparer's law firm or organization. If there is no preparer, or
+          this doesn't apply, enter "N/A".
+        why_asked: It shows who completed the form.
+        where_to_find: Ask the preparer.
+        example: EXAMPLE LAW OFFICE
+        who_to_ask: Ask the preparer.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 7
+        box: [9.80, 30.54, 38.24, 2.03]
+
+      - key: preparer-phone
+        item_number: "3."
+        label: Preparer's Daytime Telephone Number
+        meaning: >-
+          A phone number for the preparer during the day. If there is no
+          preparer, or this doesn't apply, enter "N/A".
+        why_asked: It shows who completed the form.
+        where_to_find: Ask the preparer.
+        example: 217-555-0170
+        who_to_ask: Ask the preparer.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 7
+        box: [9.80, 38.67, 38.24, 2.27]
+
+      - key: preparer-mobile
+        item_number: "4."
+        label: Preparer's Mobile Telephone Number (if any)
+        meaning: >-
+          The preparer's mobile phone number. If there is no preparer, or this
+          doesn't apply, enter "N/A".
+        why_asked: It shows who completed the form.
+        where_to_find: Ask the preparer.
+        example: N/A
+        who_to_ask: Ask the preparer.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 7
+        box: [9.80, 43.22, 38.24, 2.27]
+
+      - key: preparer-email
+        item_number: "5."
+        label: Preparer's Email Address (if any)
+        meaning: >-
+          The preparer's email address. If there is no preparer, or this doesn't
+          apply, enter "N/A".
+        why_asked: It shows who completed the form.
+        where_to_find: Ask the preparer.
+        example: mary.brown@example.com
+        who_to_ask: Ask the preparer.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 7
+        box: [9.80, 47.77, 38.24, 2.27]
+
+      - key: preparer-signature
+        item_number: "6."
+        label: Preparer's Signature
+        meaning: >-
+          The preparer signs here by hand. If there was no preparer, nobody
+          signs here.
+        note: >-
+          The preparer signs here in addition to the signature in Part 8, not
+          instead of it.
+        why_asked: The preparer confirms that the petitioner reviewed the answers.
+        where_to_find: Ask the preparer.
+        who_to_ask: Ask the preparer.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 7
+        box: [9.80, 70.70, 38.24, 2.06]
+
+      - key: preparer-date
+        item_number: "6."
+        label: Date of Signature (mm/dd/yyyy)
+        meaning: The date the preparer signs. If there was no preparer, enter "N/A".
+        why_asked: It shows who completed the form.
+        where_to_find: Ask the preparer.
+        example: 09/07/2029
+        who_to_ask: Ask the preparer.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 7
+        box: [34.31, 73.52, 13.73, 2.27]
+
+  - key: part-11
+    title: Part 11. Additional Information
+    fields:
+      - key: additional-family-name
+        item_number: "1."
+        label: Family Name (Last Name)
+        meaning: The last name of the person filing, the same as in Part 1.
+        note: >-
+          Use this page when an answer didn't fit, or when the form asked for an
+          explanation. If a company is filing, the EIN in item 2 identifies it.
+          Ask an immigration attorney if you should also enter the signer's name
+          here.
+        why_asked: It connects the extra information to this petition.
+        where_to_find: Copy it from Part 1.
+        example: N/A
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 8
+        box: [19.64, 22.73, 28.43, 2.27]
+
+      - key: additional-given-name
+        item_number: "1."
+        label: Given Name (First Name)
+        meaning: The first name of the person filing, the same as in Part 1.
+        why_asked: It connects the extra information to this petition.
+        where_to_find: Copy it from Part 1.
+        example: N/A
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 8
+        box: [19.61, 25.76, 28.43, 2.27]
+
+      - key: additional-middle-name
+        item_number: "1."
+        label: Middle Name
+        meaning: The middle name of the person filing, the same as in Part 1.
+        why_asked: It connects the extra information to this petition.
+        where_to_find: Copy it from Part 1.
+        example: N/A
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 8
+        box: [19.64, 28.79, 28.43, 2.27]
+
+      - key: additional-ein
+        item_number: "2."
+        label: IRS EIN
+        meaning: >-
+          The employer's EIN, the same as in Part 1. If there isn't one, enter
+          "N/A".
+        why_asked: It connects the extra information to this petition.
+        where_to_find: Copy it from Part 1.
+        example: "123456789"
+        who_to_ask: Ask the company's accountant or finance team.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 8
+        box: [26.96, 31.82, 21.08, 2.27]
+
+      - key: additional-page
+        item_number: "3."
+        label: Page Number
+        meaning: The page with the question you are explaining.
+        why_asked: It shows which question the extra information answers.
+        where_to_find: Look at the question you are explaining.
+        example: "3"
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 8
+        box: [9.80, 37.36, 11.76, 2.03]
+
+      - key: additional-part
+        item_number: "3."
+        label: Part Number
+        meaning: The part with the question you are explaining.
+        why_asked: It shows which question the extra information answers.
+        where_to_find: Look at the question you are explaining.
+        example: "4"
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 8
+        box: [22.55, 37.12, 11.76, 2.27]
+
+      - key: additional-item
+        item_number: "3."
+        label: Item Number
+        meaning: The item number of the question you are explaining.
+        why_asked: It shows which question the extra information answers.
+        where_to_find: Look at the question you are explaining.
+        example: "8."
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 8
+        box: [35.29, 37.12, 11.76, 2.27]
+
+      - key: additional-text
+        item_number: "3."
+        label: Additional Information
+        meaning: Your explanation or extra information.
+        note: This example explains a Yes answer in Part 4, item 8.
+        why_asked: It gives USCIS details that didn't fit elsewhere.
+        where_to_find: Notices and records about the question.
+        example: "An earlier Form I-140 was filed for John Smith Doe by Sample Tech Inc. Receipt number: IOE0123456789. Office: Nebraska Service Center. Decision date: 05/14/2027. Result: approved."
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 8
+        box: [9.80, 40.15, 38.24, 22.73]
+
+      - key: additional-more
+        item_number: "4. - 7."
+        label: More Additional Information
+        meaning: >-
+          Space for more explanations. Items 5 to 7 are on the right side of
+          this page. Use one for each question, and enter "N/A" in any you don't
+          need.
+        note: >-
+          If you still need more space, you can copy this page or attach a
+          sheet. Put the name, A-Number (if any), page, part and item number on
+          each sheet, then sign and date it.
+        why_asked: It gives USCIS details that didn't fit elsewhere.
+        where_to_find: Look for other answers that need explaining.
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 8
+        box: [5.60, 64.00, 42.80, 28.00]

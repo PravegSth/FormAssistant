@@ -119,9 +119,48 @@
   letter-spacing: -0.015em;
 }
 
+/* Keeps the search box from moving when only a few forms are listed. */
+#forms {
+  min-height: calc(100vh - 18rem);
+}
+
+.forms-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 2rem;
+  margin-bottom: 1.25rem;
+}
+
+.home-section .forms-top h2 {
+  margin: 0;
+}
+
+.form-search {
+  flex: 0 1 20rem;
+  padding: 0.7rem 1rem 0.7rem 2.75rem;
+  color: var(--text);
+  font: inherit;
+  background: white
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%2364748b' stroke-width='2' stroke-linecap='round'%3E%3Ccircle cx='9' cy='9' r='6'/%3E%3Cpath d='m14 14 4 4'/%3E%3C/svg%3E")
+    no-repeat 1rem center / 1.1rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+}
+
+.form-search:focus {
+  border-color: var(--accent);
+  outline: 3px solid rgb(29 78 216 / 20%);
+}
+
+.no-forms:empty {
+  display: none;
+}
+
 .cards {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 20rem), 1fr));
   gap: 1.25rem;
 }
 
@@ -164,7 +203,8 @@ a.card:hover {
 }
 
 .card-action {
-  margin-top: 1.25rem;
+  margin-top: auto;
+  padding-top: 1.25rem;
   color: var(--accent);
   font-weight: 600;
 }
@@ -216,6 +256,10 @@ a.card:hover {
 }
 
 @media (max-width: 800px) {
+  .form-search {
+    flex-basis: 100%;
+  }
+
   .home-header,
   .home-section {
     padding-left: 1.1rem;
