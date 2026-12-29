@@ -1,0 +1,2453 @@
+code: i-131
+title: Application for Travel Documents, Parole Documents, and Arrival/Departure Records
+edition_date: 2026-04-22
+sections:
+  - key: part-1
+    title: Part 1. Application Type
+    fields:
+      - key: reentry-permit
+        item_number: "1."
+        label: >-
+          I am a lawful permanent resident or conditional permanent resident,
+          and I am applying for a reentry permit
+        meaning: >-
+          A reentry permit helps green card holders return after a long trip
+          outside the United States.
+        options:
+          - label: This is your situation
+            text: Choose this if you already have a green card and plan a long trip.
+          - label: You are applying for something else
+            text: Leave this box blank.
+        note: >-
+          Many different people use this form. This guide explains every part,
+          but its examples are for advance parole while a green card application
+          (Form I-485) is pending. That is item 5.A. For a reentry permit, you
+          must be in the United States when you file. If you will be away for a
+          year or more, ask an immigration attorney how it affects your green
+          card and citizenship.
+        why_asked: Each document has its own rules and evidence.
+        where_to_find: Your green card (Form I-551).
+        who_to_ask: Ask an immigration attorney.
+        source_url: &instructions https://www.uscis.gov/sites/default/files/document/forms/i-131instr.pdf
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [5.60, 51.20, 88.80, 3.60]
+
+      - key: refugee-travel
+        item_number: "2. - 3."
+        label: I am applying for a Refugee Travel Document
+        meaning: >-
+          A Refugee Travel Document lets refugees and asylees travel and ask to
+          return to the United States.
+        options:
+          - label: 2. You have refugee or asylee status now
+            text: Choose this if you don't have a green card yet.
+          - label: 3. You have a green card because you were a refugee or asylee
+            text: Choose this one instead.
+          - label: Neither
+            text: Leave both boxes blank.
+        note: >-
+          Traveling to the country you fled can put your status at risk. Talk to
+          an immigration attorney before you plan any trip there.
+        why_asked: Each document has its own rules and evidence.
+        where_to_find: Your asylum approval, refugee papers or green card.
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [5.60, 58.80, 88.80, 5.80]
+
+      - key: tps-travel
+        item_number: "4."
+        label: >-
+          I am a TPS beneficiary, and I am applying for a TPS Travel
+          Authorization Document
+        meaning: >-
+          For people who already have Temporary Protected Status (TPS) and want
+          permission to travel.
+        options:
+          - label: This is your situation
+            text: >-
+              Select the box and enter the receipt number of your last approved
+              Form I-821.
+          - label: You are applying for something else
+            text: Leave this box blank.
+        note: >-
+          If your first TPS application is still pending, use item 5.C. on page
+          2 instead.
+        why_asked: Each document has its own rules and evidence.
+        where_to_find: Your approval notice for Form I-821.
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [5.60, 70.20, 88.80, 7.40]
+
+      - key: ap-i485
+        item_number: "5.A."
+        label: Advance Parole Document based on a pending Form I-485
+        meaning: >-
+          Permission to travel and ask to return while your green card
+          application is pending. The document is called advance parole.
+        options:
+          - label: This is your situation
+            text: >-
+              Choose this if you filed Form I-485 and have no decision yet, or
+              you are filing it together with this form.
+          - label: You are applying for something else
+            text: Leave this box blank.
+        note: >-
+          Don't leave the United States before this is approved. USCIS generally
+          treats a pending Form I-485 as abandoned if you do. There are
+          exceptions, such as for people in valid H-1B, H-4 or L status. Ask an
+          immigration attorney before you travel.
+        why_asked: Each document has its own rules and evidence.
+        where_to_find: Your receipt notice for Form I-485 (Form I-797).
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [9.00, 86.80, 6.90, 2.20]
+
+      - key: ap-i485-receipt
+        item_number: "5.A."
+        label: Form I-485 receipt number
+        meaning: >-
+          The number USCIS gave to your Form I-485. If you are filing both forms
+          together, you don't have one yet, so enter "N/A".
+        why_asked: It connects this form to your green card application.
+        where_to_find: The top of your receipt or approval notice (Form I-797).
+        example: IOE0234567891
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [16.67, 90.39, 77.45, 2.03]
+
+      - key: ap-asylum
+        item_number: "5.B."
+        label: >-
+          A pending Form I-589, Application for Asylum and for Withholding of
+          Removal
+        meaning: For people whose asylum application is still pending.
+        options:
+          - label: This is your situation
+            text: Select the box and enter the receipt number.
+          - label: You are applying for something else
+            text: Leave this box blank.
+        note: >-
+          Travel can seriously affect an asylum case, especially a trip to the
+          country you fled. Talk to an immigration attorney first.
+        why_asked: Each document has its own rules and evidence.
+        where_to_find: The top of your receipt or approval notice (Form I-797).
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 2
+        box: [9.00, 9.60, 85.40, 4.20]
+
+      - key: ap-tps-pending
+        item_number: "5.C."
+        label: >-
+          A pending initial Form I-821, Application for Temporary Protected
+          Status
+        meaning: For people whose first TPS application is still pending.
+        options:
+          - label: This is your situation
+            text: Select the box and enter the receipt number.
+          - label: You are applying for something else
+            text: Leave this box blank.
+        note: If you already have TPS, use item 4 on page 1 instead.
+        why_asked: Each document has its own rules and evidence.
+        where_to_find: The top of your receipt or approval notice (Form I-797).
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 2
+        box: [9.00, 14.17, 85.40, 4.20]
+
+      - key: ap-ded
+        item_number: "5.D."
+        label: Deferred Enforced Departure
+        meaning: >-
+          For people covered by Deferred Enforced Departure (DED). The President
+          gives this protection to people from certain countries.
+        options:
+          - label: This is your situation
+            text: Select the box. There is no receipt number to enter.
+          - label: You are applying for something else
+            text: Leave this box blank.
+        why_asked: Each document has its own rules and evidence.
+        where_to_find: Check uscis.gov for the countries covered now.
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 2
+        box: [9.00, 18.70, 85.40, 2.00]
+
+      - key: ap-daca
+        item_number: "5.E."
+        label: >-
+          Approved Form I-821D, Consideration of Deferred Action for Childhood
+          Arrivals
+        meaning: For people who have DACA.
+        options:
+          - label: This is your situation
+            text: Select the box and enter the receipt number.
+          - label: You are applying for something else
+            text: Leave this box blank.
+        note: >-
+          With DACA, the trip must be for education, work or humanitarian
+          reasons. A vacation isn't accepted. Talk to an immigration attorney
+          before you travel.
+        why_asked: Each document has its own rules and evidence.
+        where_to_find: The top of your receipt or approval notice (Form I-797).
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 2
+        box: [9.00, 21.00, 85.40, 4.20]
+
+      - key: ap-t-status
+        item_number: "5.F."
+        label: >-
+          An approved Form I-914 or Form I-914, Supplement A (T Nonimmigrant
+          Status)
+        meaning: >-
+          For victims of human trafficking who have T status, and their family
+          members.
+        options:
+          - label: This is your situation
+            text: Select the box and enter the receipt number.
+          - label: You are applying for something else
+            text: Leave this box blank.
+        why_asked: Each document has its own rules and evidence.
+        where_to_find: The top of your receipt or approval notice (Form I-797).
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 2
+        box: [9.00, 25.50, 85.40, 5.75]
+
+      - key: ap-u-status
+        item_number: "5.G."
+        label: >-
+          An approved Form I-918 or Form I-918, Supplement A (U Nonimmigrant
+          Status)
+        meaning: >-
+          For victims of certain crimes who have U status, and their family
+          members.
+        options:
+          - label: This is your situation
+            text: Select the box and enter the receipt number.
+          - label: You are applying for something else
+            text: Leave this box blank.
+        why_asked: Each document has its own rules and evidence.
+        where_to_find: The top of your receipt or approval notice (Form I-797).
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 2
+        box: [9.00, 31.60, 85.40, 5.70]
+
+      - key: ap-parolee
+        item_number: "5.H."
+        label: Being a current parolee under INA section 212(d)(5)
+        meaning: >-
+          For people who are in the United States on parole now. Parole is
+          temporary permission to be here without being admitted.
+        options:
+          - label: This is your situation
+            text: Select the box and enter the class of admission on your I-94.
+          - label: You are applying for something else
+            text: Leave this box blank.
+        note: >-
+          Your current parole ends when you leave the United States, even with
+          advance parole. Talk to an immigration attorney first.
+        why_asked: Each document has its own rules and evidence.
+        where_to_find: Your I-94 at www.cbp.gov/i94.
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 2
+        box: [9.00, 37.65, 85.40, 4.20]
+
+      - key: ap-family-unity
+        item_number: "5.I."
+        label: An approved Form I-817, Application for Family Unity Benefits
+        meaning: >-
+          For people approved for Family Unity benefits, which are for certain
+          relatives of people who got green cards under older laws.
+        options:
+          - label: This is your situation
+            text: Select the box and enter the receipt number.
+          - label: You are applying for something else
+            text: Leave this box blank.
+        why_asked: Each document has its own rules and evidence.
+        where_to_find: The top of your receipt or approval notice (Form I-797).
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 2
+        box: [9.00, 42.20, 85.40, 4.20]
+
+      - key: ap-i687
+        item_number: "5.J."
+        label: >-
+          A pending Form I-687, Application for Status as a Temporary Resident
+          Under Section 245A of the INA
+        meaning: >-
+          For people with a pending application under a 1986 legalization law.
+          This is rare today.
+        options:
+          - label: This is your situation
+            text: Select the box and enter the receipt number.
+          - label: You are applying for something else
+            text: Leave this box blank.
+        why_asked: Each document has its own rules and evidence.
+        where_to_find: The top of your receipt or approval notice (Form I-797).
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 2
+        box: [9.00, 46.75, 85.40, 5.70]
+
+      - key: ap-v-status
+        item_number: "5.K."
+        label: An approved V Nonimmigrant Status
+        meaning: >-
+          For certain spouses and children of green card holders who have V
+          status.
+        options:
+          - label: This is your situation
+            text: Select the box and enter the receipt number.
+          - label: You are applying for something else
+            text: Leave this box blank.
+        why_asked: Each document has its own rules and evidence.
+        where_to_find: The top of your receipt or approval notice (Form I-797).
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 2
+        box: [9.00, 52.80, 85.40, 4.20]
+
+      - key: ap-cnmi
+        item_number: "5.L."
+        label: CNMI long-term residence
+        meaning: >-
+          For long-term residents of the Northern Mariana Islands who want to
+          travel to other parts of the United States.
+        options:
+          - label: This is your situation
+            text: Select the box and enter the receipt number.
+          - label: You are applying for something else
+            text: Leave this box blank.
+        why_asked: Each document has its own rules and evidence.
+        where_to_find: The top of your receipt or approval notice (Form I-797).
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 2
+        box: [9.00, 57.35, 85.40, 4.20]
+
+      - key: ap-other
+        item_number: "5.M."
+        label: Other (provide explanation)
+        meaning: For another group that USCIS says can apply for advance parole.
+        options:
+          - label: This is your situation
+            text: >-
+              Select the box and enter the group's name or code from the USCIS
+              website.
+          - label: You are applying for something else
+            text: Leave this box blank.
+        note: Include proof that USCIS allows your group to apply.
+        why_asked: Each document has its own rules and evidence.
+        where_to_find: The USCIS page about your group.
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 2
+        box: [9.00, 61.90, 85.40, 8.70]
+
+      - key: parole-fwvp
+        item_number: "6.A."
+        label: >-
+          Initial Parole Document - Filipino World War II Veterans Parole (FWVP)
+          Program
+        meaning: >-
+          Items 6 and 7 are for people outside the United States who need
+          permission to come here for the first time. 6.A. is for certain
+          relatives of Filipino World War II veterans.
+        options:
+          - label: This is your situation
+            text: Select the box and enter the Form I-130 receipt number.
+          - label: You are applying for something else
+            text: Leave this box blank.
+        note: >-
+          If you are applying for advance parole based on a pending Form I-485,
+          skip items 6 to 12.
+        why_asked: Parole is decided case by case.
+        where_to_find: The approval notice for Form I-130.
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 2
+        box: [5.60, 74.55, 88.80, 9.75]
+
+      - key: parole-immvi
+        item_number: "6.B."
+        label: >-
+          Initial Parole Document - Immigrant Military Members and Veterans
+          Initiative (IMMVI)
+        meaning: >-
+          For current or former U.S. service members outside the United States,
+          and some family members or guardians.
+        options:
+          - label: This is your situation
+            text: Select box B, then the box (1), (2) or (3) that describes you.
+          - label: You are applying for something else
+            text: Leave this box blank.
+        why_asked: Parole is decided case by case.
+        where_to_find: Military service records, such as Form DD-214.
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 3
+        box: [9.00, 9.60, 85.40, 10.10]
+
+      - key: parole-government
+        item_number: "6.C."
+        label: Initial Parole Document - Intergovernmental Parole Referral
+        meaning: For U.S. government agencies that ask for parole for someone.
+        options:
+          - label: You work for the agency making the request
+            text: >-
+              Select the box and enter the agency's name and your official email
+              address.
+          - label: Everyone else
+            text: Leave this blank.
+        why_asked: Parole is decided case by case.
+        where_to_find: The agency has this information.
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 3
+        box: [9.00, 20.20, 85.40, 11.00]
+
+      - key: parole-other-program
+        item_number: "6.D. - 6.E."
+        label: >-
+          Initial Parole Document - Family Reunification Task Force or other
+          program
+        meaning: >-
+          For families separated at the border who registered with the Task
+          Force, or for another official parole program.
+        options:
+          - label: D. Family Reunification Task Force
+            text: Select the box and enter the registration number.
+          - label: E. Another program
+            text: Select the box and enter the program's name.
+          - label: Neither
+            text: Leave both blank.
+        why_asked: Parole is decided case by case.
+        where_to_find: >-
+          Your Task Force registration, or the USCIS page about the program.
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 3
+        box: [9.00, 31.60, 85.40, 8.70]
+
+      - key: parole-no-program
+        item_number: "7."
+        label: Initial Parole Document - not under a specific program or process
+        meaning: >-
+          For someone outside the United States who asks for parole without
+          using a special program. This is often called humanitarian parole.
+        options:
+          - label: This is your situation
+            text: >-
+              Choose this for an urgent humanitarian reason or a significant
+              public benefit. Then complete Part 8.
+          - label: You are applying for something else
+            text: Leave this box blank.
+        note: >-
+          This request needs strong evidence and often a financial supporter
+          (Form I-134). Ask an immigration attorney for help.
+        why_asked: Parole is decided case by case.
+        where_to_find: Ask an immigration attorney before you file.
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 3
+        box: [5.60, 40.70, 88.80, 4.80]
+
+      - key: parole-in-place
+        item_number: "8."
+        label: Parole in Place under a specific program
+        meaning: >-
+          For people already in the United States who entered without being
+          inspected by an officer. Parole in place gives them permission to stay
+          for a time.
+        options:
+          - label: A. Military Parole in Place
+            text: >-
+              For service members, veterans, and their spouses, parents, sons
+              and daughters. Also select (1) or (2).
+          - label: B. Family Reunification Task Force
+            text: Enter the registration number.
+          - label: C. Other
+            text: Enter the program's name.
+          - label: None of these
+            text: Leave all the boxes blank.
+        note: >-
+          People who entered on a visa can't get parole in place, even if they
+          stayed too long. Ask an immigration attorney before you file.
+        why_asked: Parole is decided case by case.
+        where_to_find: Military records or Task Force registration.
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 3
+        box: [5.60, 51.20, 88.80, 20.90]
+
+      - key: parole-in-place-other
+        item_number: "9."
+        label: Parole in Place, but not under a specific program or process
+        meaning: >-
+          For people inside the United States who ask for parole in place
+          without using a special program.
+        options:
+          - label: This is your situation
+            text: Choose this, then complete Part 8.
+          - label: You are applying for something else
+            text: Leave this box blank.
+        note: >-
+          Filing tells the government that you are here without permission. Talk
+          to an immigration attorney first.
+        why_asked: Parole is decided case by case.
+        where_to_find: Ask an immigration attorney before you file.
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 3
+        box: [5.60, 72.50, 88.80, 4.90]
+
+      - key: re-parole-program
+        item_number: "10."
+        label: Re-parole under a specific program
+        meaning: >-
+          For people already on parole in the United States who need more time.
+          A new period of parole is called re-parole.
+        options:
+          - label: You were paroled under a program in this list
+            text: >-
+              Select that program. For E or H, also select the numbered box that
+              describes you.
+          - label: Your program isn't in the list
+            text: Select I and enter its name.
+          - label: You aren't asking for re-parole
+            text: Leave all the boxes blank.
+        note: >-
+          Program rules change often. Check the USCIS page about your program
+          before you file.
+        why_asked: Parole is decided case by case.
+        where_to_find: Your I-94 and the papers from your first parole.
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 4
+        box: [5.60, 14.90, 88.80, 42.10]
+
+      - key: re-parole-other
+        item_number: "11."
+        label: Re-parole, but not under a specific program or process
+        meaning: >-
+          For people already on parole who need more time, but weren't paroled
+          under a special program.
+        options:
+          - label: This is your situation
+            text: Choose this, then complete item 12 and Part 8.
+          - label: You are applying for something else
+            text: Leave this box blank.
+        why_asked: Parole is decided case by case.
+        where_to_find: Your I-94 and the papers from your first parole.
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 4
+        box: [5.60, 57.35, 88.80, 6.40]
+
+      - key: parole-until
+        item_number: "12."
+        label: Admit Until Date/Parole shown on Form I-94 (mm/dd/yyyy)
+        meaning: >-
+          The date your parole ends. Only for people who selected item 10 or 11.
+          For everyone else, enter "N/A".
+        why_asked: Parole is decided case by case.
+        where_to_find: Your most recent I-94 at www.cbp.gov/i94.
+        example: N/A
+        who_to_ask: Ask an immigration attorney.
+        source_url: &i94 https://www.cbp.gov/i94
+        last_reviewed: 2026-12-29
+        page: 4
+        box: [46.08, 65.91, 21.57, 2.27]
+
+      - key: refugee-status
+        item_number: "13."
+        label: >-
+          Do you hold status as a refugee, were you paroled as a refugee, or are
+          you a lawful permanent resident as a direct result of being a refugee?
+        meaning: Whether you came to the United States as a refugee.
+        options:
+          - label: "Yes"
+            text: Choose this if any part is true for you.
+          - label: "No"
+            text: >-
+              Choose this if none of it is true for you. This is common for
+              people who came on a visa, such as H-1B.
+        why_asked: Refugees may have different filing rules.
+        where_to_find: Your refugee papers, I-94 or green card.
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 4
+        box: [5.60, 72.45, 88.80, 3.40]
+
+  - key: part-2
+    title: Part 2. Information About You
+    fields:
+      - key: family-name
+        item_number: "1."
+        label: Family Name (Last Name)
+        meaning: Your legal last name.
+        note: >-
+          Each person needs their own Form I-131. A spouse or child can't be
+          added to yours.
+        why_asked: It identifies you.
+        where_to_find: >-
+          Your birth certificate, or your marriage certificate if your name
+          changed.
+        example: DOE
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 4
+        box: [9.80, 85.09, 34.31, 2.03]
+
+      - key: given-name
+        item_number: "1."
+        label: Given Name (First Name)
+        meaning: Your legal first name, not a nickname.
+        why_asked: It identifies you.
+        where_to_find: >-
+          Your birth certificate, or your marriage certificate if your name
+          changed.
+        example: JOHN
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 4
+        box: [45.10, 85.03, 26.47, 2.09]
+
+      - key: middle-name
+        item_number: "1."
+        label: Middle Name (if applicable)
+        meaning: Your legal middle name. If you don't have one, enter "N/A".
+        why_asked: It identifies you.
+        where_to_find: >-
+          Your birth certificate, or your marriage certificate if your name
+          changed.
+        example: SMITH
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 4
+        box: [72.55, 85.09, 21.57, 2.03]
+
+      - key: other-family-name
+        item_number: "2."
+        label: Other Names Used 1 - Family Name (Last Name)
+        meaning: >-
+          The last name you used with another name, such as a maiden name, alias
+          or nickname. If you never used another name, enter "N/A".
+        why_asked: USCIS checks records under every name you have used.
+        where_to_find: Old IDs, school records, or birth and marriage certificates.
+        example: DOE
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 5
+        box: [9.80, 13.88, 34.31, 2.03]
+
+      - key: other-given-name
+        item_number: "2."
+        label: Other Names Used 1 - Given Name (First Name)
+        meaning: >-
+          The first name you used with that other name. If there isn't one,
+          enter "N/A".
+        why_asked: USCIS checks records under every name you have used.
+        where_to_find: Old IDs, school records, or birth and marriage certificates.
+        example: JOHNNY
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 5
+        box: [45.10, 13.81, 26.47, 2.10]
+
+      - key: other-middle-name
+        item_number: "2."
+        label: Other Names Used 1 - Middle Name (if applicable)
+        meaning: >-
+          The middle name you used with that other name. If there isn't one,
+          enter "N/A".
+        why_asked: USCIS checks records under every name you have used.
+        where_to_find: Old IDs, school records, or birth and marriage certificates.
+        example: SMITH
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 5
+        box: [72.55, 13.88, 21.55, 2.03]
+
+      - key: other-birth-date
+        item_number: "2."
+        label: Other Names Used 1 - Date of Birth (mm/dd/yyyy)
+        meaning: >-
+          The date of birth you used with that other name. For most people, it
+          is their real date of birth. If you never used another name, enter
+          "N/A".
+        why_asked: USCIS checks records under every name you have used.
+        where_to_find: Old IDs, school records, or birth and marriage certificates.
+        example: 01/15/2002
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 5
+        box: [9.80, 18.42, 24.51, 2.03]
+
+      - key: other-names-more
+        item_number: "2."
+        label: Other Names Used 2 and 3
+        meaning: >-
+          Two more spaces for other names and the dates of birth used with them.
+          If you don't need them, enter "N/A".
+        note: If you need more space, use Part 12.
+        why_asked: USCIS checks records under every name you have used.
+        where_to_find: Old IDs, school records, or birth and marriage certificates.
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 5
+        box: [5.60, 21.00, 88.80, 22.50]
+
+      - key: mailing-in-care-of
+        item_number: "3."
+        label: Current Mailing Address - In Care Of Name (if any)
+        meaning: >-
+          The person who gets mail at this address, if it isn't you. If you get
+          your own mail, enter "N/A".
+        why_asked: USCIS sends its notices and your document to this address.
+        where_to_find: Ask the person whose address you are using.
+        example: N/A
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 5
+        box: [9.80, 47.97, 84.31, 2.03]
+
+      - key: mailing-street
+        item_number: "3."
+        label: Current Mailing Address - Street Number and Name
+        meaning: The street address where you get your mail.
+        note: >-
+          USCIS can't mail a travel document to another country. People with a
+          VAWA, T or U case can use a safe address, such as a friend's or
+          attorney's.
+        why_asked: USCIS sends its notices and your document to this address.
+        where_to_find: Your lease or a recent bill.
+        example: 123 MAIN STREET
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 5
+        box: [9.80, 52.27, 54.94, 2.27]
+
+      - key: mailing-unit
+        item_number: "3."
+        label: Current Mailing Address - Apt. Ste. Flr. Number
+        meaning: >-
+          The apartment, suite or floor number. Select one box and enter the
+          number. If there isn't one, don't select a box and enter "N/A".
+        why_asked: USCIS sends its notices and your document to this address.
+        where_to_find: Your lease or a recent bill.
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 5
+        box: [66.00, 52.58, 28.30, 2.02]
+
+      - key: mailing-city
+        item_number: "3."
+        label: Current Mailing Address - City or Town
+        meaning: The city of your mailing address.
+        why_asked: USCIS sends its notices and your document to this address.
+        where_to_find: Your lease or a recent bill.
+        example: SPRINGFIELD
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 5
+        box: [9.80, 57.06, 54.94, 2.03]
+
+      - key: mailing-state
+        item_number: "3."
+        label: Current Mailing Address - State
+        meaning: The two-letter code for the state.
+        why_asked: USCIS sends its notices and your document to this address.
+        where_to_find: Your lease or a recent bill.
+        example: IL
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 5
+        box: [65.69, 56.82, 8.82, 2.27]
+
+      - key: mailing-zip
+        item_number: "3."
+        label: Current Mailing Address - ZIP Code
+        meaning: The ZIP Code of your mailing address.
+        note: If you move, tell USCIS within 10 days at uscis.gov/addresschange.
+        why_asked: USCIS sends its notices and your document to this address.
+        where_to_find: Your lease or a recent bill.
+        example: "62701"
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 5
+        box: [75.49, 56.82, 18.63, 2.27]
+
+      - key: mailing-province
+        item_number: "3."
+        label: Current Mailing Address - Province
+        meaning: >-
+          Only for addresses outside the United States. For a U.S. address,
+          enter "N/A".
+        why_asked: USCIS sends its notices and your document to this address.
+        where_to_find: Your lease or a recent bill.
+        example: N/A
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 5
+        box: [9.80, 61.36, 29.41, 2.27]
+
+      - key: mailing-postal-code
+        item_number: "3."
+        label: Current Mailing Address - Postal Code
+        meaning: >-
+          Only for addresses outside the United States. For a U.S. address,
+          enter "N/A".
+        why_asked: USCIS sends its notices and your document to this address.
+        where_to_find: Your lease or a recent bill.
+        example: N/A
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 5
+        box: [40.20, 61.36, 15.69, 2.27]
+
+      - key: mailing-country
+        item_number: "3."
+        label: Current Mailing Address - Country
+        meaning: The country of your mailing address.
+        why_asked: USCIS sends its notices and your document to this address.
+        where_to_find: Your lease or a recent bill.
+        example: UNITED STATES
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 5
+        box: [56.86, 61.60, 37.26, 2.03]
+
+      - key: physical-address
+        item_number: "4."
+        label: Current Physical Address (if different from the above address)
+        meaning: >-
+          The address where you live, if it is different from item 3. Complete
+          it the same way. If it is the same, enter "N/A".
+        why_asked: USCIS needs to know where you live.
+        where_to_find: Your lease or a recent bill.
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 5
+        box: [5.60, 64.15, 88.80, 20.10]
+
+      - key: a-number
+        item_number: "5."
+        label: Alien Registration Number (A-Number) (if any)
+        meaning: >-
+          A number that identifies your immigration records. If you don't have
+          one, enter "N/A".
+        why_asked: It identifies you.
+        where_to_find: >-
+          Your Form I-485 receipt notice, or the USCIS# on a work permit (EAD)
+          or green card.
+        example: "012345678"
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 6
+        box: [14.71, 15.39, 21.08, 2.03]
+
+      - key: birth-country
+        item_number: "6."
+        label: Country of Birth
+        meaning: The country where you were born. Use the country's current name.
+        why_asked: It identifies you.
+        where_to_find: Your birth certificate or passport.
+        example: CANADA
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 6
+        box: [47.06, 15.39, 38.24, 2.03]
+
+      - key: citizenship
+        item_number: "7."
+        label: Country of Citizenship or Nationality
+        meaning: The country where you are a citizen or national now.
+        note: >-
+          If you aren't a citizen of any country, enter "stateless" and explain
+          in Part 12.
+        why_asked: It identifies you.
+        where_to_find: Your passport.
+        example: CANADA
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 6
+        box: [9.80, 19.94, 38.24, 2.03]
+
+      - key: sex
+        item_number: "8."
+        label: Sex
+        meaning: >-
+          The instructions say to select male or female as shown on your birth
+          certificate from the time of birth, or the one closest to it.
+        note: If your documents don't match each other, ask an immigration attorney.
+        why_asked: It identifies you.
+        where_to_find: Your birth certificate.
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 6
+        box: [52.70, 19.80, 23.00, 2.10]
+
+      - key: birth-date
+        item_number: "9."
+        label: Date of Birth (mm/dd/yyyy)
+        meaning: Your date of birth. Enter the month first, then the day.
+        note: USCIS will reject this form if you don't enter a date of birth.
+        why_asked: It identifies you.
+        where_to_find: Your birth certificate or passport.
+        example: 01/15/2002
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 6
+        box: [9.80, 24.48, 24.51, 2.03]
+
+      - key: ssn
+        item_number: "10."
+        label: U.S. Social Security Number (if any)
+        meaning: >-
+          Your U.S. Social Security number. If you don't have one, enter "N/A".
+        why_asked: It identifies you.
+        where_to_find: Your Social Security card.
+        example: "000123456"
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 6
+        box: [41.66, 24.48, 21.09, 2.03]
+
+      - key: online-account
+        item_number: "11."
+        label: USCIS Online Account Number (if any)
+        meaning: >-
+          The number of your USCIS online account. It isn't the same as an
+          A-Number. If you don't have one, enter "N/A".
+        note: >-
+          You have one only if you filed a form before that has a receipt number
+          starting with IOE.
+        why_asked: It helps USCIS connect this form to your account.
+        where_to_find: >-
+          Your USCIS account profile, or the Account Access Notice from USCIS.
+        example: N/A
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 6
+        box: [11.76, 28.90, 28.43, 2.16]
+
+      - key: class-of-admission
+        item_number: "12."
+        label: Class of Admission (COA) (if any)
+        meaning: >-
+          The short code on your I-94 for the status you entered with. For H-1B,
+          it looks like H1B.
+        note: >-
+          Items 12 to 15 are for people in the United States who ask for advance
+          parole, TPS travel, parole in place or re-parole.
+        why_asked: It shows how you entered and how long you may stay.
+        where_to_find: Your most recent I-94 at www.cbp.gov/i94.
+        example: H1B
+        who_to_ask: Ask an immigration attorney.
+        source_url: *i94
+        last_reviewed: 2026-12-29
+        page: 6
+        box: [9.80, 38.88, 32.35, 2.03]
+
+      - key: i94-number
+        item_number: "13."
+        label: Most Recent Form I-94 Arrival/Departure Record Number (if any)
+        meaning: >-
+          The 11-character number on your I-94, the record of your arrival. If
+          you don't have one, enter "N/A".
+        note: >-
+          If you extended or changed status inside the United States, your
+          newest I-94 is at the bottom of your approval notice (Form I-797).
+        why_asked: It shows how you entered and how long you may stay.
+        where_to_find: Your most recent I-94 at www.cbp.gov/i94.
+        example: 123456789A1
+        who_to_ask: Ask an immigration attorney.
+        source_url: *i94
+        last_reviewed: 2026-12-29
+        page: 6
+        box: [47.06, 38.88, 47.06, 2.03]
+
+      - key: i94-expires
+        item_number: "14."
+        label: >-
+          Expiration Date of Authorized Stay Shown on Form I-94 (if any)
+          (mm/dd/yyyy)
+        meaning: The last day you are allowed to stay, as shown on your I-94.
+        note: >-
+          If your I-94 says "D/S", enter "D/S". If the date has passed, talk to
+          an immigration attorney before you travel.
+        why_asked: It shows how you entered and how long you may stay.
+        where_to_find: >-
+          "Admit Until Date" on your I-94. Don't use the expiration date on your
+          visa.
+        example: 09/30/2030
+        who_to_ask: Ask an immigration attorney.
+        source_url: *i94
+        last_reviewed: 2026-12-29
+        page: 6
+        box: [25.49, 43.42, 21.57, 2.09]
+
+      - key: uspid
+        item_number: "15."
+        label: eMedical U.S. Parolee ID (USPID) (if any)
+        meaning: >-
+          A number given to some people who had a medical exam before coming on
+          parole. If you don't have one, enter "N/A".
+        why_asked: It identifies you.
+        where_to_find: Papers from your medical exam.
+        example: N/A
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 6
+        box: [52.94, 43.42, 41.18, 2.03]
+
+      - key: them-details
+        item_number: "16. - 23."
+        label: >-
+          Information About Them (only if you are applying on behalf of someone
+          else)
+        meaning: >-
+          The name, date of birth, countries and contact details of the person
+          you are applying for.
+        options:
+          - label: You are applying for yourself
+            text: Skip items 16 to 27. The form says not to complete them.
+          - label: You are asking for parole for someone else
+            text: >-
+              Enter that person's information here, and your own in items 1 to
+              15.
+        why_asked: USCIS needs to know who will receive the document.
+        where_to_find: Their passport and other documents.
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 6
+        box: [5.60, 53.60, 88.80, 29.30]
+
+      - key: them-address
+        item_number: "24. - 27."
+        label: Information About Them - Addresses and I-94
+        meaning: The other person's mailing address, home address and I-94 details.
+        options:
+          - label: You are applying for yourself
+            text: Skip these items.
+          - label: You are asking for parole for someone else
+            text: Enter that person's information.
+        why_asked: USCIS needs to know who will receive the document.
+        where_to_find: Ask that person.
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 7
+        box: [5.60, 9.70, 88.80, 48.90]
+
+  - key: part-3
+    title: >-
+      Part 3. Biographic Information of the Person Who Will Receive the Travel
+      Document, Parole Document, or Arrival/Departure Record
+    fields:
+      - key: ethnicity
+        item_number: "1."
+        label: Ethnicity (Select only one box)
+        meaning: Whether you are Hispanic or Latino.
+        options:
+          - label: Hispanic or Latino
+            text: >-
+              For people of Cuban, Mexican, Puerto Rican, South or Central
+              American, or other Spanish culture or origin.
+          - label: Not Hispanic or Latino
+            text: For everyone else.
+        note: >-
+          If you are applying for someone else, enter that person's details in
+          Part 3.
+        why_asked: It helps USCIS identify you and run background checks.
+        where_to_find: Choose what describes you best.
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 7
+        box: [5.60, 66.00, 88.80, 3.80]
+
+      - key: race
+        item_number: "2."
+        label: Race (Select all applicable boxes)
+        meaning: The race or races that describe you. You can select more than one.
+        options:
+          - label: American Indian or Alaska Native
+            text: >-
+              Original peoples of North, South or Central America, with a tribal
+              or community connection.
+          - label: Asian
+            text: >-
+              Original peoples of the Far East, Southeast Asia or the Indian
+              subcontinent.
+          - label: Black or African American
+            text: Black racial groups of Africa.
+          - label: Native Hawaiian or Other Pacific Islander
+            text: Original peoples of Hawaii, Guam, Samoa or other Pacific Islands.
+          - label: White
+            text: Original peoples of Europe, the Middle East or North Africa.
+        why_asked: It helps USCIS identify you and run background checks.
+        where_to_find: Choose what describes you best.
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 7
+        box: [5.60, 70.40, 88.80, 5.40]
+
+      - key: height-feet
+        item_number: "3."
+        label: Height - Feet
+        meaning: The feet part of your height. Don't use meters or centimeters.
+        note: >-
+          To convert, divide your height in centimeters by 2.54 to get inches.
+          Then divide by 12 to get feet.
+        why_asked: It helps USCIS identify you and run background checks.
+        where_to_find: Your driver's license, or measure yourself.
+        example: "5"
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 7
+        box: [20.59, 76.52, 4.90, 2.27]
+
+      - key: height-inches
+        item_number: "3."
+        label: Height - Inches
+        meaning: >-
+          The inches left over after the feet. In this example, the person is 5
+          feet 9 inches tall, which is about 175 centimeters.
+        why_asked: It helps USCIS identify you and run background checks.
+        where_to_find: Your driver's license, or measure yourself.
+        example: "9"
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 7
+        box: [31.37, 76.52, 4.90, 2.27]
+
+      - key: weight
+        item_number: "4."
+        label: Weight - Pounds
+        meaning: Your weight in pounds, one digit in each box. Don't use kilograms.
+        note: >-
+          One kilogram is about 2.2 pounds. If you don't know your weight, or it
+          is under 30 or over 699 pounds, enter "000".
+        why_asked: It helps USCIS identify you and run background checks.
+        where_to_find: Your driver's license, or weigh yourself.
+        example: "165"
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 7
+        box: [55.88, 76.52, 7.85, 2.27]
+
+      - key: eye-color
+        item_number: "5."
+        label: Eye Color (Select only one box)
+        meaning: The color that best describes your eyes.
+        why_asked: It helps USCIS identify you and run background checks.
+        where_to_find: Your driver's license, or look in a mirror.
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 7
+        box: [5.60, 79.50, 88.80, 4.00]
+
+      - key: hair-color
+        item_number: "6."
+        label: Hair Color (Select only one box)
+        meaning: >-
+          The color that best describes your hair. If you have no hair, select
+          Bald.
+        why_asked: It helps USCIS identify you and run background checks.
+        where_to_find: Your driver's license, or look in a mirror.
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 7
+        box: [5.60, 84.00, 88.80, 5.30]
+
+  - key: part-4
+    title: Part 4. Processing Information
+    fields:
+      - key: proceedings
+        item_number: "1."
+        label: >-
+          Has the person who will receive the document been in any exclusion,
+          deportation, removal, or rescission proceedings?
+        meaning: >-
+          Whether you ever had an immigration court case or an order to leave
+          the United States.
+        options:
+          - label: "Yes"
+            text: >-
+              Talk to an immigration attorney before you file or travel. Choose
+              this even if the case ended long ago.
+          - label: "No"
+            text: Choose this only if there was never a case.
+        note: >-
+          Leaving the United States with an old removal order can stop you from
+          coming back.
+        why_asked: >-
+          USCIS generally can't give advance parole to someone in these
+          proceedings.
+        where_to_find: >-
+          Look for a Notice to Appear (Form I-862), or check
+          acis.eoir.justice.gov.
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 8
+        box: [5.60, 9.57, 88.80, 3.40]
+
+      - key: had-travel-document
+        item_number: "2.a."
+        label: >-
+          Have you EVER before been issued a Reentry Permit or Refugee Travel
+          Document?
+        meaning: Whether USCIS ever gave you one of these two documents.
+        options:
+          - label: "Yes"
+            text: Choose this, then complete items 2.b. and 2.c.
+          - label: "No"
+            text: Choose this if you never had one. Then skip to item 3.a.
+        why_asked: It helps USCIS find your earlier records.
+        where_to_find: Your old travel documents and approval notices.
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 8
+        box: [5.60, 13.36, 88.80, 3.40]
+
+      - key: travel-document-date
+        item_number: "2.b."
+        label: Date Issued (mm/dd/yyyy)
+        meaning: The date on the last one you got. If you answered No, enter "N/A".
+        why_asked: It helps USCIS find your earlier records.
+        where_to_find: The document or its approval notice.
+        example: N/A
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 8
+        box: [9.80, 19.18, 24.51, 2.03]
+
+      - key: travel-document-disposition
+        item_number: "2.c."
+        label: >-
+          Disposition (attached, lost, stolen, damaged/destroyed, still in my
+          possession, etc.)
+        meaning: >-
+          What happened to that document, such as lost or still in my
+          possession. If you answered No, enter "N/A".
+        why_asked: It helps USCIS find your earlier records.
+        where_to_find: Think about where the document is now.
+        example: N/A
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 8
+        box: [39.22, 19.18, 54.90, 2.03]
+
+      - key: had-advance-parole
+        item_number: "3.a."
+        label: Have you EVER been issued an Advance Parole Document?
+        meaning: Whether USCIS ever gave you advance parole.
+        options:
+          - label: "Yes"
+            text: Choose this, then complete items 3.b. and 3.c.
+          - label: "No"
+            text: Choose this if you never had one. Then skip to item 4.
+        note: >-
+          Look at old work permits (EADs) too. Some say "Serves as I-512 Advance
+          Parole" on the front.
+        why_asked: It helps USCIS find your earlier records.
+        where_to_find: Your old travel documents and approval notices.
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 8
+        box: [5.60, 21.70, 88.80, 3.40]
+
+      - key: advance-parole-date
+        item_number: "3.b."
+        label: Date Issued (mm/dd/yyyy)
+        meaning: The date on the last one you got. If you answered No, enter "N/A".
+        why_asked: It helps USCIS find your earlier records.
+        where_to_find: The document or its approval notice.
+        example: N/A
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 8
+        box: [9.80, 27.51, 24.51, 2.03]
+
+      - key: advance-parole-disposition
+        item_number: "3.c."
+        label: >-
+          Disposition (attached, lost, stolen, damaged/destroyed, still in my
+          possession, etc.)
+        meaning: >-
+          What happened to that document, such as expired or still in my
+          possession. If you answered No, enter "N/A".
+        why_asked: It helps USCIS find your earlier records.
+        where_to_find: Think about where the document is now.
+        example: N/A
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 8
+        box: [39.22, 27.51, 54.90, 2.03]
+
+      - key: replacement
+        item_number: "4."
+        label: >-
+          Are you requesting a replacement Reentry Permit, Refugee Travel
+          Document, Advance Parole Document, or TPS Travel Authorization
+          Document?
+        meaning: >-
+          Whether you need a new copy of a document that USCIS already approved.
+        options:
+          - label: "Yes"
+            text: >-
+              Choose this if your document was lost, stolen, damaged, wrong or
+              never arrived. Then complete items 5 and 6.
+          - label: "No"
+            text: >-
+              Choose this for a new request, or if your old document expired.
+              Then skip items 5 and 6.
+        note: >-
+          People asking for parole, parole in place or re-parole skip the rest
+          of Part 4 and go to Part 8.
+        why_asked: Replacements follow different steps.
+        where_to_find: Your approval notice (Form I-797).
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 8
+        box: [5.60, 33.82, 88.80, 3.40]
+
+      - key: replacement-reason
+        item_number: "5."
+        label: If you answered "Yes," select one of the following boxes
+        meaning: >-
+          Why you need a replacement. Select only one box. If you answered No to
+          item 4, leave them all blank.
+        options:
+          - label: My document was issued, but I did not receive it
+            text: >-
+              Check uscis.gov/casestatus first. It may have been returned to
+              USCIS.
+          - label: It was lost, stolen, or damaged
+            text: Choose this if you had the document before.
+          - label: Incorrect information because of me
+            text: Choose this if you made a mistake, or your information changed.
+          - label: Incorrect information not caused by me
+            text: Choose this if USCIS made the mistake.
+        why_asked: It explains why you need a replacement.
+        where_to_find: Your document and approval notice.
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 8
+        box: [5.60, 37.70, 88.80, 15.40]
+
+      - key: correction-items
+        item_number: "6.a."
+        label: Information that needs to be corrected
+        meaning: >-
+          Which details on your document are wrong. Select every box that
+          applies. If nothing is wrong, leave them all blank.
+        why_asked: It explains why you need a replacement.
+        where_to_find: >-
+          Compare the document with your passport and birth certificate.
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 8
+        box: [5.60, 53.60, 88.80, 23.10]
+
+      - key: correction-explanation
+        item_number: "6.a."
+        label: Explanation of what is incorrect
+        meaning: >-
+          What is wrong and what it should say. If you don't need a correction,
+          enter "N/A".
+        note: Attach copies of papers that show the correct information.
+        why_asked: It explains why you need a replacement.
+        where_to_find: Your document, and papers that show the correct information.
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 8
+        box: [5.60, 77.05, 88.80, 10.20]
+
+      - key: replacement-receipt
+        item_number: "6.b."
+        label: >-
+          Receipt number for the Form I-131 related to the document you are
+          seeking to replace
+        meaning: >-
+          The receipt number of your earlier Form I-131. If you don't need a
+          replacement, enter "N/A".
+        why_asked: It explains why you need a replacement.
+        where_to_find: The top of your receipt or approval notice (Form I-797).
+        example: N/A
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 8
+        box: [9.80, 91.02, 84.31, 2.16]
+
+      - key: delivery
+        item_number: "7.a. - 7.b."
+        label: >-
+          Where do you want your Reentry Permit or Refugee Travel Document sent?
+        meaning: >-
+          Where USCIS should send a reentry permit or refugee travel document.
+        options:
+          - label: 7.a. To your U.S. address
+            text: USCIS mails it to the address in Part 2, item 3.
+          - label: 7.b. To an office overseas
+            text: >-
+              Enter the city and country of the U.S. embassy, consulate or other
+              office where you will pick it up.
+          - label: You are applying for something else
+            text: Leave these blank.
+        note: >-
+          If you are applying for advance parole based on a pending Form I-485,
+          skip items 7 to 9 and go to Part 7.
+        why_asked: >-
+          USCIS doesn't mail these documents to addresses in other countries.
+        where_to_find: Think about where you will be when it is ready.
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 9
+        box: [5.60, 19.40, 88.80, 8.90]
+
+      - key: pickup-notice
+        item_number: "8.a. - 8.b."
+        label: Where should the notification to pick up the travel document be sent?
+        meaning: >-
+          Where to send the message that your document is ready at the overseas
+          office.
+        options:
+          - label: 8.a. Your address in Part 2
+            text: Choose this if someone there can tell you.
+          - label: 8.b. Another address
+            text: Choose this, then complete item 9.
+          - label: You didn't select 7.b.
+            text: Leave these blank.
+        why_asked: You need to know when to pick it up.
+        where_to_find: Use an address where you will get mail during your trip.
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 9
+        box: [5.60, 32.30, 88.80, 4.20]
+
+      - key: pickup-address
+        item_number: "9.a. - 9.c."
+        label: Notification address, phone number and email
+        meaning: >-
+          The address, phone number and email for that message. Complete this
+          only if you selected 8.b.
+        note: If you didn't select 8.b., leave these blank.
+        why_asked: You need to know when to pick up the document.
+        where_to_find: Use contact details that will work during your trip.
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 9
+        box: [5.60, 37.00, 88.80, 22.30]
+
+  - key: part-5
+    title: Part 5. Complete Only If Applying for a Reentry Permit
+    fields:
+      - key: time-outside
+        item_number: "1."
+        label: How much total time have you spent outside the United States?
+        meaning: >-
+          The total time you spent outside the United States since you got your
+          green card, or in the last 5 years, whichever is shorter.
+        options:
+          - label: You selected Part 1, item 1
+            text: Add up all your trips and select one box.
+          - label: You are applying for something else
+            text: Skip this part.
+        why_asked: Long absences can limit a reentry permit to 1 year.
+        where_to_find: >-
+          Passport stamps, tickets and your travel history at www.cbp.gov/i94.
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 9
+        box: [5.60, 64.10, 88.80, 8.10]
+
+  - key: part-6
+    title: Part 6. Complete Only If Applying for a Refugee Travel Document
+    fields:
+      - key: refugee-country
+        item_number: "1."
+        label: Country from which you are a refugee or asylee
+        meaning: >-
+          The country you fled, the one your refugee or asylee status is based
+          on. If you aren't applying for a Refugee Travel Document, enter "N/A".
+        note: Skip Part 6 unless you selected Part 1, item 2 or 3.
+        why_asked: These actions can affect refugee or asylee status.
+        where_to_find: Your refugee or asylum papers.
+        example: N/A
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 9
+        box: [9.80, 79.03, 84.31, 2.03]
+
+      - key: refugee-plan-to-travel
+        item_number: "2."
+        label: Do you plan to travel to the country named above in Item Number 1.?
+        meaning: Whether you want to visit the country you fled.
+        options:
+          - label: "Yes"
+            text: >-
+              Explain in Part 12, and talk to an immigration attorney before you
+              file.
+          - label: "No"
+            text: Choose this only if it isn't true for you.
+        note: >-
+          Going back can lead the government to end your status. Skip Part 6
+          unless you selected Part 1, item 2 or 3.
+        why_asked: These actions can affect refugee or asylee status.
+        where_to_find: Your refugee or asylum papers, passports and travel records.
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 9
+        box: [5.60, 85.43, 88.80, 2.30]
+
+      - key: refugee-returned
+        item_number: "3.a."
+        label: Returned to the country named above in Item Number 1.?
+        meaning: >-
+          Whether you went back to that country after you got refugee or asylee
+          status.
+        options:
+          - label: "Yes"
+            text: >-
+              Explain in Part 12, and talk to an immigration attorney before you
+              file.
+          - label: "No"
+            text: Choose this only if it isn't true for you.
+        note: Skip Part 6 unless you selected Part 1, item 2 or 3.
+        why_asked: These actions can affect refugee or asylee status.
+        where_to_find: Your refugee or asylum papers, passports and travel records.
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 10
+        box: [5.60, 13.46, 88.80, 2.30]
+
+      - key: refugee-passport
+        item_number: "3.b."
+        label: >-
+          Applied for and/or obtained a national passport, passport renewal, or
+          entry permit from the country in Item Number 1.?
+        meaning: >-
+          Whether you asked that country for a passport or permission to enter.
+        options:
+          - label: "Yes"
+            text: >-
+              Explain in Part 12, and talk to an immigration attorney before you
+              file.
+          - label: "No"
+            text: Choose this only if it isn't true for you.
+        note: Skip Part 6 unless you selected Part 1, item 2 or 3.
+        why_asked: These actions can affect refugee or asylee status.
+        where_to_find: Your refugee or asylum papers, passports and travel records.
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 10
+        box: [5.60, 15.73, 88.80, 3.30]
+
+      - key: refugee-benefit
+        item_number: "3.c."
+        label: >-
+          Applied for and/or received any benefit from the country named in Item
+          Number 1. (for example, health insurance benefits)?
+        meaning: >-
+          Whether you asked for or got any help from that country's government,
+          such as health insurance.
+        options:
+          - label: "Yes"
+            text: >-
+              Explain in Part 12, and talk to an immigration attorney before you
+              file.
+          - label: "No"
+            text: Choose this only if it isn't true for you.
+        note: Skip Part 6 unless you selected Part 1, item 2 or 3.
+        why_asked: These actions can affect refugee or asylee status.
+        where_to_find: Your refugee or asylum papers, passports and travel records.
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 10
+        box: [5.60, 19.52, 88.80, 3.30]
+
+      - key: refugee-reacquired
+        item_number: "4.a."
+        label: >-
+          Reacquired the nationality of the country named above in Item Number
+          1.?
+        meaning: Whether you became a citizen of that country again.
+        options:
+          - label: "Yes"
+            text: >-
+              Explain in Part 12, and talk to an immigration attorney before you
+              file.
+          - label: "No"
+            text: Choose this only if it isn't true for you.
+        note: Skip Part 6 unless you selected Part 1, item 2 or 3.
+        why_asked: These actions can affect refugee or asylee status.
+        where_to_find: Your refugee or asylum papers, passports and travel records.
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 10
+        box: [5.60, 27.10, 88.80, 2.30]
+
+      - key: refugee-new-nationality
+        item_number: "4.b."
+        label: Acquired a new nationality?
+        meaning: Whether you became a citizen of another country.
+        options:
+          - label: "Yes"
+            text: >-
+              Explain in Part 12, and talk to an immigration attorney before you
+              file.
+          - label: "No"
+            text: Choose this only if it isn't true for you.
+        note: Skip Part 6 unless you selected Part 1, item 2 or 3.
+        why_asked: These actions can affect refugee or asylee status.
+        where_to_find: Your refugee or asylum papers, passports and travel records.
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 10
+        box: [5.60, 29.37, 88.80, 2.30]
+
+      - key: refugee-other-asylum
+        item_number: "4.c."
+        label: Been granted refugee or asylee status in any other country?
+        meaning: >-
+          Whether another country, besides the United States, gave you refugee
+          or asylee status.
+        options:
+          - label: "Yes"
+            text: >-
+              Explain in Part 12, and talk to an immigration attorney before you
+              file.
+          - label: "No"
+            text: Choose this only if it isn't true for you.
+        note: Skip Part 6 unless you selected Part 1, item 2 or 3.
+        why_asked: These actions can affect refugee or asylee status.
+        where_to_find: Your refugee or asylum papers, passports and travel records.
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 10
+        box: [5.60, 31.64, 88.80, 2.30]
+
+      - key: refugee-filing-before-leaving
+        item_number: "5."
+        label: >-
+          Are you filing for a Refugee Travel Document before departing the
+          United States?
+        meaning: Whether you are still in the United States when you file.
+        options:
+          - label: "Yes"
+            text: >-
+              Choose this if you haven't left yet. You can skip items 6.a. to
+              6.c.
+          - label: "No"
+            text: >-
+              Choose this if you already left. Then answer items 6.a. to 6.c.
+              and talk to an immigration attorney.
+        note: Skip Part 6 unless you selected Part 1, item 2 or 3.
+        why_asked: These actions can affect refugee or asylee status.
+        where_to_find: Your travel plans.
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 10
+        box: [5.60, 33.92, 88.80, 2.30]
+
+      - key: refugee-outside-now
+        item_number: "6.a."
+        label: Are you currently outside the United States?
+        meaning: Whether you are in another country now.
+        options:
+          - label: "Yes"
+            text: Choose this if you are outside. Then complete items 6.b. and 6.c.
+          - label: "No"
+            text: Choose this if you are in the United States.
+        note: Skip Part 6 unless you selected Part 1, item 2 or 3.
+        why_asked: These actions can affect refugee or asylee status.
+        where_to_find: Where you are now.
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 10
+        box: [5.60, 42.25, 88.80, 2.30]
+
+      - key: current-location
+        item_number: "6.b."
+        label: >-
+          If you answered "Yes," what is your current location (City or Town and
+          Country)?
+        meaning: >-
+          The city and country where you are now. If you are in the United
+          States, enter "N/A".
+        note: Skip Part 6 unless you selected Part 1, item 2 or 3.
+        why_asked: These actions can affect refugee or asylee status.
+        where_to_find: Where you are now.
+        example: N/A
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 10
+        box: [9.80, 46.45, 84.31, 2.03]
+
+      - key: countries-since-leaving
+        item_number: "6.c."
+        label: >-
+          If you answered "Yes," what other countries have you traveled to since
+          leaving the United States?
+        meaning: >-
+          Every other country you visited on this trip. If you are in the United
+          States, enter "N/A".
+        note: Skip Part 6 unless you selected Part 1, item 2 or 3.
+        why_asked: These actions can affect refugee or asylee status.
+        where_to_find: Passport stamps and tickets.
+        example: N/A
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 10
+        box: [9.80, 51.00, 84.31, 2.03]
+
+  - key: part-7
+    title: Part 7. Information About Your Proposed Travel
+    fields:
+      - key: departure-date
+        item_number: "1."
+        label: Date of Intended Departure (mm/dd/yyyy)
+        meaning: The day you plan to leave the United States.
+        note: >-
+          Leave plenty of time, because approval can take months. Check
+          uscis.gov/processing-times. For a real emergency, ask USCIS about
+          faster options.
+        why_asked: USCIS uses your plans to decide on advance parole.
+        where_to_find: Your travel plans. They don't need to be final.
+        example: 08/10/2030
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 10
+        box: [38.24, 60.61, 21.57, 2.27]
+
+      - key: trip-purpose
+        item_number: "2."
+        label: Purpose of trip
+        meaning: Why you need to travel. Be short, clear and honest.
+        note: >-
+          If you aren't filing together with Form I-485, include an explanation
+          or proof of why you need to travel, such as an invitation.
+        why_asked: USCIS uses your plans to decide on advance parole.
+        where_to_find: Think about the reasons for your trips.
+        example: To visit my parents in Toronto and attend a family wedding.
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 10
+        box: [9.80, 65.50, 84.31, 8.70]
+
+      - key: trip-countries
+        item_number: "3."
+        label: List the countries you intend to visit
+        meaning: Every country you plan to visit.
+        note: >-
+          Check each country's entry rules. An Advance Parole Document doesn't
+          replace a passport or a visa for another country.
+        why_asked: USCIS uses your plans to decide on advance parole.
+        where_to_find: Your travel plans. They don't need to be final.
+        example: CANADA
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 10
+        box: [9.80, 78.03, 84.31, 9.09]
+
+      - key: number-of-trips
+        item_number: "4."
+        label: How many trips do you intend to use this document?
+        meaning: Whether you plan to travel once or more often with this document.
+        options:
+          - label: One Trip
+            text: Choose this if you have only one trip planned.
+          - label: More than one trip
+            text: >-
+              Choose this if you may travel more than once while Form I-485 is
+              pending.
+        why_asked: USCIS uses your plans to decide on advance parole.
+        where_to_find: Your travel plans. They don't need to be final.
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 10
+        box: [5.60, 87.65, 88.80, 4.30]
+
+      - key: trip-length
+        item_number: "5."
+        label: Expected Length of Trip (in days)
+        meaning: How many days you expect to be away.
+        note: >-
+          A long trip can cause you to miss notices or appointments about your
+          green card application. Ask someone to check your mail.
+        why_asked: USCIS uses your plans to decide on advance parole.
+        where_to_find: Count the days from leaving to coming back.
+        example: "14"
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 10
+        box: [33.33, 92.42, 6.86, 2.27]
+
+  - key: part-8
+    title: >-
+      Part 8. Complete Only If Applying for an Initial Parole Document, Parole
+      In Place, or Re-parole
+    fields:
+      - key: parole-reason
+        item_number: "1."
+        label: Explain how you qualify for parole, parole in place, or re-parole
+        meaning: >-
+          The urgent humanitarian reason or significant public benefit that
+          supports the request. Only for people who selected Part 1, items 6 to
+          11.
+        note: >-
+          If you are applying for advance parole based on a pending Form I-485,
+          skip Part 8 and go to Part 9. Ask an immigration attorney for help
+          with this explanation.
+        why_asked: Parole is decided case by case.
+        where_to_find: Medical, family, military or government records.
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 11
+        box: [5.60, 11.85, 88.80, 14.10]
+
+      - key: length-of-stay
+        item_number: "2."
+        label: Expected Length of Stay in the United States
+        meaning: >-
+          How long the person needs to stay. If this doesn't apply to you, enter
+          "N/A".
+        note: Only for people who selected Part 1, items 6 to 11.
+        why_asked: Parole is decided case by case.
+        where_to_find: The reason for the request.
+        example: N/A
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 11
+        box: [40.20, 26.52, 53.92, 2.27]
+
+      - key: arrival-date
+        item_number: "3.a."
+        label: Date of Intended Arrival to the United States (mm/dd/yyyy)
+        meaning: >-
+          When the person plans to arrive. Only for someone outside the United
+          States. If this doesn't apply to you, enter "N/A".
+        why_asked: Parole is decided case by case.
+        where_to_find: The person's travel plans.
+        example: N/A
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 11
+        box: [50.00, 31.82, 21.57, 2.27]
+
+      - key: office-city
+        item_number: "3.b."
+        label: U.S. Embassy, U.S. Consulate, or USCIS field office - City or Town
+        meaning: >-
+          The city of the U.S. office near the person outside the United States.
+          If this doesn't apply to you, enter "N/A".
+        why_asked: USCIS tells this office about its decision.
+        where_to_find: The list of U.S. embassies at usembassy.gov.
+        example: N/A
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 11
+        box: [9.80, 40.39, 38.24, 2.03]
+
+      - key: office-country
+        item_number: "3.b."
+        label: U.S. Embassy, U.S. Consulate, or USCIS field office - Country
+        meaning: >-
+          The country of that office. If this doesn't apply to you, enter "N/A".
+        why_asked: USCIS tells this office about its decision.
+        where_to_find: The list of U.S. embassies at usembassy.gov.
+        example: N/A
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 11
+        box: [49.02, 40.39, 45.10, 2.03]
+
+  - key: part-9
+    title: Part 9. Applicant's Contact Information, Certification, and Signature
+    fields:
+      - key: phone
+        item_number: "1."
+        label: Applicant's Daytime Telephone Number
+        meaning: A phone number where USCIS can reach you during the day.
+        why_asked: USCIS may have questions about your application.
+        where_to_find: Your own phone number, with the area code.
+        example: 217-555-0123
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 11
+        box: [9.83, 57.06, 38.24, 2.03]
+
+      - key: mobile
+        item_number: "2."
+        label: Applicant's Mobile Telephone Number (if any)
+        meaning: >-
+          Your mobile phone number. It can be the same as item 1. If you don't
+          have one, enter "N/A".
+        why_asked: USCIS may have questions about your application.
+        where_to_find: Your own phone number, with the area code.
+        example: 217-555-0123
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 11
+        box: [53.92, 57.06, 40.20, 2.03]
+
+      - key: email
+        item_number: "3."
+        label: Applicant's Email Address (if any)
+        meaning: Your email address. If you don't have one, enter "N/A".
+        why_asked: USCIS may have questions about your application.
+        where_to_find: An email account you check often.
+        example: john.doe@example.com
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 11
+        box: [9.83, 61.60, 38.24, 2.03]
+
+      - key: signature
+        item_number: "4."
+        label: Applicant's Signature
+        meaning: >-
+          Your signature by hand, in black ink. By signing, you confirm that
+          everything in the application is complete, true and correct.
+        note: >-
+          Advance parole doesn't guarantee that you can come back. An officer
+          decides when you return. USCIS also says that leaving with advance
+          parole counts as a departure. If you ever stayed past your I-94 date
+          or had other immigration problems, talk to an immigration attorney
+          before you travel.
+        why_asked: USCIS will reject an unsigned application.
+        where_to_find: >-
+          Read your whole application, the statement above the blank and the
+          travel warnings in the instructions first.
+        who_to_ask: Ask an immigration attorney.
+        source_url: &form_page https://www.uscis.gov/i-131
+        last_reviewed: 2026-12-29
+        page: 11
+        box: [9.80, 79.03, 61.79, 2.03]
+
+      - key: signature-date
+        item_number: "4."
+        label: Date of Signature (mm/dd/yyyy)
+        meaning: The date you sign.
+        note: >-
+          For advance parole, include a copy of a photo ID, two passport-style
+          photos and your Form I-485 receipt. Before you send it, check the
+          edition, fee and mailing address at uscis.gov/i-131.
+        why_asked: It shows when you signed.
+        where_to_find: Use the actual date of signing.
+        example: 02/15/2030
+        who_to_ask: Ask an immigration attorney.
+        source_url: *form_page
+        last_reviewed: 2026-12-29
+        page: 11
+        box: [72.54, 79.03, 21.57, 2.03]
+
+  - key: interpreter
+    title: Part 10. Interpreter's Contact Information, Certification, and Signature
+    fields:
+      - key: interpreter-family-name
+        item_number: "1."
+        label: Interpreter's Family Name (Last Name)
+        meaning: >-
+          The last name of the person who read this form to you in another
+          language.
+        options:
+          - label: Someone translated the form for you
+            text: Your interpreter completes and signs this part.
+          - label: Nobody translated the form
+            text: Skip this part, as the form says, and go to Part 11.
+        why_asked: It shows who translated the form for you.
+        where_to_find: Ask your interpreter.
+        who_to_ask: Ask your interpreter.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 12
+        box: [9.80, 16.91, 42.16, 2.03]
+
+      - key: interpreter-given-name
+        item_number: "1."
+        label: Interpreter's Given Name (First Name)
+        meaning: >-
+          Your interpreter's first name. If this doesn't apply to you, leave it
+          blank.
+        why_asked: It shows who translated the form for you.
+        where_to_find: Ask your interpreter.
+        who_to_ask: Ask your interpreter.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 12
+        box: [52.94, 16.91, 41.18, 2.03]
+
+      - key: interpreter-business
+        item_number: "2."
+        label: Interpreter's Business or Organization Name
+        meaning: >-
+          Your interpreter's company or organization. If this doesn't apply to
+          you, leave it blank.
+        why_asked: It shows who translated the form for you.
+        where_to_find: Ask your interpreter.
+        who_to_ask: Ask your interpreter.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 12
+        box: [9.80, 21.45, 84.31, 2.03]
+
+      - key: interpreter-phone
+        item_number: "3."
+        label: Interpreter's Daytime Telephone Number
+        meaning: >-
+          A phone number for your interpreter during the day. If this doesn't
+          apply to you, leave it blank.
+        why_asked: It shows who translated the form for you.
+        where_to_find: Ask your interpreter.
+        who_to_ask: Ask your interpreter.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 12
+        box: [9.83, 29.03, 38.24, 2.03]
+
+      - key: interpreter-mobile
+        item_number: "4."
+        label: Interpreter's Mobile Telephone Number (if any)
+        meaning: >-
+          Your interpreter's mobile phone number. If this doesn't apply to you,
+          leave it blank.
+        why_asked: It shows who translated the form for you.
+        where_to_find: Ask your interpreter.
+        who_to_ask: Ask your interpreter.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 12
+        box: [53.92, 29.03, 40.20, 2.03]
+
+      - key: interpreter-email
+        item_number: "5."
+        label: Interpreter's Email Address (if any)
+        meaning: >-
+          Your interpreter's email address. If this doesn't apply to you, leave
+          it blank.
+        why_asked: It shows who translated the form for you.
+        where_to_find: Ask your interpreter.
+        who_to_ask: Ask your interpreter.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 12
+        box: [9.83, 33.57, 38.24, 2.03]
+
+      - key: interpreter-language
+        label: Interpreter's Certification - Language
+        meaning: >-
+          The language your interpreter used, besides English. If this doesn't
+          apply to you, leave it blank.
+        why_asked: It shows who translated the form for you.
+        where_to_find: Ask your interpreter.
+        who_to_ask: Ask your interpreter.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 12
+        box: [49.02, 39.39, 35.29, 2.10]
+
+      - key: interpreter-signature
+        item_number: "6."
+        label: Interpreter's Signature
+        meaning: >-
+          Your interpreter signs here by hand. If you had no interpreter, nobody
+          signs here.
+        note: Don't sign here yourself. Your own signature goes in Part 9, item 4.
+        why_asked: >-
+          Your interpreter confirms that the translation was complete and
+          correct.
+        where_to_find: Ask your interpreter.
+        who_to_ask: Ask your interpreter.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 12
+        box: [9.80, 47.21, 61.79, 2.03]
+
+      - key: interpreter-date
+        item_number: "6."
+        label: Date of Signature (mm/dd/yyyy)
+        meaning: >-
+          The date your interpreter signs. If you had no interpreter, leave it
+          blank.
+        why_asked: It shows who translated the form for you.
+        where_to_find: Ask your interpreter.
+        who_to_ask: Ask your interpreter.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 12
+        box: [72.54, 47.21, 21.57, 2.03]
+
+  - key: preparer
+    title: >-
+      Part 11. Contact Information, Certification, and Signature of the Person
+      Preparing this Application, if Other Than the Applicant
+    fields:
+      - key: preparer-family-name
+        item_number: "1."
+        label: Preparer's Family Name (Last Name)
+        meaning: The last name of the person who completed this form for you.
+        options:
+          - label: Someone else completed the form
+            text: >-
+              They complete and sign this part, even if they are a friend or
+              relative.
+          - label: You completed the form yourself
+            text: Enter "N/A" in this part.
+        note: >-
+          If the same person was also your interpreter, they complete both this
+          part and Part 10.
+        why_asked: It shows who completed the form for you.
+        where_to_find: Ask the person who helped you.
+        example: N/A
+        who_to_ask: Ask the person who helped you.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 12
+        box: [9.80, 61.60, 42.16, 2.03]
+
+      - key: preparer-given-name
+        item_number: "1."
+        label: Preparer's Given Name (First Name)
+        meaning: >-
+          Your preparer's first name. If this doesn't apply to you, enter "N/A".
+        why_asked: It shows who completed the form for you.
+        where_to_find: Ask the person who helped you.
+        example: N/A
+        who_to_ask: Ask the person who helped you.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 12
+        box: [52.94, 61.60, 41.18, 2.03]
+
+      - key: preparer-business
+        item_number: "2."
+        label: Preparer's Business or Organization Name
+        meaning: >-
+          Your preparer's law firm or organization. If this doesn't apply to
+          you, enter "N/A".
+        why_asked: It shows who completed the form for you.
+        where_to_find: Ask the person who helped you.
+        example: N/A
+        who_to_ask: Ask the person who helped you.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 12
+        box: [9.80, 66.15, 84.31, 2.03]
+
+      - key: preparer-phone
+        item_number: "3."
+        label: Preparer's Daytime Telephone Number
+        meaning: >-
+          A phone number for your preparer during the day. If this doesn't apply
+          to you, enter "N/A".
+        why_asked: It shows who completed the form for you.
+        where_to_find: Ask the person who helped you.
+        example: N/A
+        who_to_ask: Ask the person who helped you.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 12
+        box: [9.83, 73.73, 38.24, 2.02]
+
+      - key: preparer-mobile
+        item_number: "4."
+        label: Preparer's Mobile Telephone Number (if any)
+        meaning: >-
+          Your preparer's mobile phone number. If this doesn't apply to you,
+          enter "N/A".
+        why_asked: It shows who completed the form for you.
+        where_to_find: Ask the person who helped you.
+        example: N/A
+        who_to_ask: Ask the person who helped you.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 12
+        box: [53.92, 73.73, 40.20, 2.02]
+
+      - key: preparer-email
+        item_number: "5."
+        label: Preparer's Email Address (if any)
+        meaning: >-
+          Your preparer's email address. If this doesn't apply to you, enter
+          "N/A".
+        why_asked: It shows who completed the form for you.
+        where_to_find: Ask the person who helped you.
+        example: N/A
+        who_to_ask: Ask the person who helped you.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 12
+        box: [9.83, 78.27, 38.24, 2.03]
+
+      - key: preparer-signature
+        item_number: "6."
+        label: Preparer's Signature
+        meaning: >-
+          Your preparer signs here by hand. If you had no preparer, nobody signs
+          here.
+        note: >-
+          Your preparer can't sign for you. Your own signature goes in Part 9,
+          item 4.
+        why_asked: Your preparer confirms that you reviewed the answers.
+        where_to_find: Ask the person who helped you.
+        who_to_ask: Ask the person who helped you.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 12
+        box: [9.80, 92.66, 61.79, 2.03]
+
+      - key: preparer-date
+        item_number: "6."
+        label: Date of Signature (mm/dd/yyyy)
+        meaning: The date your preparer signs. If you had no preparer, enter "N/A".
+        why_asked: It shows who completed the form for you.
+        where_to_find: Ask the person who helped you.
+        example: N/A
+        who_to_ask: Ask the person who helped you.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 12
+        box: [72.54, 92.66, 21.57, 2.03]
+
+  - key: additional
+    title: Part 12. Additional Information
+    fields:
+      - key: additional-family-name
+        item_number: "1."
+        label: Family Name (Last Name)
+        meaning: Your last name, the same as in Part 2.
+        note: >-
+          Use this page when an answer didn't fit, or when the form asked you to
+          explain.
+        why_asked: It connects the extra information to your application.
+        where_to_find: Copy it from Part 2.
+        example: DOE
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 13
+        box: [9.80, 18.42, 28.43, 2.03]
+
+      - key: additional-given-name
+        item_number: "1."
+        label: Given Name (First Name)
+        meaning: Your first name, the same as in Part 2.
+        why_asked: It connects the extra information to your application.
+        where_to_find: Copy it from Part 2.
+        example: JOHN
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 13
+        box: [39.18, 18.42, 28.43, 2.03]
+
+      - key: additional-middle-name
+        item_number: "1."
+        label: Middle Name (if applicable)
+        meaning: Your middle name, the same as in Part 2.
+        why_asked: It connects the extra information to your application.
+        where_to_find: Copy it from Part 2.
+        example: SMITH
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 13
+        box: [68.59, 18.18, 25.49, 2.27]
+
+      - key: additional-a-number
+        item_number: "2."
+        label: A-Number (if any)
+        meaning: Your A-Number. If you don't have one, enter "N/A".
+        why_asked: It connects the extra information to your application.
+        where_to_find: Copy it from Part 2.
+        example: "012345678"
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 13
+        box: [27.89, 21.21, 21.08, 2.27]
+
+      - key: additional-page
+        item_number: "3."
+        label: Page Number
+        meaning: The page with the question you are explaining.
+        why_asked: It shows which question the extra information answers.
+        where_to_find: Look at the question you are explaining.
+        example: "10"
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 13
+        box: [9.82, 26.00, 9.80, 2.03]
+
+      - key: additional-part
+        item_number: "3."
+        label: Part Number
+        meaning: The part with the question you are explaining.
+        why_asked: It shows which question the extra information answers.
+        where_to_find: Look at the question you are explaining.
+        example: "7"
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 13
+        box: [21.57, 25.76, 9.80, 2.27]
+
+      - key: additional-item
+        item_number: "3."
+        label: Item Number
+        meaning: The item number of the question you are explaining.
+        why_asked: It shows which question the extra information answers.
+        where_to_find: Look at the question you are explaining.
+        example: "2."
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 13
+        box: [33.33, 25.76, 9.80, 2.27]
+
+      - key: additional-text
+        item_number: "3."
+        label: Additional Information
+        meaning: Your explanation or extra information. Keep it short and factual.
+        note: This example adds details to Part 7, item 2.
+        why_asked: It gives USCIS details that didn't fit elsewhere.
+        where_to_find: Papers about the question you are explaining.
+        example: I also plan to visit my grandparent in Toronto, who is recovering from surgery. A copy of the doctor's letter is attached.
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 13
+        box: [9.80, 28.79, 84.31, 6.82]
+
+      - key: additional-more
+        item_number: "4. - 7."
+        label: More Additional Information
+        meaning: >-
+          Space for more explanations. Use one block for each question, and
+          enter "N/A" in any you don't need.
+        note: >-
+          If you still need more space, copy this page or attach a sheet. Put
+          your name, A-Number (if any), page, part and item number on each
+          sheet, then sign and date it.
+        why_asked: It gives USCIS details that didn't fit elsewhere.
+        where_to_find: Look for other answers that need explaining.
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 13
+        box: [5.60, 36.10, 88.80, 48.30]

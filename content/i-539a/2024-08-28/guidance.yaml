@@ -1,0 +1,1344 @@
+code: i-539a
+title: Supplemental Information for Form I-539
+edition_date: 2024-08-28
+sections:
+  - key: part-1
+    title: Part 1. Information About the Person Filing Form I-539
+    fields:
+      - key: main-family-name
+        item_number: "1."
+        label: Family Name (Last Name)
+        meaning: >-
+          The last name of the main applicant, the person named on Form I-539.
+        note: >-
+          Each family member applying with the main applicant needs their own
+          Form I-539A. Don't complete one for the main applicant. The form says
+          "Your Full Legal Name" here, but this part is about the main
+          applicant. In this example, Emily filed Form I-539 and this form is
+          for her child Emma.
+        why_asked: It connects this form to the right Form I-539.
+        where_to_find: Copy it from Form I-539, Part 1.
+        example: DOE
+        who_to_ask: Ask an immigration attorney.
+        source_url: &instructions https://www.uscis.gov/sites/default/files/document/forms/i-539instr.pdf
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [9.80, 28.90, 28.43, 2.16]
+
+      - key: main-given-name
+        item_number: "1."
+        label: Given Name (First Name)
+        meaning: The first name of the main applicant.
+        why_asked: It connects this form to the right Form I-539.
+        where_to_find: Copy it from Form I-539, Part 1.
+        example: EMILY
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [39.22, 28.79, 27.45, 2.27]
+
+      - key: main-middle-name
+        item_number: "1."
+        label: Middle Name (if applicable)
+        meaning: >-
+          The middle name of the main applicant. If there isn't one, enter
+          "N/A".
+        why_asked: It connects this form to the right Form I-539.
+        where_to_find: Copy it from Form I-539, Part 1.
+        example: JONES
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [67.65, 29.03, 26.47, 2.03]
+
+  - key: part-2
+    title: Part 2. Information About You
+    fields:
+      - key: family-name
+        item_number: "1."
+        label: Family Name (Last Name)
+        meaning: The last name of the family member this form is for.
+        note: >-
+          From here on, "you" means this family member. If you are completing
+          this for your child, use the child's information.
+        why_asked: It identifies you.
+        where_to_find: Your passport and your birth or marriage certificate.
+        example: DOE
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [9.80, 44.05, 28.43, 2.16]
+
+      - key: given-name
+        item_number: "1."
+        label: Given Name (First Name)
+        meaning: Your legal first name, not a nickname.
+        why_asked: It identifies you.
+        where_to_find: Your passport and your birth or marriage certificate.
+        example: EMMA
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [39.22, 43.94, 27.45, 2.27]
+
+      - key: middle-name
+        item_number: "1."
+        label: Middle Name (if applicable)
+        meaning: Your legal middle name. If you don't have one, enter "N/A".
+        why_asked: It identifies you.
+        where_to_find: Your passport and your birth or marriage certificate.
+        example: GRACE
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [67.65, 44.18, 26.47, 2.03]
+
+      - key: birth-date
+        item_number: "2."
+        label: Date of Birth (mm/dd/yyyy)
+        meaning: Your date of birth. Enter the month first, then the day.
+        note: >-
+          A child can be included only if unmarried and under 21. If a child
+          will turn 21 soon, ask an immigration attorney.
+        why_asked: It identifies you.
+        where_to_find: Your birth certificate or passport.
+        example: 06/10/2024
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [9.85, 48.73, 21.57, 2.02]
+
+      - key: birth-country
+        item_number: "3."
+        label: Country of Birth
+        meaning: The country where you were born.
+        note: >-
+          A child born in the United States is usually a U.S. citizen and
+          doesn't need this form.
+        why_asked: It identifies you.
+        where_to_find: Your birth certificate or passport.
+        example: CANADA
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [38.24, 48.73, 38.28, 2.02]
+
+      - key: citizenship
+        item_number: "4."
+        label: Country of Citizenship or Nationality
+        meaning: The country where you are a citizen or national now.
+        why_asked: It identifies you.
+        where_to_find: Your passport.
+        example: CANADA
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [9.81, 53.27, 39.14, 2.03]
+
+      - key: ssn
+        item_number: "5."
+        label: U.S. Social Security Number (if any)
+        meaning: >-
+          Your U.S. Social Security number. If you don't have one, enter "N/A".
+        why_asked: It identifies you.
+        where_to_find: Your Social Security card.
+        example: N/A
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [57.60, 53.27, 23.80, 2.03]
+
+      - key: a-number
+        item_number: "6."
+        label: Alien Registration Number (A-Number) (if any)
+        meaning: >-
+          A number that identifies your immigration records. If you don't have
+          one, enter "N/A".
+        why_asked: It identifies you.
+        where_to_find: An old work permit (EAD) or letters from USCIS.
+        example: N/A
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [13.51, 57.82, 27.66, 2.03]
+
+      - key: last-arrival
+        item_number: "7."
+        label: Date of Arrival (mm/dd/yyyy)
+        meaning: The date you most recently entered the United States.
+        why_asked: >-
+          It shows how you entered the United States and how long you may stay.
+        where_to_find: >-
+          Your most recent I-94 at www.cbp.gov/i94. You can also check the stamp
+          in your passport.
+        example: 01/05/2029
+        who_to_ask: Ask an immigration attorney.
+        source_url: &i94 https://www.cbp.gov/i94
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [9.80, 64.63, 24.51, 2.03]
+
+      - key: i94-number
+        item_number: "7."
+        label: Form I-94 Arrival/Departure Record Number
+        meaning: >-
+          The 11-character number on your own I-94. Each person has a different
+          number, even if the family travelled together.
+        note: >-
+          If you extended or changed status inside the United States, your
+          newest I-94 is at the bottom of your approval notice (Form I-797).
+        why_asked: >-
+          It shows how you entered the United States and how long you may stay.
+        where_to_find: Your most recent I-94 at www.cbp.gov/i94.
+        example: 345678912A3
+        who_to_ask: Ask an immigration attorney.
+        source_url: *i94
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [37.41, 64.63, 28.28, 2.03]
+
+      - key: entry-passport
+        item_number: "7."
+        label: Passport Number
+        meaning: >-
+          The number of the passport you used when you last entered the United
+          States.
+        note: >-
+          If you have renewed your passport since then, enter the old one here
+          and the new one in item 9.
+        why_asked: >-
+          It shows how you entered the United States and how long you may stay.
+        where_to_find: The photo page of that passport.
+        example: EF789012
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [66.67, 64.63, 27.48, 2.03]
+
+      - key: travel-document
+        item_number: "7."
+        label: Travel Document Number
+        meaning: >-
+          The number of a document you used to enter instead of a passport. If
+          you used a passport, enter "N/A".
+        note: A visa isn't a travel document. Don't enter your visa number.
+        why_asked: >-
+          It shows how you entered the United States and how long you may stay.
+        where_to_find: The document you used to enter.
+        example: N/A
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [9.81, 70.45, 24.53, 2.27]
+
+      - key: entry-passport-country
+        item_number: "7."
+        label: Country of Passport or Travel Document Issuance
+        meaning: >-
+          The country that issued the passport or travel document you used to
+          enter.
+        why_asked: >-
+          It shows how you entered the United States and how long you may stay.
+        where_to_find: The photo page of that passport.
+        example: CANADA
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [35.30, 70.45, 30.44, 2.27]
+
+      - key: entry-passport-expires
+        item_number: "7."
+        label: Passport or Travel Document Expiration Date (mm/dd/yyyy)
+        meaning: The date that passport or travel document expires.
+        note: >-
+          Passports for children are often valid for fewer years than passports
+          for adults. Check that it won't expire soon.
+        why_asked: >-
+          It shows how you entered the United States and how long you may stay.
+        where_to_find: The photo page of that passport.
+        example: 11/20/2030
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [66.71, 70.70, 27.40, 2.02]
+
+      - key: current-status
+        item_number: "8."
+        label: Current Nonimmigrant Status
+        meaning: The temporary status you have today, such as H-4 dependent.
+        why_asked: >-
+          It shows how you entered the United States and how long you may stay.
+        where_to_find: Your newest I-94 or approval notice (Form I-797).
+        example: H4 - SPS OR CHLD OF H1,H2,H3 OR H2R
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [9.80, 75.24, 55.88, 2.03]
+
+      - key: status-expires
+        item_number: "8."
+        label: Expiration Date (mm/dd/yyyy)
+        meaning: The last day you are allowed to stay on your current status.
+        note: >-
+          If your I-94 says "D/S" instead of a date, enter "D/S". Check each
+          family member's I-94, because the dates can be different.
+        why_asked: >-
+          It shows how you entered the United States and how long you may stay.
+        where_to_find: >-
+          "Admit Until Date" on your newest I-94. Don't use the expiration date
+          on your visa.
+        example: 09/30/2030
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [66.66, 75.24, 27.45, 2.03]
+
+      - key: passport-number
+        item_number: "9."
+        label: Current Passport Information - Passport Number
+        meaning: >-
+          The number of your new passport, if you got one after you last
+          entered. If your passport is the same as in item 7, enter "N/A".
+        why_asked: It gives USCIS your newest passport details.
+        where_to_find: The photo page of your newest passport.
+        example: N/A
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [9.80, 87.36, 27.46, 2.03]
+
+      - key: passport-country
+        item_number: "9."
+        label: Current Passport Information - Country of Passport Issuance
+        meaning: >-
+          The country that issued your new passport. If it is the same as in
+          item 7, enter "N/A".
+        why_asked: It gives USCIS your newest passport details.
+        where_to_find: The photo page of your newest passport.
+        example: N/A
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [38.24, 87.36, 28.26, 2.03]
+
+      - key: passport-expires
+        item_number: "9."
+        label: Current Passport Information - Passport Expiration Date (mm/dd/yyyy)
+        meaning: >-
+          The date your new passport expires. If it is the same as in item 7,
+          enter "N/A".
+        why_asked: It gives USCIS your newest passport details.
+        where_to_find: The photo page of your newest passport.
+        example: N/A
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [67.65, 87.36, 26.47, 2.03]
+
+      - key: online-account
+        item_number: "10."
+        label: USCIS Online Account Number (if any)
+        meaning: >-
+          Your own USCIS online account number, not the main applicant's. If you
+          don't have one, enter "N/A".
+        why_asked: It helps USCIS connect this form to your account.
+        where_to_find: >-
+          Your USCIS account profile, or the Account Access Notice from USCIS.
+        example: N/A
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [12.38, 91.91, 24.89, 2.03]
+
+  - key: part-3
+    title: Part 3. Additional Information About You
+    fields:
+      - key: immigrant-visa
+        item_number: "1."
+        label: Are you an applicant for an immigrant visa?
+        meaning: >-
+          Whether you have applied for a visa to live in the United States
+          permanently. Temporary visas, such as H-4, F-1 or B-2, don't count.
+        options:
+          - label: "Yes"
+            text: Choose this if you have applied. Explain in Part 7.
+          - label: "No"
+            text: Choose this if you haven't.
+        note: >-
+          For some statuses, such as B-2 and F-1, plans to stay permanently can
+          lead to a denial. If you answer Yes, talk to an immigration attorney
+          before you file.
+        why_asked: >-
+          It shows whether you have started a process to live in the United
+          States permanently.
+        where_to_find: Your records with the U.S. Department of State.
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 2
+        box: [5.60, 13.74, 88.80, 2.40]
+
+      - key: immigrant-petition
+        item_number: "2."
+        label: Has an immigrant petition EVER been filed for you?
+        meaning: >-
+          Whether anyone ever filed a petition to get you a green card, such as
+          Form I-130 by a relative or Form I-140 by an employer.
+        options:
+          - label: "Yes"
+            text: >-
+              Choose this even if it was denied, withdrawn or filed long ago.
+              Explain in Part 7.
+          - label: "No"
+            text: Choose this if nobody ever filed one for you.
+        note: >-
+          A Form I-129 isn't an immigrant petition. If a Form I-140 was filed
+          for your spouse or parent and lists you as family, ask an immigration
+          attorney how to answer.
+        why_asked: >-
+          It shows whether you have started a process to live in the United
+          States permanently.
+        where_to_find: >-
+          Receipt or approval notices (Form I-797). Ask relatives and past
+          employers too.
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 2
+        box: [5.60, 16.77, 88.80, 2.40]
+
+      - key: filed-i485
+        item_number: "3."
+        label: >-
+          Have you EVER filed Form I-485, Application to Register Permanent
+          Residence or Adjust Status?
+        meaning: >-
+          Whether you ever applied for a green card from inside the United
+          States.
+        options:
+          - label: "Yes"
+            text: Choose this even if it was denied or withdrawn. Explain in Part 7.
+          - label: "No"
+            text: Choose this if you never filed one.
+        note: >-
+          If your Form I-485 is still pending, ask an immigration attorney
+          whether you need this form.
+        why_asked: >-
+          It shows whether you have started a process to live in the United
+          States permanently.
+        where_to_find: Your receipt notices (Form I-797) or USCIS online account.
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 2
+        box: [5.60, 19.80, 88.80, 2.40]
+
+      - key: arrested
+        item_number: "4."
+        label: >-
+          Have you EVER been arrested or convicted of any criminal offense since
+          last entering the United States?
+        meaning: >-
+          Whether police arrested you, or a court found you guilty of a crime,
+          since you last entered the United States.
+        options:
+          - label: "Yes"
+            text: >-
+              Talk to an immigration attorney before you file. Explain in Part
+              7.
+          - label: "No"
+            text: >-
+              Choose this only if you were never arrested or convicted in that
+              time.
+        note: >-
+          Answer Yes even if you were arrested but not charged, or the case was
+          dismissed or sealed. USCIS may check your fingerprints.
+        why_asked: Criminal history can affect your application and your status.
+        where_to_find: Police and court records.
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 2
+        box: [5.60, 22.83, 88.80, 2.40]
+
+      - key: torture
+        item_number: "5."
+        label: Acts involving torture or genocide?
+        meaning: >-
+          Whether you ever took part in torture or genocide. Torture means
+          causing severe pain on purpose. Genocide means trying to destroy a
+          national, ethnic, racial or religious group.
+        options:
+          - label: "Yes"
+            text: >-
+              Choose this if any part is true. Explain in Part 7, and ask an
+              immigration attorney before you file.
+          - label: "No"
+            text: Choose this only if no part of the question is true for you.
+        note: >-
+          The sentence above this question applies too. It includes ordering,
+          helping with or encouraging the act, not only doing it yourself.
+        why_asked: >-
+          USCIS uses these questions to look for past actions that can affect an
+          immigration application.
+        where_to_find: Your own history. Include events in any country, at any time.
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 2
+        box: [5.60, 28.14, 88.80, 2.40]
+
+      - key: killing
+        item_number: "6."
+        label: Killing any person?
+        meaning: >-
+          Whether you ever killed someone, or helped, ordered or encouraged it.
+        options:
+          - label: "Yes"
+            text: >-
+              Choose this if any part is true. Explain in Part 7, and ask an
+              immigration attorney before you file.
+          - label: "No"
+            text: Choose this only if no part of the question is true for you.
+        why_asked: >-
+          USCIS uses these questions to look for past actions that can affect an
+          immigration application.
+        where_to_find: Your own history. Include events in any country, at any time.
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 2
+        box: [5.60, 31.17, 88.80, 2.40]
+
+      - key: injuring
+        item_number: "7."
+        label: Intentionally and severely injuring any person?
+        meaning: >-
+          Whether you ever badly hurt someone on purpose, or helped, ordered or
+          encouraged it.
+        options:
+          - label: "Yes"
+            text: >-
+              Choose this if any part is true. Explain in Part 7, and ask an
+              immigration attorney before you file.
+          - label: "No"
+            text: Choose this only if no part of the question is true for you.
+        why_asked: >-
+          USCIS uses these questions to look for past actions that can affect an
+          immigration application.
+        where_to_find: Your own history. Include events in any country, at any time.
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 2
+        box: [5.60, 34.20, 88.80, 2.40]
+
+      - key: sexual-contact
+        item_number: "8."
+        label: >-
+          Engaging in any kind of sexual contact or relations with any person
+          who did not consent or was unable to consent, or was being forced or
+          threatened?
+        meaning: >-
+          Whether you ever took part in sexual contact with someone who didn't
+          agree, couldn't agree, or was forced or threatened.
+        options:
+          - label: "Yes"
+            text: >-
+              Choose this if any part is true. Explain in Part 7, and ask an
+              immigration attorney before you file.
+          - label: "No"
+            text: Choose this only if no part of the question is true for you.
+        why_asked: >-
+          USCIS uses these questions to look for past actions that can affect an
+          immigration application.
+        where_to_find: Your own history. Include events in any country, at any time.
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 2
+        box: [5.60, 36.97, 88.80, 3.40]
+
+      - key: religion
+        item_number: "9."
+        label: >-
+          Limiting or denying any person's ability to exercise religious
+          beliefs?
+        meaning: >-
+          Whether you ever stopped someone from practicing their religion, or
+          helped to do so.
+        options:
+          - label: "Yes"
+            text: >-
+              Choose this if any part is true. Explain in Part 7, and ask an
+              immigration attorney before you file.
+          - label: "No"
+            text: Choose this only if no part of the question is true for you.
+        why_asked: >-
+          USCIS uses these questions to look for past actions that can affect an
+          immigration application.
+        where_to_find: Your own history. Include events in any country, at any time.
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 2
+        box: [5.60, 41.01, 88.80, 2.40]
+
+      - key: armed-groups
+        item_number: "10."
+        label: >-
+          Served in, been a member of, assisted, or participated in any military
+          unit, paramilitary unit, police unit, self-defense unit, vigilante
+          unit, rebel group, guerrilla group, militia, insurgent organization,
+          or any other armed group?
+        meaning: >-
+          Whether you ever served in or helped a military, police or other armed
+          group, in any country.
+        options:
+          - label: "Yes"
+            text: >-
+              Choose this if any part is true. Explain in Part 7, and ask an
+              immigration attorney before you file.
+          - label: "No"
+            text: Choose this only if no part of the question is true for you.
+        note: >-
+          Regular military or police service counts, even if it was required by
+          law.
+        why_asked: >-
+          USCIS uses these questions to look for past actions that can affect an
+          immigration application.
+        where_to_find: Your own history. Include events in any country, at any time.
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 2
+        box: [5.60, 46.12, 88.80, 5.00]
+
+      - key: detention
+        item_number: "11."
+        label: >-
+          Worked, volunteered, or otherwise served in any prison, jail, prison
+          camp, detention facility, labor camp, or any other situation that
+          involved detaining persons?
+        meaning: >-
+          Whether you ever worked or helped at a place where people were held,
+          such as a jail or prison.
+        options:
+          - label: "Yes"
+            text: >-
+              Choose this if any part is true. Explain in Part 7, and ask an
+              immigration attorney before you file.
+          - label: "No"
+            text: Choose this only if no part of the question is true for you.
+        note: Ordinary jobs and volunteer work count too.
+        why_asked: >-
+          USCIS uses these questions to look for past actions that can affect an
+          immigration application.
+        where_to_find: Your own history. Include events in any country, at any time.
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 2
+        box: [5.60, 51.37, 88.80, 3.40]
+
+      - key: weapon-group
+        item_number: "12."
+        label: >-
+          Have you EVER been a member of, assisted, or participated in any
+          group, unit, or organization of any kind in which you or other persons
+          used or threatened to use any type of weapon against any person or
+          threatened to do so?
+        meaning: >-
+          Whether you ever belonged to or helped a group whose members used
+          weapons against people, or threatened to.
+        options:
+          - label: "Yes"
+            text: >-
+              Choose this if any part is true. Explain in Part 7, and ask an
+              immigration attorney before you file.
+          - label: "No"
+            text: Choose this only if no part of the question is true for you.
+        note: It counts even if you never used a weapon yourself.
+        why_asked: >-
+          USCIS uses these questions to look for past actions that can affect an
+          immigration application.
+        where_to_find: Your own history. Include events in any country, at any time.
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 2
+        box: [5.60, 55.21, 88.80, 5.00]
+
+      - key: sold-weapons
+        item_number: "13."
+        label: >-
+          Have you EVER sold, provided, or transported weapons, or assisted any
+          person in selling, providing, or transporting weapons, which you knew
+          or believed would be used against another person?
+        meaning: >-
+          Whether you ever sold, gave or moved weapons that you knew or believed
+          would be used against someone, or helped someone do it.
+        options:
+          - label: "Yes"
+            text: >-
+              Choose this if any part is true. Explain in Part 7, and ask an
+              immigration attorney before you file.
+          - label: "No"
+            text: Choose this only if no part of the question is true for you.
+        why_asked: >-
+          USCIS uses these questions to look for past actions that can affect an
+          immigration application.
+        where_to_find: Your own history. Include events in any country, at any time.
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 2
+        box: [5.60, 60.46, 88.80, 3.40]
+
+      - key: weapons-training
+        item_number: "14."
+        label: >-
+          Have you EVER received any weapons training, paramilitary training, or
+          other military-type training?
+        meaning: >-
+          Whether you ever had training with weapons or military-style training,
+          in any country.
+        options:
+          - label: "Yes"
+            text: >-
+              Choose this if any part is true. Explain in Part 7, and ask an
+              immigration attorney before you file.
+          - label: "No"
+            text: Choose this only if no part of the question is true for you.
+        note: >-
+          Training during required military service counts. If you aren't sure
+          about other training, such as a sport shooting class, ask an
+          immigration attorney.
+        why_asked: >-
+          USCIS uses these questions to look for past actions that can affect an
+          immigration application.
+        where_to_find: Your own history. Include events in any country, at any time.
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 2
+        box: [5.60, 64.50, 88.80, 2.40]
+
+      - key: violated-status
+        item_number: "15."
+        label: >-
+          Have you EVER violated the terms of the nonimmigrant status you now
+          hold?
+        meaning: >-
+          Whether you ever broke the rules of your current status. Examples are
+          working without permission or staying past the date on your I-94.
+        options:
+          - label: "Yes"
+            text: >-
+              Talk to an immigration attorney before you file. Explain in Part
+              7.
+          - label: "No"
+            text: Choose this only if you followed all the rules of your status.
+        why_asked: USCIS generally approves only people who kept their status.
+        where_to_find: Your I-94, approval notices, and work and school history.
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 2
+        box: [5.60, 67.53, 88.80, 2.40]
+
+      - key: removal-proceedings
+        item_number: "16."
+        label: Are you now in removal proceedings?
+        meaning: >-
+          Whether there is a case in immigration court to make you leave the
+          United States.
+        options:
+          - label: "Yes"
+            text: >-
+              Talk to an immigration attorney before you file anything. Explain
+              in Part 7.
+          - label: "No"
+            text: Choose this if there is no court case.
+        note: >-
+          People in removal proceedings generally can't extend or change status
+          with this form.
+        why_asked: A court case can change which options you have.
+        where_to_find: >-
+          Look for a Notice to Appear (Form I-862), or check
+          acis.eoir.justice.gov.
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 2
+        box: [5.60, 70.56, 88.80, 2.40]
+
+      - key: employed
+        item_number: "17."
+        label: >-
+          Have you ever been employed in the United States since last admitted
+          or granted an extension or change of status?
+        meaning: >-
+          Whether you have worked in the United States since your latest entry,
+          extension or change of status.
+        options:
+          - label: "Yes"
+            text: In Part 7, describe every job you had.
+          - label: "No"
+            text: >-
+              In Part 7, explain who supports you. Include proof of the money. A
+              young child can say that a parent supports them.
+        note: >-
+          Both answers need an explanation in Part 7. If you worked without
+          permission, talk to an immigration attorney before you file.
+        why_asked: >-
+          It shows whether you had permission to work and how you support
+          yourself.
+        where_to_find: >-
+          Pay records, bank statements, or your spouse's or parent's proof of
+          income.
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 2
+        box: [5.60, 73.34, 88.80, 3.40]
+
+      - key: j-status
+        item_number: "18."
+        label: >-
+          Are you currently or have you ever been a J-1 exchange visitor or a
+          J-2 dependent of a J-1 exchange visitor?
+        meaning: Whether you ever had J-1 or J-2 status.
+        options:
+          - label: "Yes"
+            text: >-
+              In Part 7, list the dates you had J status. Include proof, such as
+              Form DS-2019.
+          - label: "No"
+            text: Choose this if you never had J status.
+        note: >-
+          Some people who had J status must live in their home country for two
+          years, or get a waiver, before they can change to another status. If
+          you were ever in J status, ask an immigration attorney.
+        why_asked: Some J visitors must return home before they can change status.
+        where_to_find: Old visas, Forms DS-2019 and I-94 records.
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 2
+        box: [5.60, 83.18, 88.80, 3.40]
+
+  - key: part-4
+    title: Part 4. Applicant's Contact Information, Certification, and Signature
+    fields:
+      - key: phone
+        item_number: "1."
+        label: Applicant's Daytime Telephone Number
+        meaning: >-
+          A phone number where USCIS can reach you during the day. For a child,
+          use the parent's number.
+        why_asked: USCIS may have questions about your application.
+        where_to_find: Your own phone number, with the area code.
+        example: 217-555-0125
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 3
+        box: [9.88, 16.91, 39.15, 2.03]
+
+      - key: mobile
+        item_number: "2."
+        label: Applicant's Mobile Telephone Number (if any)
+        meaning: >-
+          Your mobile phone number. For a child, use the parent's number. If you
+          don't have one, enter "N/A".
+        why_asked: USCIS may have questions about your application.
+        where_to_find: Your own phone number, with the area code.
+        example: 217-555-0125
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 3
+        box: [54.90, 16.91, 39.22, 2.03]
+
+      - key: email
+        item_number: "3."
+        label: Applicant's Email Address (if any)
+        meaning: >-
+          Your email address. For a child, use the parent's email. If you don't
+          have one, enter "N/A".
+        why_asked: USCIS may have questions about your application.
+        where_to_find: An email account you check often.
+        example: emily.doe@example.com
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 3
+        box: [9.88, 21.45, 39.15, 2.03]
+
+      - key: signature
+        item_number: "4."
+        label: Applicant's Signature
+        meaning: >-
+          The signature of the family member this form is for, by hand and in
+          black ink. It confirms that everything is complete, true and correct.
+        options:
+          - label: A child under 14
+            text: A parent or guardian can sign for the child.
+          - label: Everyone else
+            text: >-
+              Sign your own form. A legal guardian can sign for someone who
+              isn't mentally able to.
+        note: >-
+          The main applicant can't sign for a spouse. A stamped or typed name
+          isn't accepted.
+        why_asked: USCIS can't accept an unsigned form.
+        where_to_find: Read the whole form and the statement above the blank first.
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 3
+        box: [9.78, 39.63, 61.79, 2.03]
+
+      - key: signature-date
+        item_number: "4."
+        label: Date of Signature (mm/dd/yyyy)
+        meaning: The date this form is signed.
+        note: >-
+          Send this form together with Form I-539. Include proof of the
+          relationship, such as a birth or marriage certificate.
+        why_asked: It shows when the form was signed.
+        where_to_find: Use the actual date of signing.
+        example: 06/20/2030
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 3
+        box: [72.55, 39.63, 21.57, 2.03]
+
+  - key: interpreter
+    title: Part 5. Interpreter's Contact Information, Certification, and Signature
+    fields:
+      - key: interpreter-family-name
+        item_number: "1."
+        label: Interpreter's Family Name (Last Name)
+        meaning: >-
+          The last name of the person who read this form to you in another
+          language.
+        options:
+          - label: Someone translated the form for you
+            text: Your interpreter completes and signs this part.
+          - label: Nobody translated the form
+            text: Enter "N/A" in this part.
+        why_asked: It shows who translated the form for you.
+        where_to_find: Ask your interpreter.
+        example: N/A
+        who_to_ask: Ask your interpreter.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 3
+        box: [9.79, 52.39, 39.21, 2.15]
+
+      - key: interpreter-given-name
+        item_number: "1."
+        label: Interpreter's Given Name (First Name)
+        meaning: >-
+          Your interpreter's first name. If this doesn't apply to you, enter
+          "N/A".
+        why_asked: It shows who translated the form for you.
+        where_to_find: Ask your interpreter.
+        example: N/A
+        who_to_ask: Ask your interpreter.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 3
+        box: [50.02, 52.39, 44.10, 2.15]
+
+      - key: interpreter-business
+        item_number: "2."
+        label: Interpreter's Business or Organization Name
+        meaning: >-
+          Your interpreter's company or organization. If this doesn't apply to
+          you, enter "N/A".
+        why_asked: It shows who translated the form for you.
+        where_to_find: Ask your interpreter.
+        example: N/A
+        who_to_ask: Ask your interpreter.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 3
+        box: [9.79, 56.93, 39.21, 2.16]
+
+      - key: interpreter-phone
+        item_number: "3."
+        label: Interpreter's Daytime Telephone Number
+        meaning: >-
+          A phone number for your interpreter during the day. If this doesn't
+          apply to you, enter "N/A".
+        why_asked: It shows who translated the form for you.
+        where_to_find: Ask your interpreter.
+        example: N/A
+        who_to_ask: Ask your interpreter.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 3
+        box: [9.79, 65.27, 38.25, 2.15]
+
+      - key: interpreter-mobile
+        item_number: "4."
+        label: Interpreter's Mobile Telephone Number (if any)
+        meaning: >-
+          Your interpreter's mobile phone number. If this doesn't apply to you,
+          enter "N/A".
+        why_asked: It shows who translated the form for you.
+        where_to_find: Ask your interpreter.
+        example: N/A
+        who_to_ask: Ask your interpreter.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 3
+        box: [53.92, 65.39, 40.20, 2.03]
+
+      - key: interpreter-email
+        item_number: "5."
+        label: Interpreter's Email Address (if any)
+        meaning: >-
+          Your interpreter's email address. If this doesn't apply to you, enter
+          "N/A".
+        why_asked: It shows who translated the form for you.
+        where_to_find: Ask your interpreter.
+        example: N/A
+        who_to_ask: Ask your interpreter.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 3
+        box: [9.79, 69.94, 38.25, 2.03]
+
+      - key: interpreter-language
+        label: Interpreter's Certification - Language
+        meaning: >-
+          The language your interpreter used, besides English. If this doesn't
+          apply to you, enter "N/A".
+        why_asked: It shows who translated the form for you.
+        where_to_find: Ask your interpreter.
+        example: N/A
+        who_to_ask: Ask your interpreter.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 3
+        box: [49.02, 72.73, 29.41, 2.27]
+
+      - key: interpreter-signature
+        item_number: "6."
+        label: Interpreter's Signature
+        meaning: >-
+          Your interpreter signs here by hand. If you had no interpreter, nobody
+          signs here.
+        note: Don't sign here yourself. Your own signature goes in Part 4, item 4.
+        why_asked: >-
+          Your interpreter confirms that the translation was complete and
+          correct.
+        where_to_find: Ask your interpreter.
+        who_to_ask: Ask your interpreter.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 3
+        box: [9.80, 80.42, 61.79, 2.15]
+
+      - key: interpreter-date
+        item_number: "6."
+        label: Date of Signature (mm/dd/yyyy)
+        meaning: >-
+          The date your interpreter signs. If you had no interpreter, enter
+          "N/A".
+        why_asked: It shows who translated the form for you.
+        where_to_find: Ask your interpreter.
+        example: N/A
+        who_to_ask: Ask your interpreter.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 3
+        box: [72.55, 80.42, 21.57, 2.15]
+
+  - key: preparer
+    title: >-
+      Part 6. Contact Information, Declaration, and Signature of the Person
+      Preparing this Application, if Other Than the Applicant
+    fields:
+      - key: preparer-family-name
+        item_number: "1."
+        label: Preparer's Family Name (Last Name)
+        meaning: The last name of the person who completed this form for you.
+        options:
+          - label: Someone else completed the form
+            text: >-
+              They complete and sign this part, even if they are a friend or
+              relative.
+          - label: You completed the form yourself
+            text: Enter "N/A" in this part.
+        note: >-
+          If the same person was also your interpreter, they complete both this
+          part and Part 5.
+        why_asked: It shows who completed the form for you.
+        where_to_find: Ask the person who helped you.
+        example: N/A
+        who_to_ask: Ask the person who helped you.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 4
+        box: [9.81, 16.91, 38.26, 2.03]
+
+      - key: preparer-given-name
+        item_number: "1."
+        label: Preparer's Given Name (First Name)
+        meaning: >-
+          Your preparer's first name. If this doesn't apply to you, enter "N/A".
+        why_asked: It shows who completed the form for you.
+        where_to_find: Ask the person who helped you.
+        example: N/A
+        who_to_ask: Ask the person who helped you.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 4
+        box: [51.03, 16.91, 43.09, 2.03]
+
+      - key: preparer-business
+        item_number: "2."
+        label: Preparer's Business or Organization Name
+        meaning: >-
+          Your preparer's law firm or organization. If this doesn't apply to
+          you, enter "N/A".
+        why_asked: It shows who completed the form for you.
+        where_to_find: Ask the person who helped you.
+        example: N/A
+        who_to_ask: Ask the person who helped you.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 4
+        box: [9.81, 21.45, 38.26, 2.03]
+
+      - key: preparer-phone
+        item_number: "3."
+        label: Preparer's Daytime Telephone Number
+        meaning: >-
+          A phone number for your preparer during the day. If this doesn't apply
+          to you, enter "N/A".
+        why_asked: It shows who completed the form for you.
+        where_to_find: Ask the person who helped you.
+        example: N/A
+        who_to_ask: Ask the person who helped you.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 4
+        box: [9.78, 29.79, 38.25, 2.03]
+
+      - key: preparer-mobile
+        item_number: "4."
+        label: Preparer's Mobile Telephone Number (if any)
+        meaning: >-
+          Your preparer's mobile phone number. If this doesn't apply to you,
+          enter "N/A".
+        why_asked: It shows who completed the form for you.
+        where_to_find: Ask the person who helped you.
+        example: N/A
+        who_to_ask: Ask the person who helped you.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 4
+        box: [54.06, 29.79, 40.05, 2.03]
+
+      - key: preparer-email
+        item_number: "5."
+        label: Preparer's Email Address (if any)
+        meaning: >-
+          Your preparer's email address. If this doesn't apply to you, enter
+          "N/A".
+        why_asked: It shows who completed the form for you.
+        where_to_find: Ask the person who helped you.
+        example: N/A
+        who_to_ask: Ask the person who helped you.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 4
+        box: [9.78, 34.33, 38.25, 2.03]
+
+      - key: preparer-signature
+        item_number: "6."
+        label: Preparer's Signature
+        meaning: >-
+          Your preparer signs here by hand. If you had no preparer, nobody signs
+          here.
+        note: >-
+          Your preparer can't sign for you. Your own signature goes in Part 4,
+          item 4.
+        why_asked: Your preparer confirms that you reviewed the answers.
+        where_to_find: Ask the person who helped you.
+        who_to_ask: Ask the person who helped you.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 4
+        box: [9.80, 50.18, 61.79, 2.09]
+
+      - key: preparer-date
+        item_number: "6."
+        label: Date of Signature (mm/dd/yyyy)
+        meaning: The date your preparer signs. If you had no preparer, enter "N/A".
+        why_asked: It shows who completed the form for you.
+        where_to_find: Ask the person who helped you.
+        example: N/A
+        who_to_ask: Ask the person who helped you.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 4
+        box: [72.55, 50.24, 21.57, 2.03]
+
+  - key: additional
+    title: Part 7. Additional Information
+    fields:
+      - key: additional-family-name
+        item_number: "1."
+        label: Family Name (Last Name)
+        meaning: Your last name, the same as in Part 2.
+        note: >-
+          Use this page when an answer didn't fit, or when the form asked you to
+          explain.
+        why_asked: It connects the extra information to your application.
+        where_to_find: Copy it from Part 2.
+        example: DOE
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 5
+        box: [9.80, 18.30, 28.43, 2.15]
+
+      - key: additional-given-name
+        item_number: "1."
+        label: Given Name (First Name)
+        meaning: Your first name, the same as in Part 2.
+        why_asked: It connects the extra information to your application.
+        where_to_find: Copy it from Part 2.
+        example: EMMA
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 5
+        box: [39.22, 18.18, 28.43, 2.27]
+
+      - key: additional-middle-name
+        item_number: "1."
+        label: Middle Name (if applicable)
+        meaning: Your middle name, the same as in Part 2.
+        why_asked: It connects the extra information to your application.
+        where_to_find: Copy it from Part 2.
+        example: GRACE
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 5
+        box: [68.63, 18.30, 25.49, 2.15]
+
+      - key: additional-a-number
+        item_number: "2."
+        label: A-Number (if any)
+        meaning: Your A-Number. If you don't have one, enter "N/A".
+        why_asked: It connects the extra information to your application.
+        where_to_find: Copy it from Part 2.
+        example: N/A
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 5
+        box: [27.93, 21.21, 21.08, 2.27]
+
+      - key: additional-page
+        item_number: "3."
+        label: Page Number
+        meaning: The page with the question you are explaining.
+        why_asked: It shows which question the extra information answers.
+        where_to_find: Look at the question you are explaining.
+        example: "2"
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 5
+        box: [9.85, 26.63, 10.15, 2.16]
+
+      - key: additional-part
+        item_number: "3."
+        label: Part Number
+        meaning: The part with the question you are explaining.
+        why_asked: It shows which question the extra information answers.
+        where_to_find: Look at the question you are explaining.
+        example: "3"
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 5
+        box: [25.08, 26.52, 10.15, 2.27]
+
+      - key: additional-item
+        item_number: "3."
+        label: Item Number
+        meaning: The item number of the question you are explaining.
+        why_asked: It shows which question the extra information answers.
+        where_to_find: Look at the question you are explaining.
+        example: "17."
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 5
+        box: [40.31, 26.52, 10.15, 2.27]
+
+      - key: additional-text
+        item_number: "3."
+        label: Additional Information
+        meaning: Your explanation or extra information. Keep it short and factual.
+        note: This example explains a No answer in Part 3, item 17.
+        why_asked: It gives USCIS details that didn't fit elsewhere.
+        where_to_find: >-
+          Pay records, bank statements, or your spouse's or parent's proof of
+          income.
+        example: Emma is a child and has never worked. Emma's parents, John Smith Doe and Emily Jones Doe, support Emma. John works for Example Software Inc. in H-1B status and earns $110,000 per year. Copies of recent pay stubs are attached.
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 5
+        box: [9.80, 29.55, 84.28, 11.36]
+
+      - key: additional-more
+        item_number: "4. - 6."
+        label: More Additional Information
+        meaning: >-
+          Space for more explanations. Use one block for each question, and
+          enter "N/A" in any you don't need.
+        note: >-
+          If you still need more space, copy this page or attach a sheet. Put
+          your name, A-Number (if any), page, part and item number on each
+          sheet, then sign and date it.
+        why_asked: It gives USCIS details that didn't fit elsewhere.
+        where_to_find: Look for other answers that need explaining.
+        who_to_ask: Ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 5
+        box: [5.60, 41.90, 88.80, 49.40]

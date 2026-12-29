@@ -2,31 +2,6 @@ code: i-140
 title: Immigrant Petition for Alien Workers
 edition_date: 2024-06-07
 sections:
-  - key: attorney
-    title: To Be Completed by an Attorney or Accredited Representative
-    fields:
-      - key: attorney-box
-        label: For an Attorney or Accredited Representative
-        meaning: >-
-          Information about the attorney, if there is one. The attorney
-          completes this box.
-        options:
-          - label: An attorney or accredited representative is helping
-            text: They complete this box and attach Form G-28.
-          - label: Nobody is representing the petitioner
-            text: Leave this box blank.
-        note: >-
-          Form I-140 is one step toward an employment-based green card. Approval
-          doesn't give the worker a green card or permission to work. Those need
-          separate applications.
-        why_asked: It tells USCIS who represents the petitioner.
-        where_to_find: The attorney has this information.
-        who_to_ask: Ask an immigration attorney.
-        source_url: &instructions https://www.uscis.gov/sites/default/files/document/forms/i-140instr.pdf
-        last_reviewed: 2026-12-29
-        page: 1
-        box: [25.60, 31.10, 68.60, 6.80]
-
   - key: part-1
     title: Part 1. Information About the Person or Organization Filing This Petition
     fields:
@@ -43,6 +18,10 @@ sections:
             text: >-
               Enter your own last name. This is possible only for extraordinary
               ability or a National Interest Waiver.
+        note: >-
+          Form I-140 is one step toward an employment-based green card. Approval
+          doesn't give the worker a green card or permission to work. Those need
+          separate applications.
         why_asked: It shows who is filing the petition.
         where_to_find: Passport or other government ID.
         example: N/A
@@ -62,7 +41,7 @@ sections:
         where_to_find: Passport or other government ID.
         example: N/A
         who_to_ask: Ask an immigration attorney.
-        source_url: *instructions
+        source_url: &instructions https://www.uscis.gov/sites/default/files/document/forms/i-140instr.pdf
         last_reviewed: 2026-12-29
         page: 1
         box: [19.61, 53.03, 28.43, 2.27]
