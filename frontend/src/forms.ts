@@ -19,6 +19,6 @@ export const forms: FormInfo[] = [
     title: 'Petition for a Nonimmigrant Worker',
     usedFor: 'For H-1B',
     filedBy: 'Filed by your employer',
-    ready: false,
+    ready: true,
   },
 ]

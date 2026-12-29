@@ -281,6 +281,18 @@ footer {
     gap: 0.5rem;
   }
 
+  .pages {
+    position: relative;
+    overflow-x: auto;
+    padding: 3px;
+    scrollbar-width: none;
+  }
+
+  .pages button {
+    flex: 0 0 2.5rem;
+    padding: 0.5rem 0;
+  }
+
   .form-page {
     width: 220%;
     overflow: hidden;

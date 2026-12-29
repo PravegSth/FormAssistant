@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import type { FormGuide } from './api'
 import { FormPage } from './FormPage'
 
@@ -14,6 +14,18 @@ export function Guide({ form }: { form: FormGuide }) {
     return Math.max(0, steps.findIndex((step) => step.field.key === key))
   })
   const { section, field } = steps[index]
+  const pageRow = useRef<HTMLElement>(null)
+
+  // On phones the page buttons scroll sideways. Keep the current one in view.
+  useEffect(() => {
+    const row = pageRow.current
+    const button = row?.querySelector<HTMLElement>('[aria-current]')
+    if (!row || !button) return
+    row.scrollTo({
+      left: button.offsetLeft - (row.clientWidth - button.offsetWidth) / 2,
+      behavior: 'smooth',
+    })
+  }, [field.page])
 
   useEffect(() => {
     window.history.replaceState(null, '', `#${field.key}`)
@@ -54,7 +66,7 @@ export function Guide({ form }: { form: FormGuide }) {
 
       <main className="guide">
         <div className="form-column">
-          <nav className="pages" aria-label="Form pages">
+          <nav className="pages" ref={pageRow} aria-label="Form pages">
             <span>Page</span>
             {pages.map((page) => (
               <button
@@ -132,7 +144,7 @@ export function Guide({ form }: { form: FormGuide }) {
 
             <p className="source">
               <a href={field.source_url} target="_blank" rel="noreferrer">
-                Official instructions
+                Official source
               </a>{' '}
               · Form edition {form.edition_date} · Reviewed{' '}
               {field.last_reviewed}

@@ -22,8 +22,15 @@ export function FormPage({ imageFolder, fields, current, onSelect }: Props) {
     const isTall = box.offsetHeight + 24 > view.clientHeight
     const space = isTall ? 12 : (view.clientHeight - box.offsetHeight) / 2
 
+    // Some fields sit between the columns. Move right if the end is cut off.
+    let left = view.scrollWidth * columnCenter - view.clientWidth / 2
+    if (box.offsetWidth < view.clientWidth) {
+      const boxEnd = box.offsetLeft + box.offsetWidth
+      left = Math.max(left, boxEnd + 8 - view.clientWidth)
+    }
+
     view.scrollTo({
-      left: view.scrollWidth * columnCenter - view.clientWidth / 2,
+      left,
       top: box.offsetTop - space,
       behavior: 'smooth',
     })

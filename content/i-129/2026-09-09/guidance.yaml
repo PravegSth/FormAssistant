@@ -1,0 +1,3603 @@
+code: i-129
+title: Petition for a Nonimmigrant Worker
+edition_date: 2026-09-09
+sections:
+  - key: part-1
+    title: Part 1. Petitioner Information
+    fields:
+      - key: petitioner-individual-name
+        item_number: "1."
+        label: Legal Name of Individual Petitioner
+        meaning: >-
+          The petitioner is the employer asking USCIS to approve the worker. Use
+          this row only if the employer is a person, not a company.
+        options:
+          - label: A company or organization is filing
+            text: >-
+              This doesn't apply, so enter "N/A" and complete item 2 instead.
+          - label: A person is filing in their own name
+            text: Enter that person's full legal name and skip item 2.
+        note: >-
+          If you are the worker, your employer completes and signs this form.
+          This guide can help you understand it and check the details about you.
+        why_asked: USCIS needs to know who is responsible for the petition.
+        where_to_find: Use the employer's official records.
+        who_to_ask: If you aren't sure who the petitioner is, ask an immigration attorney.
+        source_url: &instructions https://www.uscis.gov/sites/default/files/document/forms/i-129instr.pdf
+        last_reviewed: 2026-12-28
+        page: 1
+        box: [5.6, 42.6, 89.0, 6.4]
+
+      - key: company-name
+        item_number: "2."
+        label: Company or Organization Name
+        meaning: The full legal name of the employer that is hiring the worker.
+        note: >-
+          Use the legal name, not only a brand or store name. If a person is
+          filing instead of a company, enter "N/A".
+        why_asked: USCIS checks that the employer is a real organization.
+        where_to_find: Business registration papers, tax returns or the IRS letter with the FEIN.
+        example: EXAMPLE SOFTWARE INC.
+        who_to_ask: Ask the company's owner, accountant or immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 1
+        box: [9.80, 52.27, 84.31, 2.27]
+
+      - key: petitioner-in-care-of
+        item_number: "3."
+        label: Mailing Address - In Care Of Name
+        meaning: >-
+          A person or department that should receive the mail for the employer.
+          If there isn't one, enter "N/A".
+        why_asked: It helps USCIS mail reach the right person.
+        where_to_find: Ask who handles immigration mail at the company.
+        example: JANE MILLER
+        who_to_ask: Ask the company's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 1
+        box: [9.80, 59.85, 84.31, 2.27]
+
+      - key: petitioner-street
+        item_number: "3."
+        label: Mailing Address - Street Number and Name
+        meaning: >-
+          The street address of the employer's primary office in the United
+          States.
+        note: >-
+          Use the primary office even if the worker will work somewhere else.
+          The work location is asked for later, in Part 5.
+        why_asked: USCIS sends notices about the petition to this address.
+        where_to_find: The company's website, lease or tax returns.
+        example: 500 MARKET STREET
+        who_to_ask: Ask the company's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 1
+        box: [9.80, 64.39, 54.94, 2.27]
+
+      - key: petitioner-unit
+        item_number: "3."
+        label: Mailing Address - Apt., Ste. or Flr.
+        meaning: Whether the office has an apartment, suite or floor number.
+        options:
+          - label: The office has a unit number
+            text: Select the matching box and enter the number.
+          - label: The office has no unit number
+            text: Don't select a box, and enter "N/A" for the number.
+        why_asked: It helps USCIS mail reach the right office.
+        where_to_find: The company's lease or recent business mail.
+        who_to_ask: Ask the company's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 1
+        box: [65.4, 62.6, 28.9, 4.3]
+
+      - key: petitioner-city
+        item_number: "3."
+        label: Mailing Address - City or Town
+        meaning: The city or town of the employer's primary office.
+        why_asked: USCIS sends notices about the petition to this address.
+        where_to_find: The company's lease or recent business mail.
+        example: SPRINGFIELD
+        who_to_ask: Ask the company's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 1
+        box: [9.80, 68.94, 54.94, 2.27]
+
+      - key: petitioner-state
+        item_number: "3."
+        label: Mailing Address - State
+        meaning: The two-letter code for the state.
+        why_asked: USCIS sends notices about the petition to this address.
+        where_to_find: Pick it from the list on the form.
+        example: IL
+        who_to_ask: Ask the company's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 1
+        box: [65.69, 68.94, 8.82, 2.27]
+
+      - key: petitioner-zip
+        item_number: "3."
+        label: Mailing Address - ZIP Code
+        meaning: The five-digit ZIP Code of the employer's primary office.
+        why_asked: USCIS sends notices about the petition to this address.
+        where_to_find: Use the ZIP Code Lookup link on the form if you aren't sure.
+        example: "62701"
+        who_to_ask: Ask the company's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 1
+        box: [75.49, 68.94, 18.63, 2.27]
+
+      - key: petitioner-province
+        item_number: "3."
+        label: Mailing Address - Province and Postal Code
+        meaning: >-
+          These two blanks are for addresses outside the United States. For a
+          U.S. office, enter "N/A" in both.
+        why_asked: Some countries use provinces and postal codes instead of states and ZIP Codes.
+        where_to_find: You don't need to look for anything if the office is in the United States.
+        who_to_ask: >-
+          If the employer has no office in the United States, ask an immigration
+          attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 1
+        box: [9.4, 71.9, 46.8, 4.2]
+
+      - key: petitioner-country
+        item_number: "3."
+        label: Mailing Address - Country
+        meaning: The country of the employer's primary office.
+        why_asked: It completes the mailing address.
+        where_to_find: The instructions ask for the primary office within the United States.
+        example: UNITED STATES
+        who_to_ask: >-
+          If the employer has no office in the United States, ask an immigration
+          attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 1
+        box: [56.86, 73.48, 37.26, 2.27]
+
+      - key: petitioner-daytime-phone
+        item_number: "4."
+        label: Daytime Telephone Number
+        meaning: A phone number where USCIS can reach the employer during the day.
+        why_asked: USCIS may have questions about the petition or the job.
+        where_to_find: Use the number of someone at the company who knows about this petition.
+        example: 217-555-0100
+        who_to_ask: Ask the company's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 1
+        box: [9.80, 81.06, 22.55, 2.27]
+
+      - key: petitioner-mobile-phone
+        item_number: "4."
+        label: Mobile Telephone Number
+        meaning: >-
+          The employer's mobile number. If there isn't one, enter "N/A".
+        why_asked: USCIS may have questions about the petition or the job.
+        where_to_find: Use a work mobile number if the company has one.
+        example: 217-555-0101
+        who_to_ask: Ask the company's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 1
+        box: [33.33, 81.06, 21.57, 2.27]
+
+      - key: petitioner-email
+        item_number: "4."
+        label: Email Address (if any)
+        meaning: >-
+          The employer's email address. If there isn't one, enter "N/A".
+        note: >-
+          Use the employer's email, not the worker's. Choose an address that
+          someone checks often.
+        why_asked: USCIS may have questions about the petition or the job.
+        where_to_find: Ask who handles immigration matters at the company.
+        example: hr@example.com
+        who_to_ask: Ask the company's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 1
+        box: [55.88, 81.12, 38.24, 2.27]
+
+      - key: petitioner-fein
+        item_number: "5."
+        label: Federal Employer Identification Number (FEIN)
+        meaning: >-
+          The nine-digit tax number the IRS gave the employer. It is also called
+          an EIN.
+        why_asked: USCIS uses it to identify the employer and check its records.
+        where_to_find: >-
+          The IRS letter that assigned the number, or a past business tax
+          return.
+        example: 12-3456789
+        who_to_ask: >-
+          Ask the company's accountant. If the number is lost, the employer can
+          call the IRS business line at 800-829-4933.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 1
+        box: [11.76, 88.64, 32.35, 2.27]
+
+      - key: petitioner-nonprofit
+        item_number: "6."
+        label: Are you a nonprofit organized as tax exempt or a governmental research organization?
+        meaning: Whether the employer is one of these types of organization.
+        options:
+          - label: "Yes"
+            text: >-
+              Choose this if the employer is a tax-exempt nonprofit or a
+              governmental research organization. Many colleges and research
+              hospitals are.
+          - label: "No"
+            text: Choose this for a regular business that works for profit.
+        note: >-
+          The answer can change the filing fees. Include proof, such as the IRS
+          letter confirming that the employer is tax exempt.
+        why_asked: These employers may pay lower fees.
+        where_to_find: The employer's IRS determination letter.
+        who_to_ask: >-
+          Fee rules are detailed, so check with the company's accountant or an
+          immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 1
+        box: [5.6, 91.3, 88.8, 2.2]
+
+      - key: petitioner-itin
+        item_number: "7."
+        label: Individual IRS Tax Number
+        meaning: >-
+          A tax number the IRS gives to people who can't get a Social Security
+          number. It is also called an ITIN.
+        options:
+          - label: A company or organization is filing
+            text: This doesn't apply, so enter "N/A".
+          - label: A person is filing in their own name
+            text: Enter that person's ITIN. If they don't have one, enter "N/A".
+        note: This asks about the employer. Don't enter the worker's number here.
+        why_asked: USCIS uses it to identify an employer who is a person.
+        where_to_find: The IRS letter that assigned the number, or a past tax return.
+        who_to_ask: Ask the employer's accountant.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 2
+        box: [11.76, 10.61, 21.59, 2.27]
+
+      - key: petitioner-ssn
+        item_number: "8."
+        label: U.S. Social Security Number (if any)
+        meaning: The Social Security number of an employer who is a person.
+        options:
+          - label: A company or organization is filing
+            text: This doesn't apply, so enter "N/A".
+          - label: A person is filing in their own name
+            text: >-
+              Enter that person's Social Security number. If they don't have one,
+              enter "N/A".
+        note: This asks about the employer. Don't enter the worker's number here.
+        why_asked: USCIS uses it to identify an employer who is a person.
+        where_to_find: The person's Social Security card or tax return.
+        who_to_ask: Ask the employer's accountant.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 2
+        box: [41.18, 10.61, 21.56, 2.27]
+
+  - key: part-2
+    title: Part 2. Information About This Petition
+    fields:
+      - key: classification
+        item_number: "1."
+        label: Requested Nonimmigrant Classification
+        meaning: >-
+          The type of work status the employer wants for the worker. For a
+          regular H-1B job, enter "H-1B".
+        note: >-
+          A few special cases use other codes, such as H-1B2 for certain defense
+          projects and H-1B3 for fashion models. Citizens of Chile and Singapore
+          may use H-1B1, which has different rules.
+        why_asked: It tells USCIS which rules and supplements apply.
+        where_to_find: The official instructions list the code for each type of work.
+        example: H-1B
+        who_to_ask: If you aren't sure which one fits, ask an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 2
+        box: [55.88, 18.18, 38.24, 2.27]
+
+      - key: basis-for-classification
+        item_number: "2."
+        label: Basis for Classification (select only one box)
+        meaning: >-
+          How this job relates to the status the worker has now. The worker is
+          called the beneficiary on this form.
+        options:
+          - label: a. New employment
+            text: >-
+              Choose this if the worker is outside the United States without a
+              status, or is changing from a different status. For example, a
+              student moving from F-1 OPT to H-1B, even with the same employer.
+          - label: b. Continuation without change
+            text: >-
+              Choose this if the worker already has H-1B with this employer and
+              nothing about the job has changed.
+          - label: c. Change in previously approved employment
+            text: >-
+              Choose this for a small change to an approved job, such as a new
+              job title with the same duties.
+          - label: d. New concurrent employment
+            text: >-
+              Choose this if the worker is keeping their current H-1B job and
+              adding a second one with this employer.
+          - label: e. Change of employer
+            text: >-
+              Choose this if the worker already has H-1B with another employer
+              and is moving to this employer.
+          - label: f. Amended petition
+            text: >-
+              Choose this if something important about an approved job has
+              changed.
+        why_asked: It tells USCIS what kind of request this is.
+        where_to_find: Ask the worker for their latest I-94 and any I-797 approval notice.
+        who_to_ask: >-
+          The difference between c. and f. can be hard to judge, so ask an
+          immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 2
+        box: [5.6, 21.0, 89.0, 15.8]
+
+      - key: recent-receipt-number
+        item_number: "3."
+        label: Most Recent Petition or Application Receipt Number for the Beneficiary
+        meaning: >-
+          The number USCIS gave the worker's most recent petition or application.
+          It has three letters and ten numbers.
+        options:
+          - label: The worker has a receipt number
+            text: Enter all 13 characters without dashes or spaces.
+          - label: No receipt number exists
+            text: Enter "None". The form asks for that word here instead of "N/A".
+        why_asked: It helps USCIS find the worker's earlier records.
+        where_to_find: Near the top of a USCIS Form I-797 receipt or approval notice.
+        example: IOE0123456789
+        who_to_ask: >-
+          If the worker has several receipt numbers, such as one from an OPT
+          application, ask an immigration attorney which one to use.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 2
+        box: [62.75, 37.88, 30.78, 2.28]
+
+      - key: requested-action
+        item_number: "4."
+        label: Requested Action (select only one box)
+        meaning: What the employer wants USCIS to do if it approves the petition.
+        options:
+          - label: a. Notify the office in Part 4
+            text: >-
+              Choose this if the worker is outside the United States, or will
+              leave to get a visa before starting.
+          - label: b. Change status and extend the stay
+            text: >-
+              Choose this if the worker is in the United States in a different
+              status and wants to change without leaving. For example, from F-1
+              to H-1B. You must also select "New employment" in item 2.
+          - label: c. Extend the stay
+            text: >-
+              Choose this if the worker is in the United States in H-1B and needs
+              more time.
+          - label: d. Amend the stay
+            text: >-
+              Choose this if the worker is in the United States in H-1B and
+              doesn't need more time.
+          - label: e. and f. Free trade agreement
+            text: These are for TN and H-1B1 workers, not for regular H-1B.
+        note: >-
+          If the worker plans to travel while a change of status is pending, talk
+          to an immigration attorney first. Leaving can affect the request.
+        why_asked: >-
+          It decides whether the worker can change or extend status from inside
+          the United States.
+        where_to_find: Ask the worker where they are now and what status they have.
+        who_to_ask: Ask an immigration attorney if you aren't sure.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 2
+        box: [5.6, 41.5, 89.0, 24.7]
+
+      - key: total-workers
+        item_number: "5."
+        label: Total Number of Workers Included in This Petition
+        meaning: >-
+          How many workers this form is for. For H-1B, enter "1".
+        note: >-
+          H-1B isn't one of the types that can include several workers, so each
+          H-1B worker needs a separate petition.
+        why_asked: Some other work statuses allow several workers on one form.
+        where_to_find: You don't need to look for anything for H-1B.
+        example: "1"
+        who_to_ask: Ask an immigration attorney if the employer is hiring several people.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 2
+        box: [69.61, 66.67, 24.51, 2.27]
+
+  - key: part-3
+    title: Part 3. Beneficiary Information
+    fields:
+      - key: named-or-unnamed
+        item_number: "1."
+        label: Type of Beneficiaries Requested (select only one box)
+        meaning: Whether the form names the worker.
+        options:
+          - label: Named
+            text: Choose this for H-1B. The worker must be named.
+          - label: Unnamed
+            text: This is only for some H-2A and H-2B petitions.
+        why_asked: Some seasonal employers can file before they know who they will hire.
+        where_to_find: You don't need to look for anything for H-1B.
+        who_to_ask: Ask an immigration attorney if you aren't sure.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 2
+        box: [5.6, 76.5, 89.0, 2.3]
+
+      - key: entertainment-group-name
+        item_number: "2."
+        label: If an Entertainment Group, Provide the Group Name
+        meaning: >-
+          This is for performing groups, such as a band or dance company. For
+          H-1B, enter "N/A".
+        why_asked: Other work statuses cover groups that perform together.
+        where_to_find: You don't need to look for anything for H-1B.
+        who_to_ask: Ask an immigration attorney if you aren't sure.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 2
+        box: [9.80, 81.06, 84.31, 2.27]
+
+      - key: beneficiary-family-name
+        item_number: "3."
+        label: Name of Beneficiary - Family Name (Last Name)
+        meaning: The worker's legal last name. From here on, Part 3 is about the worker.
+        why_asked: USCIS uses the name to identify the worker and check records.
+        where_to_find: The worker's passport.
+        example: DOE
+        who_to_ask: >-
+          If the worker's documents show different names, ask an immigration
+          attorney which one to use.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 2
+        box: [9.80, 87.88, 34.31, 2.27]
+
+      - key: beneficiary-given-name
+        item_number: "3."
+        label: Name of Beneficiary - Given Name (First Name)
+        meaning: The worker's legal first name, not a nickname.
+        why_asked: USCIS uses the name to identify the worker and check records.
+        where_to_find: The worker's passport.
+        example: JOHN
+        who_to_ask: >-
+          If the worker's documents show different names, ask an immigration
+          attorney which one to use.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 2
+        box: [45.10, 87.88, 26.47, 2.27]
+
+      - key: beneficiary-middle-name
+        item_number: "3."
+        label: Name of Beneficiary - Middle Name
+        meaning: >-
+          The worker's legal middle name. If the worker doesn't have a middle
+          name, enter "N/A".
+        why_asked: USCIS uses the name to identify the worker and check records.
+        where_to_find: The worker's passport.
+        example: SMITH
+        who_to_ask: >-
+          If the worker's documents show different names, ask an immigration
+          attorney which one to use.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 2
+        box: [72.55, 87.88, 21.57, 2.27]
+
+      - key: other-family-name
+        item_number: "4."
+        label: Other Names Used - Family Name (Last Name)
+        meaning: >-
+          Any other last name the worker has used, such as a maiden name or a
+          name from an earlier marriage. If the worker never used another name,
+          enter "N/A".
+        note: >-
+          Use one row for each other name. If three rows aren't enough, add the
+          rest in Part 9.
+        why_asked: Older records may be under a different name.
+        where_to_find: >-
+          Ask the worker. Older passports, school records and marriage
+          certificates can help.
+        example: DOE
+        who_to_ask: >-
+          Ask the worker, or an immigration attorney if the documents don't
+          match.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 3
+        box: [9.80, 14.39, 34.31, 2.27]
+
+      - key: other-given-name
+        item_number: "4."
+        label: Other Names Used - Given Name (First Name)
+        meaning: >-
+          Any other first name the worker has used. Nicknames count too. If
+          there isn't one, enter "N/A".
+        why_asked: Older records may be under a different name.
+        where_to_find: Ask the worker.
+        example: JOHNNY
+        who_to_ask: >-
+          Ask the worker, or an immigration attorney if the documents don't
+          match.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 3
+        box: [45.10, 14.39, 26.47, 2.27]
+
+      - key: other-middle-name
+        item_number: "4."
+        label: Other Names Used - Middle Name
+        meaning: >-
+          The middle name that goes with the other name in the same row. If
+          there isn't one, enter "N/A".
+        why_asked: Older records may be under a different name.
+        where_to_find: Ask the worker.
+        example: SMITH
+        who_to_ask: >-
+          Ask the worker, or an immigration attorney if the documents don't
+          match.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 3
+        box: [72.55, 14.39, 21.55, 2.27]
+
+      - key: beneficiary-birth-date
+        item_number: "5."
+        label: Date of Birth (mm/dd/yyyy)
+        meaning: >-
+          The worker's date of birth. Enter the month first, then the day and
+          the year.
+        why_asked: USCIS uses it to identify the worker and check records.
+        where_to_find: The worker's passport.
+        example: 01/15/2002
+        who_to_ask: >-
+          Ask the worker, or an immigration attorney if the documents don't
+          match.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 3
+        box: [9.80, 25.76, 21.57, 2.27]
+
+      - key: beneficiary-sex
+        item_number: "5."
+        label: Sex
+        meaning: >-
+          The instructions say to select male or female as shown on the worker's
+          birth certificate issued at the time of birth, or the one issued
+          closest to that time.
+        why_asked: USCIS uses it to identify the worker and check records.
+        where_to_find: The worker's birth certificate.
+        who_to_ask: >-
+          Ask the worker, or an immigration attorney if the documents don't
+          match.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 3
+        box: [32.80, 24.20, 17.20, 4.00]
+
+      - key: beneficiary-ssn
+        item_number: "5."
+        label: U.S. Social Security Number (if any)
+        meaning: >-
+          The worker's 9-digit Social Security number. If the worker doesn't
+          have one, enter "N/A".
+        note: Many students get one when they start working on OPT.
+        why_asked: USCIS uses it to identify the worker and check records.
+        where_to_find: The worker's Social Security card.
+        example: "000123456"
+        who_to_ask: >-
+          Ask the worker, or an immigration attorney if the documents don't
+          match.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 3
+        box: [53.92, 25.76, 21.61, 2.27]
+
+      - key: beneficiary-a-number
+        item_number: "5."
+        label: Alien Registration Number (A-Number)
+        meaning: >-
+          A number that identifies the worker's immigration records. Not
+          everyone has one. If the worker doesn't, enter "N/A".
+        why_asked: USCIS uses it to identify the worker and check records.
+        where_to_find: >-
+          If the worker has had an EAD, it is the 9-digit "USCIS#" printed on
+          the card.
+        example: "012345678"
+        who_to_ask: >-
+          Ask the worker, or an immigration attorney if the documents don't
+          match.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 3
+        box: [14.73, 30.30, 21.08, 2.27]
+
+      - key: beneficiary-birth-country
+        item_number: "5."
+        label: Country of Birth
+        meaning: The country where the worker was born.
+        note: This can be different from the country of citizenship.
+        why_asked: USCIS uses it to identify the worker and check records.
+        where_to_find: The worker's passport or birth certificate.
+        example: CANADA
+        who_to_ask: >-
+          Ask the worker, or an immigration attorney if the documents don't
+          match.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 3
+        box: [37.25, 30.30, 56.86, 2.27]
+
+      - key: beneficiary-birth-province
+        item_number: "5."
+        label: Province of Birth
+        meaning: >-
+          The state or province where the worker was born. If the country
+          doesn't have states or provinces, enter "N/A".
+        why_asked: USCIS uses it to identify the worker and check records.
+        where_to_find: The worker's birth certificate.
+        example: ONTARIO
+        who_to_ask: >-
+          Ask the worker, or an immigration attorney if the documents don't
+          match.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 3
+        box: [9.80, 34.85, 40.20, 2.27]
+
+      - key: beneficiary-citizenship
+        item_number: "5."
+        label: Country of Citizenship or Nationality
+        meaning: The country where the worker is a citizen now.
+        note: >-
+          If the worker is a citizen of more than one country, ask an
+          immigration attorney how to answer. It should fit the passport used
+          for this petition.
+        why_asked: USCIS uses it to identify the worker and check records.
+        where_to_find: The worker's passport.
+        example: CANADA
+        who_to_ask: >-
+          Ask the worker, or an immigration attorney if the documents don't
+          match.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 3
+        box: [50.98, 34.85, 43.14, 2.27]
+
+      - key: last-arrival-date
+        item_number: "6."
+        label: Date of Last Arrival (mm/dd/yyyy)
+        meaning: >-
+          The date the worker most recently entered the United States. Item 6 is
+          only for a worker who is in the United States now. If the worker is
+          outside the United States, item 6 doesn't apply, so enter "N/A".
+        why_asked: USCIS compares it with the worker's travel records.
+        where_to_find: The worker's I-94 record at cbp.gov/i94.
+        example: 08/15/2024
+        who_to_ask: >-
+          Ask the worker, or an immigration attorney if the documents don't
+          match.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 3
+        box: [9.80, 41.74, 22.55, 2.27]
+
+      - key: i94-number
+        item_number: "6."
+        label: I-94 Arrival-Departure Record Number
+        meaning: >-
+          The 11-character number on the worker's most recent I-94. The I-94 is
+          the record of entering the United States. If the worker is outside the
+          United States, item 6 doesn't apply, so enter "N/A".
+        note: >-
+          If USCIS gave the worker a newer I-94, such as one attached to an
+          approval notice, ask an immigration attorney which number to use.
+        why_asked: It shows how and when the worker entered.
+        where_to_find: The worker can look it up for free at cbp.gov/i94.
+        example: 123456789A1
+        who_to_ask: >-
+          Ask the worker, or an immigration attorney if the documents don't
+          match.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 3
+        box: [36.27, 41.74, 26.23, 2.27]
+
+      - key: passport-number
+        item_number: "6."
+        label: Passport or Travel Document Number
+        meaning: >-
+          The number of the passport or travel document the worker used to
+          travel to the United States. If the worker is outside the United
+          States, item 6 doesn't apply, so enter "N/A".
+        note: >-
+          The instructions say to use the document used for travel, even if it
+          has expired. If the worker has a newer passport too, ask an
+          immigration attorney how to show both.
+        why_asked: USCIS uses it to identify the worker and check records.
+        where_to_find: The photo page of the worker's passport.
+        example: AB123456
+        who_to_ask: >-
+          Ask the worker, or an immigration attorney if the documents don't
+          match.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 3
+        box: [63.73, 41.74, 30.39, 2.27]
+
+      - key: passport-issued
+        item_number: "6."
+        label: Date Passport or Travel Document Issued (mm/dd/yyyy)
+        meaning: >-
+          The date the passport or travel document was issued. If the worker is
+          outside the United States, item 6 doesn't apply, so enter "N/A".
+        note: >-
+          Many countries print the day before the month. Enter the month first
+          here.
+        why_asked: USCIS uses it to identify the worker and check records.
+        where_to_find: The photo page of the worker's passport.
+        example: 07/01/2020
+        who_to_ask: >-
+          Ask the worker, or an immigration attorney if the documents don't
+          match.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 3
+        box: [9.80, 47.73, 22.55, 2.27]
+
+      - key: passport-expires
+        item_number: "6."
+        label: Date Passport or Travel Document Expires (mm/dd/yyyy)
+        meaning: >-
+          The date the passport or travel document expires. If the worker is
+          outside the United States, item 6 doesn't apply, so enter "N/A".
+        note: >-
+          Many countries print the day before the month. Enter the month first
+          here.
+        why_asked: USCIS checks how long the document is valid.
+        where_to_find: The photo page of the worker's passport.
+        example: 06/30/2030
+        who_to_ask: >-
+          Ask the worker, or an immigration attorney if the documents don't
+          match.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 3
+        box: [33.33, 47.73, 21.57, 2.27]
+
+      - key: passport-country
+        item_number: "6."
+        label: Passport or Travel Document Country of Issuance
+        meaning: >-
+          The country that issued the passport or travel document. If the worker
+          is outside the United States, item 6 doesn't apply, so enter "N/A".
+        why_asked: USCIS uses it to identify the worker and check records.
+        where_to_find: The photo page of the worker's passport.
+        example: CANADA
+        who_to_ask: >-
+          Ask the worker, or an immigration attorney if the documents don't
+          match.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 3
+        box: [55.88, 47.73, 38.24, 2.27]
+
+      - key: current-status
+        item_number: "6."
+        label: Current Nonimmigrant Status
+        meaning: >-
+          The immigration status the worker has today. If the worker is outside
+          the United States, item 6 doesn't apply, so enter "N/A".
+        note: >-
+          A student working on OPT is still in F-1 status. OPT is a work
+          permission, not a separate status.
+        why_asked: >-
+          USCIS checks whether the worker can change or extend status from
+          inside the United States.
+        where_to_find: >-
+          The worker's I-94, or the newest approval notice (Form I-797).
+        example: F-1
+        who_to_ask: Ask an immigration attorney if you aren't sure.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 3
+        box: [9.80, 52.27, 56.86, 2.27]
+
+      - key: status-expires
+        item_number: "6."
+        label: Date Status Expires (mm/dd/yyyy) or D/S
+        meaning: >-
+          The date the worker's current status ends, as shown on the I-94. If
+          the worker is outside the United States, item 6 doesn't apply, so
+          enter "N/A".
+        options:
+          - label: The I-94 shows a date
+            text: Enter that date.
+          - label: The I-94 shows D/S
+            text: >-
+              Enter "D/S". It means "duration of status", which is common for
+              F-1 students.
+        note: This isn't the visa's expiration date. The two can be different.
+        why_asked: >-
+          USCIS checks whether the petition is filed while the worker's status
+          is still valid.
+        where_to_find: The worker's I-94 record at cbp.gov/i94.
+        example: D/S
+        who_to_ask: Ask an immigration attorney if you aren't sure.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 3
+        box: [67.65, 52.27, 26.47, 2.27]
+
+      - key: sevis-number
+        item_number: "6."
+        label: >-
+          Student and Exchange Visitor Information System (SEVIS) Number (if
+          any)
+        meaning: >-
+          The number that identifies the worker's student or exchange visitor
+          record. It starts with "N". If the worker never had one, enter "N/A".
+        why_asked: USCIS uses it to check the worker's student record.
+        where_to_find: The top of the worker's Form I-20 or DS-2019.
+        example: N0012345678
+        who_to_ask: >-
+          The worker can ask their school's international student office (DSO).
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 3
+        box: [9.80, 58.33, 43.14, 2.27]
+
+      - key: ead-number
+        item_number: "6."
+        label: Employment Authorization Document (EAD) Number (if any)
+        meaning: >-
+          The card number on the worker's EAD, which is the work permit card. If
+          the worker doesn't have one, enter "N/A".
+        note: This isn't the "USCIS#" on the same card. That number is the A-Number.
+        why_asked: It shows how the worker is allowed to work now.
+        where_to_find: >-
+          The worker's EAD card. The number has three letters and ten digits,
+          and is usually labeled "Card#".
+        example: IOE9876543210
+        who_to_ask: >-
+          Ask the worker, or an immigration attorney if the documents don't
+          match.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 3
+        box: [53.92, 58.33, 40.20, 2.27]
+
+      - key: worker-street
+        item_number: "7."
+        label: Current Residential U.S. Address - Street Number and Name
+        meaning: >-
+          The street address where the worker lives in the United States. If the
+          worker doesn't live in the United States, enter "N/A".
+        note: >-
+          Enter the worker's home, not the employer's office. A P.O. Box isn't
+          allowed here.
+        why_asked: USCIS needs to know where the worker lives now.
+        where_to_find: The worker's lease or a recent bill.
+        example: 123 MAIN STREET
+        who_to_ask: >-
+          Ask the worker, or an immigration attorney if the documents don't
+          match.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 3
+        box: [9.81, 65.23, 54.93, 2.27]
+
+      - key: worker-unit
+        item_number: "7."
+        label: Current Residential U.S. Address - Apt., Ste. or Flr.
+        meaning: Whether the worker's home has an apartment, suite or floor number.
+        options:
+          - label: The home has a unit number
+            text: Select the matching box and enter the number.
+          - label: The home has no unit number
+            text: Don't select a box, and enter "N/A" for the number.
+        why_asked: USCIS needs to know where the worker lives now.
+        where_to_find: The worker's lease or a recent bill.
+        who_to_ask: >-
+          Ask the worker, or an immigration attorney if the documents don't
+          match.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 3
+        box: [65.40, 63.50, 28.90, 4.20]
+
+      - key: worker-city
+        item_number: "7."
+        label: Current Residential U.S. Address - City or Town
+        meaning: The city or town where the worker lives.
+        why_asked: USCIS needs to know where the worker lives now.
+        where_to_find: The worker's lease or a recent bill.
+        example: SPRINGFIELD
+        who_to_ask: >-
+          Ask the worker, or an immigration attorney if the documents don't
+          match.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 3
+        box: [9.81, 69.70, 54.93, 2.27]
+
+      - key: worker-state
+        item_number: "7."
+        label: Current Residential U.S. Address - State
+        meaning: The two-letter code for the state where the worker lives.
+        why_asked: USCIS needs to know where the worker lives now.
+        where_to_find: Pick it from the list on the form.
+        example: IL
+        who_to_ask: >-
+          Ask the worker, or an immigration attorney if the documents don't
+          match.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 3
+        box: [65.69, 69.70, 8.82, 2.27]
+
+      - key: worker-zip
+        item_number: "7."
+        label: Current Residential U.S. Address - ZIP Code
+        meaning: The ZIP Code of the worker's home.
+        why_asked: USCIS needs to know where the worker lives now.
+        where_to_find: The worker's lease or a recent bill.
+        example: "62701"
+        who_to_ask: >-
+          Ask the worker, or an immigration attorney if the documents don't
+          match.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 3
+        box: [75.49, 69.70, 18.57, 2.27]
+
+  - key: part-4
+    title: Part 4. Processing Information
+    fields:
+      - key: office-type
+        item_number: "1.a."
+        label: Type of Office (select only one box)
+        meaning: >-
+          The U.S. office that should be told if the petition is approved and
+          the worker needs to enter from outside the United States.
+        options:
+          - label: Consulate
+            text: >-
+              Choose this if the worker would apply for a visa at a U.S. embassy
+              or consulate. Most workers need a visa.
+          - label: Pre-flight inspection
+            text: >-
+              This is for a worker who doesn't need a visa and would be
+              inspected by U.S. officers at an airport abroad before the flight.
+          - label: Port of Entry
+            text: >-
+              This is for a worker who doesn't need a visa and would be
+              inspected on arrival in the United States. For example, many
+              Canadian citizens.
+        note: >-
+          Complete this even if the worker is changing status inside the United
+          States. USCIS uses it if the change of status can't be granted.
+        why_asked: >-
+          That office may need the approval before the worker can get a visa or
+          enter.
+        where_to_find: Ask the worker where they would apply for a visa.
+        who_to_ask: Ask an immigration attorney if you aren't sure.
+        source_url: https://www.ecfr.gov/current/title-8/section-212.1#p-212.1(a)(1)
+        last_reviewed: 2026-12-28
+        page: 3
+        box: [9.40, 80.60, 72.00, 2.40]
+
+      - key: office-city
+        item_number: "1.b."
+        label: Office Address (City)
+        meaning: The city of the office selected in item 1.a.
+        why_asked: USCIS uses it to tell the right office.
+        where_to_find: The list of U.S. embassies and consulates at usembassy.gov.
+        example: TORONTO
+        who_to_ask: Ask an immigration attorney if you aren't sure.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 3
+        box: [11.76, 84.85, 37.25, 2.27]
+
+      - key: office-country
+        item_number: "1.c."
+        label: U.S. State or Foreign Country
+        meaning: >-
+          The country of that office. If it is a port of entry in the United
+          States, enter the state.
+        why_asked: USCIS uses it to tell the right office.
+        where_to_find: The list of U.S. embassies and consulates at usembassy.gov.
+        example: CANADA
+        who_to_ask: Ask an immigration attorney if you aren't sure.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 3
+        box: [53.92, 84.85, 40.20, 2.27]
+
+      - key: foreign-street
+        item_number: "1.d."
+        label: Beneficiary's Foreign Address - Street Number and Name
+        meaning: The street address of the worker's home outside the United States.
+        note: >-
+          If the worker no longer has a home abroad, ask an immigration attorney
+          which address to use.
+        why_asked: >-
+          It gives USCIS an address for the worker outside the United States.
+        where_to_find: Ask the worker for their home address abroad.
+        example: 25 KING STREET
+        who_to_ask: >-
+          Ask the worker, or an immigration attorney if the documents don't
+          match.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 4
+        box: [11.73, 12.82, 54.94, 2.27]
+
+      - key: foreign-unit
+        item_number: "1.d."
+        label: Beneficiary's Foreign Address - Apt., Ste. or Flr.
+        meaning: >-
+          Whether the foreign address has an apartment, suite or floor number.
+        options:
+          - label: The address has a unit number
+            text: Select the matching box and enter the number.
+          - label: The address has no unit number
+            text: Don't select a box, and enter "N/A" for the number.
+        why_asked: >-
+          It gives USCIS an address for the worker outside the United States.
+        where_to_find: Ask the worker for their home address abroad.
+        who_to_ask: >-
+          Ask the worker, or an immigration attorney if the documents don't
+          match.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 4
+        box: [67.40, 11.30, 27.10, 4.00]
+
+      - key: foreign-city
+        item_number: "1.d."
+        label: Beneficiary's Foreign Address - City or Town
+        meaning: The city or town of the foreign address.
+        why_asked: >-
+          It gives USCIS an address for the worker outside the United States.
+        where_to_find: Ask the worker for their home address abroad.
+        example: TORONTO
+        who_to_ask: >-
+          Ask the worker, or an immigration attorney if the documents don't
+          match.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 4
+        box: [11.76, 17.36, 45.10, 2.27]
+
+      - key: foreign-state
+        item_number: "1.d."
+        label: Beneficiary's Foreign Address - State
+        meaning: >-
+          The state, if the country uses states. If it uses provinces instead,
+          enter "N/A" here and use the Province blank.
+        why_asked: >-
+          It gives USCIS an address for the worker outside the United States.
+        where_to_find: Ask the worker for their home address abroad.
+        example: N/A
+        who_to_ask: >-
+          Ask the worker, or an immigration attorney if the documents don't
+          match.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 4
+        box: [57.84, 17.36, 36.27, 2.27]
+
+      - key: foreign-province
+        item_number: "1.d."
+        label: Beneficiary's Foreign Address - Province
+        meaning: >-
+          The province, if the country uses provinces. If it doesn't, enter
+          "N/A".
+        why_asked: >-
+          It gives USCIS an address for the worker outside the United States.
+        where_to_find: Ask the worker for their home address abroad.
+        example: ONTARIO
+        who_to_ask: >-
+          Ask the worker, or an immigration attorney if the documents don't
+          match.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 4
+        box: [11.76, 21.91, 29.41, 2.27]
+
+      - key: foreign-postal-code
+        item_number: "1.d."
+        label: Beneficiary's Foreign Address - Postal Code
+        meaning: >-
+          The postal code of the foreign address. If the country doesn't use
+          them, enter "N/A".
+        why_asked: >-
+          It gives USCIS an address for the worker outside the United States.
+        where_to_find: Ask the worker for their home address abroad.
+        example: M1M 1M1
+        who_to_ask: >-
+          Ask the worker, or an immigration attorney if the documents don't
+          match.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 4
+        box: [42.16, 21.91, 13.73, 2.27]
+
+      - key: foreign-country
+        item_number: "1.d."
+        label: Beneficiary's Foreign Address - Country
+        meaning: The country of the foreign address.
+        why_asked: >-
+          It gives USCIS an address for the worker outside the United States.
+        where_to_find: Ask the worker for their home address abroad.
+        example: CANADA
+        who_to_ask: >-
+          Ask the worker, or an immigration attorney if the documents don't
+          match.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 4
+        box: [56.86, 21.91, 37.25, 2.27]
+
+      - key: valid-passport
+        item_number: "2."
+        label: Does each person in this petition have a valid passport?
+        meaning: Whether the worker's passport is valid now.
+        options:
+          - label: "Yes"
+            text: Choose this if the worker's passport hasn't expired.
+          - label: "No"
+            text: >-
+              Choose this if it has expired or the worker doesn't have one. Then
+              explain why in Part 9.
+        why_asked: >-
+          A worker generally needs a valid passport to enter and stay in the
+          United States.
+        where_to_find: The expiration date in the worker's passport.
+        who_to_ask: Ask an immigration attorney if you aren't sure.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 4
+        box: [5.60, 24.70, 89.00, 3.40]
+
+      - key: other-petitions
+        item_number: "3."
+        label: Are you filing any other petitions with this one?
+        meaning: >-
+          Whether the employer is sending other petitions in the same package.
+        options:
+          - label: "Yes"
+            text: Choose this if there are others, and enter how many.
+          - label: "No"
+            text: Choose this if this is the only petition in the package.
+        why_asked: It helps USCIS keep related petitions together.
+        where_to_find: Ask whoever is preparing the package.
+        who_to_ask: Ask an immigration attorney if you aren't sure.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 4
+        box: [5.60, 28.70, 89.00, 4.00]
+
+      - key: replacement-i94
+        item_number: "4."
+        label: >-
+          Are you filing any applications for replacement/initial I-94 records
+          with this petition?
+        meaning: >-
+          Whether a Form I-102 is included. That form asks for a new or
+          replacement I-94.
+        options:
+          - label: "Yes"
+            text: Choose this if Form I-102 is included, and enter how many.
+          - label: "No"
+            text: >-
+              Choose this if it isn't. This is the usual answer when the I-94 is
+              available online.
+        note: >-
+          Most workers who arrived by air or sea can get their I-94 online for
+          free, so they don't need Form I-102.
+        why_asked: USCIS needs to know which other forms are in the package.
+        where_to_find: The worker can check their I-94 at cbp.gov/i94.
+        who_to_ask: Ask an immigration attorney if you aren't sure.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 4
+        box: [5.60, 33.40, 89.00, 9.30]
+
+      - key: dependent-applications
+        item_number: "5."
+        label: Are you filing any applications for dependents with this petition?
+        meaning: >-
+          Whether applications for the worker's spouse or children are included.
+        options:
+          - label: "Yes"
+            text: >-
+              Choose this if Form I-539 for family members is included, and
+              enter how many.
+          - label: "No"
+            text: Choose this if no family applications are included.
+        note: >-
+          Family members aren't covered by this form. The instructions say a
+          spouse and children under 21 generally use Form I-539.
+        why_asked: USCIS needs to know which other forms are in the package.
+        where_to_find: >-
+          Ask the worker whether their family is in the United States and needs
+          to change or extend status.
+        who_to_ask: Ask an immigration attorney if you aren't sure.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 4
+        box: [5.60, 43.20, 89.00, 4.00]
+
+      - key: removal-proceedings
+        item_number: "6."
+        label: Is any beneficiary in this petition in removal proceedings?
+        meaning: >-
+          Whether the worker has a case in immigration court about being removed
+          (deported) from the United States.
+        options:
+          - label: "Yes"
+            text: >-
+              Choose this if there is a case now, and list the worker's name in
+              Part 9.
+          - label: "No"
+            text: Choose this if there isn't one.
+        why_asked: It can affect whether the worker can get this status.
+        where_to_find: >-
+          Any notice from an immigration court. The worker should know about it.
+        who_to_ask: >-
+          If the worker ever received a notice to appear in immigration court,
+          talk to an immigration attorney before filing.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 4
+        box: [5.60, 47.70, 89.00, 3.60]
+
+      - key: immigrant-petition
+        item_number: "7."
+        label: >-
+          Have you ever filed an immigrant petition for any beneficiary in this
+          petition?
+        meaning: >-
+          Whether this employer has filed a green card petition for the worker,
+          such as Form I-140.
+        options:
+          - label: "Yes"
+            text: Choose this if the employer has filed one, and enter how many.
+          - label: "No"
+            text: Choose this if the employer hasn't filed one.
+        note: >-
+          "You" means the employer here. An H-1B worker is allowed to have a
+          green card petition.
+        why_asked: USCIS compares it with the worker's other records.
+        where_to_find: The employer's immigration files.
+        who_to_ask: Ask an immigration attorney if you aren't sure.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 4
+        box: [5.60, 52.20, 89.00, 4.00]
+
+      - key: new-petition
+        item_number: "8."
+        label: Did you indicate you were filing a new petition in Part 2?
+        meaning: >-
+          Whether this is a new petition, based on the box selected in Part 2,
+          item 2.
+        options:
+          - label: "Yes"
+            text: >-
+              Choose this if "New employment" is selected in Part 2. Then answer
+              items 8.a and 8.b.
+          - label: "No"
+            text: Choose this if it isn't a new petition. Then go to item 9.
+        why_asked: New petitions need two more answers, items 8.a and 8.b.
+        where_to_find: Look back at Part 2, item 2.
+        who_to_ask: Ask an immigration attorney if you aren't sure.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 4
+        box: [5.60, 56.80, 89.00, 3.70]
+
+      - key: given-classification
+        item_number: "8.a."
+        label: >-
+          Has any beneficiary ever been given the classification you are now
+          requesting within the last seven years?
+        meaning: Whether the worker has had H-1B status in the last seven years.
+        options:
+          - label: "Yes"
+            text: Choose this if they have, and explain in Part 9.
+          - label: "No"
+            text: >-
+              Choose this if they haven't. For example, a student getting H-1B
+              for the first time.
+        why_asked: >-
+          H-1B time is usually limited to six years, so earlier time can count.
+        where_to_find: The worker's old approval notices (Form I-797) and visas.
+        who_to_ask: Ask an immigration attorney if you aren't sure.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 4
+        box: [9.40, 61.40, 85.00, 3.60]
+
+      - key: denied-classification
+        item_number: "8.b."
+        label: >-
+          Has any beneficiary ever been denied the classification you are now
+          requesting within the last seven years?
+        meaning: >-
+          Whether an H-1B request for the worker was denied in the last seven
+          years.
+        options:
+          - label: "Yes"
+            text: Choose this if one was denied, and explain in Part 9.
+          - label: "No"
+            text: Choose this if none was denied.
+        note: >-
+          Not being selected in the H-1B lottery isn't the same as a denied
+          petition. If you aren't sure what happened, check before answering.
+        why_asked: USCIS checks what happened with earlier requests.
+        where_to_find: Any denial notice from USCIS or a U.S. consulate.
+        who_to_ask: >-
+          If anything was denied before, ask an immigration attorney how to
+          explain it.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 4
+        box: [9.40, 65.90, 85.00, 3.60]
+
+      - key: previous-petition
+        item_number: "9."
+        label: >-
+          Have you ever previously filed a nonimmigrant petition for this
+          beneficiary?
+        meaning: Whether this employer has filed Form I-129 for this worker before.
+        options:
+          - label: "Yes"
+            text: >-
+              Choose this if the employer has, and explain in Part 9. Receipt
+              numbers help.
+          - label: "No"
+            text: Choose this if this is the first one.
+        note: >-
+          "You" means this employer. Petitions from other employers don't count
+          here.
+        why_asked: USCIS compares this petition with the earlier one.
+        where_to_find: The employer's immigration files, or earlier receipt notices.
+        who_to_ask: Ask the company's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 4
+        box: [5.60, 70.50, 89.00, 3.70]
+
+      - key: entertainment-group
+        item_number: "10."
+        label: >-
+          If you are filing for an entertainment group, has any beneficiary not
+          been with the group for at least one year?
+        meaning: >-
+          This is only for entertainment groups, such as a band. It isn't about
+          a regular H-1B job.
+        why_asked: Some work statuses for performers have a one-year rule.
+        where_to_find: You don't need to look for anything for H-1B.
+        who_to_ask: >-
+          The form has no "N/A" box here. Ask an immigration attorney whether to
+          select "No" or leave it blank.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 4
+        box: [5.60, 75.00, 89.00, 3.60]
+
+      - key: j-visitor
+        item_number: "11.a."
+        label: >-
+          Has any beneficiary ever been a J-1 exchange visitor or J-2 dependent
+          of a J-1 exchange visitor?
+        meaning: Whether the worker ever had J-1 or J-2 status, even years ago.
+        options:
+          - label: "Yes"
+            text: Choose this if they did, and complete item 11.b.
+          - label: "No"
+            text: Choose this if they never did.
+        why_asked: >-
+          Some J-1 and J-2 visitors must spend two years in their home country,
+          or get a waiver, before they can have H-1B status.
+        where_to_find: Old visas, I-94 records and Form DS-2019.
+        who_to_ask: >-
+          If the answer is yes, ask an immigration attorney whether the two-year
+          rule applies.
+        source_url: https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title8-section1182&num=0&edition=prelim
+        last_reviewed: 2026-12-28
+        page: 4
+        box: [5.60, 79.50, 89.00, 3.60]
+
+      - key: j-dates
+        item_number: "11.b."
+        label: Dates the beneficiary maintained J-1 or J-2 status
+        meaning: >-
+          The dates the worker was in J-1 or J-2 status. If item 11.a is "No",
+          enter "N/A".
+        note: >-
+          If item 11.a is "Yes", include a copy of the DS-2019, Form IAP-66 or
+          the passport page with the J visa.
+        why_asked: USCIS checks whether the two-year rule applies.
+        where_to_find: Form DS-2019, the J visa stamp and I-94 records.
+        example: N/A
+        who_to_ask: Ask an immigration attorney if you aren't sure.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 4
+        box: [9.75, 88.71, 84.42, 2.27]
+
+  - key: part-5
+    title: Part 5. Basic Information About the Proposed Employment and Employer
+    fields:
+      - key: job-title
+        item_number: "1."
+        label: Job Title
+        meaning: The title of the job the worker is being hired for.
+        note: Use the same title as in the job offer letter and the LCA.
+        why_asked: USCIS compares the job with the LCA and the worker's education.
+        where_to_find: The certified LCA and the job offer letter.
+        example: SOFTWARE DEVELOPER
+        who_to_ask: Ask the company's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 5
+        box: [9.71, 12.88, 67.74, 2.27]
+
+      - key: lca-number
+        item_number: "2."
+        label: Labor Condition Application (LCA) or ETA Case Number
+        meaning: >-
+          The case number of the employer's certified LCA. The LCA is a form the
+          employer files with the U.S. Department of Labor before this petition.
+          It covers the worker's pay and working conditions.
+        note: >-
+          The Department of Labor must certify the LCA first, so the employer
+          should start early.
+        why_asked: An H-1B petition must include a certified LCA.
+        where_to_find: >-
+          The top of the certified LCA. The number usually starts with "I-200".
+        example: I-200-27075-123456
+        who_to_ask: Ask the company's human resources team or immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 5
+        box: [9.80, 17.42, 67.65, 2.27]
+
+      - key: work1-street
+        item_number: "3."
+        label: Work Address 1 - Street Number and Name
+        meaning: >-
+          Where the worker will work, if it is different from the address in
+          Part 1. If it is the same, item 3 doesn't apply, so enter "N/A".
+        note: >-
+          Every work location should also be covered by an LCA. If the worker
+          will work from home, even part of the time, ask an immigration
+          attorney how to list it.
+        why_asked: >-
+          The job location affects the required pay, and USCIS may visit it.
+        where_to_find: The certified LCA and the job offer letter.
+        example: 200 RIVER ROAD
+        who_to_ask: Ask the company's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 5
+        box: [9.81, 28.03, 54.14, 2.27]
+
+      - key: work1-unit
+        item_number: "3."
+        label: Work Address 1 - Apt., Ste. or Flr.
+        meaning: Whether the work location has an apartment, suite or floor number.
+        options:
+          - label: The location has a unit number
+            text: Select the matching box and enter the number.
+          - label: The location has no unit number
+            text: Don't select a box, and enter "N/A" for the number.
+        why_asked: >-
+          The job location affects the required pay, and USCIS may visit it.
+        where_to_find: The certified LCA and the job offer letter.
+        who_to_ask: Ask the company's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 5
+        box: [64.50, 26.40, 30.00, 4.00]
+
+      - key: work1-city
+        item_number: "3."
+        label: Work Address 1 - City or Town
+        meaning: The city or town of the work location.
+        why_asked: >-
+          The job location affects the required pay, and USCIS may visit it.
+        where_to_find: The certified LCA and the job offer letter.
+        example: SPRINGFIELD
+        who_to_ask: Ask the company's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 5
+        box: [9.81, 32.48, 54.14, 2.27]
+
+      - key: work1-state
+        item_number: "3."
+        label: Work Address 1 - State
+        meaning: The two-letter code for the state of the work location.
+        why_asked: >-
+          The job location affects the required pay, and USCIS may visit it.
+        where_to_find: Pick it from the list on the form.
+        example: IL
+        who_to_ask: Ask the company's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 5
+        box: [64.90, 32.48, 8.99, 2.27]
+
+      - key: work1-zip
+        item_number: "3."
+        label: Work Address 1 - ZIP Code
+        meaning: The ZIP Code of the work location.
+        why_asked: >-
+          The job location affects the required pay, and USCIS may visit it.
+        where_to_find: The certified LCA and the job offer letter.
+        example: "62702"
+        who_to_ask: Ask the company's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 5
+        box: [74.48, 32.48, 19.65, 2.27]
+
+      - key: work1-third-party
+        item_number: "3."
+        label: Work Address 1 - Is this a third-party location?
+        meaning: >-
+          Whether the work location belongs to another company, such as a
+          client.
+        options:
+          - label: "Yes"
+            text: Choose this if another company runs the location.
+          - label: "No"
+            text: Choose this if it is the employer's own location.
+        why_asked: USCIS checks who the worker will really work for.
+        where_to_find: Ask the worker's future manager.
+        who_to_ask: Ask an immigration attorney if you aren't sure.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 5
+        box: [9.40, 35.70, 85.00, 2.20]
+
+      - key: work1-third-party-name
+        item_number: "3."
+        label: Work Address 1 - Name of the third-party organization
+        meaning: >-
+          The name of the other company. If the location isn't a third-party
+          location, enter "N/A".
+        why_asked: USCIS may contact or visit that company.
+        where_to_find: The contract with the client.
+        example: N/A
+        who_to_ask: Ask the company's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 5
+        box: [9.80, 40.91, 84.31, 2.27]
+
+      - key: work2
+        item_number: "3."
+        label: Work Address 2
+        meaning: >-
+          A second work location, if there is one. The blanks are the same as
+          for Work Address 1. If there isn't one, enter "N/A".
+        note: >-
+          If the worker will work in more than two extra locations, add the rest
+          in Part 9.
+        why_asked: >-
+          The job location affects the required pay, and USCIS may visit it.
+        where_to_find: The certified LCA and the job offer letter.
+        who_to_ask: Ask the company's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 5
+        box: [9.40, 44.00, 85.00, 19.10]
+
+      - key: itinerary
+        item_number: "4."
+        label: Did you include an itinerary with the petition?
+        meaning: Whether a schedule of dates and work locations is included.
+        options:
+          - label: "Yes"
+            text: Choose this only if the employer decided to include one.
+          - label: "No"
+            text: Choose this if there isn't one. That is fine for H-1B.
+        note: The instructions say the itinerary requirement doesn't apply to H-1B.
+        why_asked: Some other work statuses require one.
+        where_to_find: Ask whoever is preparing the package.
+        who_to_ask: Ask an immigration attorney if you aren't sure.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 5
+        box: [5.60, 63.60, 89.00, 2.40]
+
+      - key: off-site
+        item_number: "5."
+        label: >-
+          Will the beneficiary work for you off-site at another company or
+          organization's location?
+        meaning: >-
+          Whether the employer will send the worker to another company's
+          location, such as a client's office.
+        options:
+          - label: "Yes"
+            text: Choose this if the worker will work at another company's location.
+          - label: "No"
+            text: >-
+              Choose this if the worker will only work at the employer's own
+              locations.
+        note: >-
+          The answer should fit the third-party answers in item 3 and Section 4
+          on page 23. The instructions say employers should tell the worker
+          about off-site work.
+        why_asked: USCIS looks closely at jobs at client sites.
+        where_to_find: Ask the worker's future manager.
+        who_to_ask: Ask an immigration attorney if you aren't sure.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 5
+        box: [5.60, 66.60, 89.00, 2.40]
+
+      - key: cnmi-only
+        item_number: "6."
+        label: >-
+          Will the beneficiary work exclusively in the Commonwealth of the
+          Northern Mariana Islands (CNMI)?
+        meaning: >-
+          The CNMI is a group of U.S. islands in the Pacific, near Guam. This
+          asks whether the whole job is there.
+        options:
+          - label: "Yes"
+            text: Choose this only if the worker will work nowhere else.
+          - label: "No"
+            text: >-
+              Choose this if the job is anywhere else, such as in one of the 50
+              states.
+        why_asked: Some special rules apply to jobs there.
+        where_to_find: Check the work locations in item 3.
+        who_to_ask: Ask an immigration attorney if you aren't sure.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 5
+        box: [5.60, 69.60, 89.00, 2.50]
+
+      - key: full-time
+        item_number: "7."
+        label: Is this a full-time position?
+        meaning: Whether the job is full time.
+        options:
+          - label: "Yes"
+            text: Choose this if the job is full time.
+          - label: "No"
+            text: Choose this if it is part time, and complete item 8.
+        note: >-
+          H-1B can be part time, but the LCA and this petition must both show
+          it.
+        why_asked: The pay and hours must fit the LCA.
+        where_to_find: The certified LCA and the job offer letter.
+        who_to_ask: Ask the company's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 5
+        box: [5.60, 72.70, 89.00, 2.40]
+
+      - key: weekly-hours
+        item_number: "8."
+        label: If the answer to Item Number 7 is no, how many hours per week?
+        meaning: >-
+          The weekly hours for a part-time job. If the job is full time, enter
+          "N/A".
+        why_asked: USCIS uses it to check the pay.
+        where_to_find: The certified LCA and the job offer letter.
+        example: N/A
+        who_to_ask: Ask the company's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 5
+        box: [70.59, 75.76, 13.53, 2.27]
+
+      - key: wages
+        item_number: "9."
+        label: Wages
+        meaning: How much the worker will be paid, before taxes.
+        note: Don't include benefits, such as health insurance. Those go in item 10.
+        why_asked: The pay must be at least what the LCA requires.
+        where_to_find: The certified LCA and the job offer letter.
+        example: "90,000"
+        who_to_ask: Ask the company's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 5
+        box: [18.60, 78.79, 16.67, 2.27]
+
+      - key: wage-period
+        item_number: "9."
+        label: Wages - per (Specify hour, week, month, or year)
+        meaning: "The period the amount covers: hour, week, month or year."
+        why_asked: USCIS needs it to understand the amount.
+        where_to_find: The certified LCA and the job offer letter.
+        example: YEAR
+        who_to_ask: Ask the company's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 5
+        box: [70.56, 78.79, 15.71, 2.27]
+
+      - key: other-compensation
+        item_number: "10."
+        label: Other Compensation (Explain)
+        meaning: >-
+          Anything else the worker will get besides wages, such as insurance,
+          paid time off or a bonus. If there is nothing, enter "N/A".
+        why_asked: It shows the full job offer.
+        where_to_find: The job offer letter or benefits summary.
+        example: Health insurance, 15 days of paid vacation per year and a 401(k) retirement plan.
+        who_to_ask: Ask the company's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 5
+        box: [9.81, 84.18, 84.34, 7.48]
+
+      - key: employment-from
+        item_number: "11."
+        label: Dates of intended employment - From (mm/dd/yyyy)
+        meaning: The first day the employer wants the worker to work in H-1B status.
+        note: >-
+          A petition generally can't be filed more than 6 months before this
+          date. New cap cases must start on October 1 or later. Enter an exact
+          date, because USCIS rejects H-1B petitions that say "As soon as
+          possible".
+        why_asked: USCIS uses it to decide when the approval starts.
+        where_to_find: The certified LCA and the job offer letter.
+        example: 10/01/2027
+        who_to_ask: Ask an immigration attorney if you aren't sure.
+        source_url: https://www.uscis.gov/working-in-the-united-states/temporary-workers/h-1b-specialty-occupations/h-1b-cap-season
+        last_reviewed: 2026-12-28
+        page: 5
+        box: [45.54, 92.48, 16.65, 2.27]
+
+      - key: employment-to
+        item_number: "11."
+        label: Dates of intended employment - To (mm/dd/yyyy)
+        meaning: The last day the employer is asking for.
+        note: >-
+          H-1B is usually approved for up to three years at a time. The dates
+          must also be within the LCA dates.
+        why_asked: USCIS uses it to decide when the approval ends.
+        where_to_find: The certified LCA and the job offer letter.
+        example: 09/30/2030
+        who_to_ask: Ask an immigration attorney if you aren't sure.
+        source_url: https://www.ecfr.gov/current/title-8/section-214.2#p-214.2(h)(9)(iii)(A)
+        last_reviewed: 2026-12-28
+        page: 5
+        box: [77.42, 92.48, 16.67, 2.27]
+
+      - key: business-type
+        item_number: "12."
+        label: Type of Business
+        meaning: What the employer does, in a few words.
+        why_asked: It helps USCIS understand why the job exists.
+        where_to_find: The company's website or tax return.
+        example: SOFTWARE DEVELOPMENT
+        who_to_ask: Ask the company's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 6
+        box: [9.80, 11.36, 67.65, 2.27]
+
+      - key: year-established
+        item_number: "13."
+        label: Year Established
+        meaning: The year the employer was started.
+        why_asked: It helps USCIS check that the employer is real.
+        where_to_find: Business registration papers.
+        example: "2010"
+        who_to_ask: Ask the company's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 6
+        box: [82.35, 11.37, 11.76, 2.27]
+
+      - key: employee-count
+        item_number: "14."
+        label: Current Number of Employees in the United States
+        meaning: How many people the employer has working in the United States now.
+        why_asked: Some H-1B rules and fees depend on the employer's size.
+        where_to_find: Payroll records.
+        example: "120"
+        who_to_ask: Ask the company's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 6
+        box: [9.80, 15.91, 31.37, 2.27]
+
+      - key: small-employer
+        item_number: "15."
+        label: >-
+          Do you currently employ a total of 25 or fewer full-time equivalent
+          employees in the United States, including all affiliates or
+          subsidiaries?
+        meaning: >-
+          Whether the employer is small, counting related companies. Full-time
+          equivalent means part-time workers are added together and counted as
+          full-time workers.
+        options:
+          - label: "Yes"
+            text: >-
+              Choose this if the total is 25 or fewer. Include proof, such as
+              Form 941.
+          - label: "No"
+            text: Choose this if the total is more than 25.
+        note: The answer should match Section 2, item 9 on page 22.
+        why_asked: Small employers may pay lower fees.
+        where_to_find: Payroll records and tax forms, such as Form 941.
+        who_to_ask: Ask the company's accountant or an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 6
+        box: [5.60, 18.80, 89.00, 3.20]
+
+      - key: gross-income
+        item_number: "16."
+        label: Gross Annual Income
+        meaning: All the money the employer received in a year, before expenses.
+        why_asked: It helps show that the employer can pay the worker.
+        where_to_find: The employer's latest tax return or financial statement.
+        example: $15,000,000
+        who_to_ask: Ask the company's accountant.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 6
+        box: [9.80, 24.24, 22.55, 2.27]
+
+      - key: net-income
+        item_number: "17."
+        label: Net Annual Income
+        meaning: What was left in the year after expenses.
+        why_asked: It helps show that the employer can pay the worker.
+        where_to_find: The employer's latest tax return or financial statement.
+        example: $1,200,000
+        who_to_ask: >-
+          Ask the company's accountant, especially if the company is new or lost
+          money that year.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 6
+        box: [9.80, 28.79, 22.55, 2.27]
+
+  - key: part-6
+    title: >-
+      Part 6. Certification Regarding the Release of Controlled Technology or
+      Technical Data
+    fields:
+      - key: export-control
+        item_number: "1. - 2."
+        label: >-
+          Release of controlled technology or technical data (select only one
+          box)
+        meaning: >-
+          Some technology can't be shared with people from certain countries
+          without a U.S. government license. The employer must check two sets of
+          rules, called EAR and ITAR, before choosing.
+        options:
+          - label: 1. A license is not required
+            text: >-
+              Choose this if the employer checked the rules and doesn't need a
+              license for the technology this worker will use.
+          - label: 2. A license is required
+            text: >-
+              Choose this if a license is needed. The employer must keep the
+              worker away from that technology until it has the license.
+        note: >-
+          The instructions say this affects only a small percentage of
+          petitions, but every H-1B employer must complete it.
+        why_asked: >-
+          Sharing controlled technology with a worker from another country can
+          count as exporting it.
+        where_to_find: >-
+          The employer's export control or legal team. The rules are at bis.gov
+          (EAR) and pmddtc.state.gov (ITAR).
+        who_to_ask: >-
+          Ask the company's export control team or an attorney. Don't guess,
+          because the employer is certifying the answer.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 6
+        box: [5.60, 49.80, 89.00, 10.20]
+
+  - key: part-7
+    title: >-
+      Part 7. Declaration, Signature, and Contact Information of Petitioner or
+      Authorized Signatory
+    fields:
+      - key: signatory-last-name
+        item_number: "1."
+        label: Authorized Signatory - Family Name (Last Name)
+        meaning: The last name of the person who will sign for the employer.
+        note: >-
+          The person must be allowed to sign for the employer. The worker
+          shouldn't sign this part as the worker.
+        why_asked: USCIS needs to know who is signing for the employer.
+        where_to_find: >-
+          Ask who is allowed to sign immigration papers for the company.
+        example: MILLER
+        who_to_ask: Ask the company's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 6
+        box: [9.72, 87.12, 41.18, 2.27]
+
+      - key: signatory-first-name
+        item_number: "1."
+        label: Authorized Signatory - Given Name (First Name)
+        meaning: The first name of the person who will sign for the employer.
+        why_asked: USCIS needs to know who is signing for the employer.
+        where_to_find: >-
+          Ask who is allowed to sign immigration papers for the company.
+        example: JANE
+        who_to_ask: Ask the company's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 6
+        box: [52.94, 87.12, 41.18, 2.27]
+
+      - key: signatory-title
+        item_number: "1."
+        label: Authorized Signatory - Title
+        meaning: That person's job title at the company.
+        why_asked: USCIS needs to know who is signing for the employer.
+        where_to_find: Ask the person who will sign.
+        example: HUMAN RESOURCES MANAGER
+        who_to_ask: Ask the company's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 6
+        box: [9.80, 91.62, 41.18, 2.27]
+
+      - key: petitioner-signature
+        item_number: "2."
+        label: Signature of Authorized Signatory
+        meaning: The person named in item 1 signs here by hand, in black ink.
+        note: >-
+          The instructions say a stamped or typed name isn't accepted as a
+          signature, and USCIS will reject an unsigned petition.
+        why_asked: >-
+          The signer promises, under penalty of perjury, that everything in the
+          petition is true.
+        where_to_find: >-
+          Read the whole petition and the statement in Part 7 before signing.
+        who_to_ask: Ask an immigration attorney if you aren't sure.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 7
+        box: [9.88, 14.39, 60.78, 2.27]
+
+      - key: petitioner-signature-date
+        item_number: "2."
+        label: Date of Signature (mm/dd/yyyy)
+        meaning: The date that person signs.
+        why_asked: It shows when the employer confirmed the answers.
+        where_to_find: Use the actual date of signing.
+        example: 04/05/2027
+        who_to_ask: Ask the company's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 7
+        box: [72.63, 14.39, 21.57, 2.27]
+
+      - key: signatory-phone
+        item_number: "3."
+        label: Signatory's Daytime Telephone Number
+        meaning: A phone number where USCIS can reach the signer during the day.
+        why_asked: USCIS may have questions about the petition.
+        where_to_find: Ask the person who will sign.
+        example: 217-555-0100
+        who_to_ask: Ask the company's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 7
+        box: [9.80, 20.45, 21.57, 2.27]
+
+      - key: signatory-email
+        item_number: "3."
+        label: Signatory's Email Address (if any)
+        meaning: The signer's work email address. If there isn't one, enter "N/A".
+        why_asked: USCIS may have questions about the petition.
+        where_to_find: Ask the person who will sign.
+        example: jane.miller@example.com
+        who_to_ask: Ask the company's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 7
+        box: [33.33, 20.45, 60.78, 2.27]
+
+  - key: part-8
+    title: >-
+      Part 8. Declaration, Signature, and Contact Information of Person
+      Preparing Form, If Other Than Petitioner
+    fields:
+      - key: preparer-name
+        item_number: "1."
+        label: Name of Preparer
+        meaning: >-
+          The person who completed this form for the employer, if someone other
+          than the signer did.
+        options:
+          - label: An attorney or someone else prepared the form
+            text: That person completes and signs all of Part 8.
+          - label: The signer prepared the form
+            text: >-
+              There was no preparer, so Part 8 doesn't apply. The instructions
+              say to enter "N/A" for items that don't apply.
+        note: If an attorney represents the employer, they also submit Form G-28.
+        why_asked: USCIS wants to know who prepared the petition.
+        where_to_find: Ask the person who prepared it.
+        who_to_ask: >-
+          Ask an immigration attorney if you aren't sure whether someone counts
+          as a preparer.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 7
+        box: [5.60, 35.80, 89.00, 6.10]
+
+      - key: preparer-business
+        item_number: "2."
+        label: Preparer's Business or Organization Name (if any)
+        meaning: >-
+          The preparer's law firm or organization. If there isn't one, enter
+          "N/A".
+        why_asked: USCIS wants to know who prepared the petition.
+        where_to_find: Ask the person who prepared it.
+        who_to_ask: >-
+          Ask an immigration attorney if you aren't sure whether someone counts
+          as a preparer.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 7
+        box: [5.60, 42.60, 89.00, 6.10]
+
+      - key: preparer-address
+        item_number: "3."
+        label: Preparer's Mailing Address
+        meaning: Where the preparer gets their mail.
+        note: >-
+          For a U.S. address, enter "N/A" for the province and postal code.
+          Those are for addresses outside the United States.
+        why_asked: USCIS may need to contact the preparer.
+        where_to_find: Ask the person who prepared it.
+        who_to_ask: >-
+          Ask an immigration attorney if you aren't sure whether someone counts
+          as a preparer.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 7
+        box: [5.60, 49.40, 89.00, 15.30]
+
+      - key: preparer-contact
+        item_number: "4."
+        label: Preparer's Contact Information
+        meaning: >-
+          The preparer's daytime phone, fax and email address. Enter "N/A" for
+          any they don't have.
+        why_asked: USCIS may need to contact the preparer.
+        where_to_find: Ask the person who prepared it.
+        who_to_ask: >-
+          Ask an immigration attorney if you aren't sure whether someone counts
+          as a preparer.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 7
+        box: [5.60, 65.20, 89.00, 6.20]
+
+      - key: preparer-signature
+        item_number: "5."
+        label: Preparer's Signature and Date
+        meaning: The preparer signs by hand and enters the date.
+        note: If there was no preparer, nobody signs here.
+        why_asked: >-
+          The preparer promises that the employer asked for their help and
+          reviewed the finished petition.
+        where_to_find: Read the Preparer's Declaration above the blank.
+        who_to_ask: >-
+          Ask an immigration attorney if you aren't sure whether someone counts
+          as a preparer.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 7
+        box: [5.60, 81.00, 89.00, 6.30]
+
+  - key: part-9
+    title: >-
+      Part 9. Additional Information About Your Petition For Nonimmigrant Worker
+    fields:
+      - key: additional-a-number
+        item_number: "1."
+        label: A-Number
+        meaning: >-
+          The worker's A-Number, the same as in Part 3. If the worker doesn't
+          have one, enter "N/A".
+        note: >-
+          Use Part 9 when an answer didn't fit, or when the form asked for an
+          explanation. If nothing needs explaining, this part doesn't apply.
+        why_asked: It connects this page to the worker.
+        where_to_find: The 9-digit "USCIS#" on the worker's EAD.
+        example: "012345678"
+        who_to_ask: >-
+          Ask the worker, or an immigration attorney if the documents don't
+          match.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 8
+        box: [23.55, 16.68, 21.08, 2.27]
+
+      - key: additional-page
+        item_number: "2."
+        label: Page Number
+        meaning: The page of the question you are adding to.
+        note: This example adds a third work address, for page 5, Part 5, item 3.
+        why_asked: It tells USCIS which answer the extra text belongs to.
+        where_to_find: The bottom right corner of that page.
+        example: "5"
+        who_to_ask: Ask an immigration attorney if you aren't sure.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 8
+        box: [9.82, 21.21, 9.80, 2.27]
+
+      - key: additional-part
+        item_number: "2."
+        label: Part Number
+        meaning: The part of the form that has the question.
+        why_asked: It tells USCIS which answer the extra text belongs to.
+        where_to_find: The gray heading above the question.
+        example: "5"
+        who_to_ask: Ask an immigration attorney if you aren't sure.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 8
+        box: [38.25, 21.21, 9.80, 2.27]
+
+      - key: additional-item
+        item_number: "2."
+        label: Item Number
+        meaning: The number of the question.
+        why_asked: It tells USCIS which answer the extra text belongs to.
+        where_to_find: The number to the left of the question.
+        example: "3."
+        who_to_ask: Ask an immigration attorney if you aren't sure.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 8
+        box: [66.68, 21.21, 9.80, 2.27]
+
+      - key: additional-text
+        item_number: "2."
+        label: Additional Information
+        meaning: The extra answer or explanation. Keep it short, clear and true.
+        why_asked: It gives USCIS the details that didn't fit.
+        where_to_find: Look back at each question that sent you to Part 9.
+        example: "Third work address: 300 LAKE STREET, SPRINGFIELD, IL 62703. This is the employer's own office, not a third-party location."
+        who_to_ask: >-
+          For anything about a denial, a past problem or immigration court, ask
+          an immigration attorney before writing it.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 8
+        box: [9.82, 24.24, 84.35, 16.67]
+
+      - key: additional-more
+        item_number: "3. - 4."
+        label: More Additional Information
+        meaning: >-
+          Two more spaces for other questions. They work the same way as item 2.
+        note: >-
+          If you still need more space, you can copy this page. If you attach a
+          separate sheet instead, add the worker's A-Number, the page, part and
+          item numbers, and sign and date it.
+        why_asked: It tells USCIS which answer the extra text belongs to.
+        where_to_find: Look back at each question that sent you to Part 9.
+        who_to_ask: Ask an immigration attorney if you aren't sure.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 8
+        box: [5.60, 41.70, 89.00, 45.70]
+
+  - key: h-supplement
+    title: H Classification Supplement
+    fields:
+      - key: h-petitioner-name
+        item_number: "1."
+        label: Name of the Petitioner
+        meaning: The employer's full legal name, the same as in Part 1.
+        note: >-
+          Pages 9 to 12 of the form are for other work statuses, so this guide
+          skips them.
+        why_asked: It connects this supplement to the main form.
+        where_to_find: Copy it from Part 1.
+        example: EXAMPLE SOFTWARE INC.
+        who_to_ask: Ask the company's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 13
+        box: [9.78, 15.15, 84.34, 2.27]
+
+      - key: h-beneficiary-name
+        item_number: "2.a."
+        label: Name of the Beneficiary
+        meaning: The worker's full name, the same as in Part 3.
+        why_asked: It connects this supplement to the main form.
+        where_to_find: Copy it from Part 3.
+        example: JOHN SMITH DOE
+        who_to_ask: >-
+          Ask the worker, or an immigration attorney if the documents don't
+          match.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 13
+        box: [9.78, 21.97, 84.34, 2.27]
+
+      - key: h-beneficiary-count
+        item_number: "2.b."
+        label: Total number of beneficiaries
+        meaning: >-
+          This is for petitions with several workers. An H-1B petition has one
+          worker, so complete item 2.a and enter "N/A" here.
+        why_asked: Some other H petitions include several workers.
+        where_to_find: You don't need to look for anything for H-1B.
+        example: N/A
+        who_to_ask: Ask an immigration attorney if you aren't sure.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 13
+        box: [38.27, 26.78, 18.63, 2.27]
+
+      - key: prior-stays
+        item_number: "3."
+        label: Prior periods of stay in H or L classification for the last six years
+        meaning: >-
+          Every period the worker was in the United States in H or L status
+          during the last six years.
+        options:
+          - label: The worker had H or L status before
+            text: >-
+              Enter the worker's name and the start and end dates. Use one row
+              for each period.
+          - label: The worker never had H or L status
+            text: Enter "N/A". For example, a student who has only had F-1 status.
+        note: >-
+          Don't include time as a family member in H-4 or L-2 status. Leave out
+          time spent outside the United States, and keep proof of those trips.
+          Include copies of the I-94 and I-797 for each period.
+        why_asked: >-
+          H-1B time is usually limited to six years, and time in H or L status
+          can count toward it.
+        where_to_find: >-
+          I-94 records, approval notices (Form I-797) and passport stamps.
+        who_to_ask: Ask an immigration attorney if you aren't sure.
+        source_url: https://www.ecfr.gov/current/title-8/section-214.2#p-214.2(h)(13)(iii)
+        last_reviewed: 2026-12-28
+        page: 13
+        box: [9.40, 39.60, 85.00, 17.60]
+
+      - key: h-classification
+        item_number: "4."
+        label: Classification sought (select only one box)
+        meaning: The exact type of H status the employer is asking for.
+        options:
+          - label: a. H-1B Specialty Occupation
+            text: >-
+              Choose this for a regular H-1B job that needs at least a
+              bachelor's degree in a specific field.
+          - label: b. H-1B1 Chile and Singapore
+            text: >-
+              This is only for citizens of Chile or Singapore under a trade
+              agreement.
+          - label: c. H-1B2
+            text: This is only for certain U.S. Department of Defense projects.
+          - label: d. H-1B3
+            text: This is only for well-known fashion models.
+          - label: e. to h.
+            text: These are for H-2A, H-2B and H-3, not H-1B.
+        why_asked: Each type has its own rules and documents.
+        where_to_find: It should match Part 2, item 1.
+        who_to_ask: Ask an immigration attorney if you aren't sure.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 13
+        box: [5.60, 57.50, 89.00, 21.60]
+
+      - key: confirmation-number
+        item_number: "5.a."
+        label: Confirmation Number from the H-1B Registration Selection Notice
+        meaning: >-
+          The number USCIS gave this worker's H-1B registration. The
+          registration is the first step of the H-1B lottery.
+        options:
+          - label: The worker was selected in the H-1B lottery
+            text: Enter the Beneficiary Confirmation Number.
+          - label: The petition isn't subject to the cap
+            text: >-
+              This doesn't apply, so enter "N/A". For example, many universities
+              are exempt.
+        note: >-
+          Copy the number exactly as it is on the notice, and include a copy of
+          the notice. If the name or other details don't match the registration,
+          the instructions say to explain why, because USCIS may reject or deny
+          the petition.
+        why_asked: USCIS checks that this worker was selected in the lottery.
+        where_to_find: >-
+          The H-1B Registration Selection Notice in the employer's or attorney's
+          USCIS online account.
+        who_to_ask: Ask the company's human resources team or immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 13
+        box: [14.71, 88.64, 79.41, 2.27]
+
+      - key: registration-passport
+        item_number: "5.b."
+        label: Passport or Travel Document Used at Registration - Number
+        meaning: >-
+          The passport or travel document number. It must be the passport or
+          travel document used for the H-1B registration. If there was no
+          registration, enter "N/A".
+        note: >-
+          If the worker has a new passport since the registration, still enter
+          the old one here and ask an immigration attorney how to explain the
+          change.
+        why_asked: >-
+          USCIS checks that the registration and the petition are for the same
+          person.
+        where_to_find: >-
+          The worker's passport and the employer's copy of the registration.
+        example: AB123456
+        who_to_ask: Ask an immigration attorney if you aren't sure.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 14
+        box: [14.71, 12.20, 25.49, 2.27]
+
+      - key: registration-passport-country
+        item_number: "5.b."
+        label: >-
+          Passport or Travel Document Used at Registration - Country of Issuance
+        meaning: >-
+          The country that issued that document. It must be the passport or
+          travel document used for the H-1B registration. If there was no
+          registration, enter "N/A".
+        why_asked: >-
+          USCIS checks that the registration and the petition are for the same
+          person.
+        where_to_find: >-
+          The worker's passport and the employer's copy of the registration.
+        example: CANADA
+        who_to_ask: Ask an immigration attorney if you aren't sure.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 14
+        box: [41.18, 12.12, 32.35, 2.27]
+
+      - key: registration-passport-expires
+        item_number: "5.b."
+        label: >-
+          Passport or Travel Document Used at Registration - Expiration Date
+          (mm/dd/yyyy)
+        meaning: >-
+          The date that document expires. It must be the passport or travel
+          document used for the H-1B registration. If there was no registration,
+          enter "N/A".
+        why_asked: >-
+          USCIS checks that the registration and the petition are for the same
+          person.
+        where_to_find: >-
+          The worker's passport and the employer's copy of the registration.
+        example: 06/30/2030
+        who_to_ask: Ask an immigration attorney if you aren't sure.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 14
+        box: [74.51, 12.12, 19.61, 2.27]
+
+      - key: guam-cnmi
+        item_number: "6."
+        label: >-
+          Are you filing for a beneficiary subject to the Guam-CNMI cap
+          exemption under Public Law 110-229?
+        meaning: >-
+          Workers in Guam and the Northern Mariana Islands (CNMI) can be exempt
+          from the yearly H-1B limit.
+        options:
+          - label: "Yes"
+            text: >-
+              Choose this only if the job is in Guam or the CNMI and uses this
+              exemption.
+          - label: "No"
+            text: Choose this for jobs anywhere else.
+        why_asked: The yearly limit doesn't apply to these jobs.
+        where_to_find: Check the work locations in Part 5.
+        who_to_ask: Ask an immigration attorney if you aren't sure.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 14
+        box: [5.60, 15.10, 89.00, 3.50]
+
+      - key: guam-cnmi-change
+        item_number: "7."
+        label: >-
+          Are you requesting a change of employer and was the beneficiary
+          previously subject to the Guam-CNMI cap exemption?
+        meaning: >-
+          Whether the worker is coming from another employer's H-1B job that
+          used the Guam-CNMI exemption.
+        options:
+          - label: "Yes"
+            text: Choose this only if both parts are true.
+          - label: "No"
+            text: >-
+              Choose this if the worker never used that exemption, or isn't
+              changing employers.
+        why_asked: >-
+          A worker who used that exemption may still need to be counted in the
+          yearly limit.
+        where_to_find: The worker's earlier approval notice (Form I-797).
+        who_to_ask: Ask an immigration attorney if you aren't sure.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 14
+        box: [5.60, 19.60, 89.00, 5.00]
+
+      - key: controlling-interest
+        item_number: "8.a."
+        label: >-
+          Does any beneficiary have a controlling interest in the petitioning
+          organization?
+        meaning: >-
+          Whether the worker owns more than 50 percent of the company, or has
+          most of the voting rights.
+        options:
+          - label: "Yes"
+            text: Choose this if they do, and explain in item 8.b.
+          - label: "No"
+            text: >-
+              Choose this if they don't. This is the usual answer for a regular
+              employee.
+        note: >-
+          If the answer is yes, the instructions say the approval is limited to
+          18 months, and so is the first extension.
+        why_asked: Different rules apply when the worker controls the company.
+        where_to_find: The company's ownership records.
+        who_to_ask: Ask an immigration attorney if you aren't sure.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 14
+        box: [5.60, 24.90, 89.00, 4.90]
+
+      - key: controlling-interest-explanation
+        item_number: "8.b."
+        label: Explanation
+        meaning: >-
+          How the worker owns or controls the company. If item 8.a is "No",
+          enter "N/A".
+        why_asked: USCIS checks that there is a real job in a specialty occupation.
+        where_to_find: The company's ownership records.
+        example: N/A
+        who_to_ask: Ask an immigration attorney if you aren't sure.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 14
+        box: [9.73, 32.20, 84.38, 4.92]
+
+  - key: h-section-1
+    title: >-
+      H Supplement - Section 1. Complete This Section If Filing for H-1B
+      Classification
+    fields:
+      - key: proposed-duties
+        item_number: "1."
+        label: Describe the proposed duties
+        meaning: What the worker will do in this job.
+        note: >-
+          Use clear, specific tasks instead of general words. Employers often
+          include a longer description in a support letter.
+        why_asked: >-
+          USCIS checks that the job really needs a degree in a specific field.
+        where_to_find: The job description.
+        example: Design, build and test web applications. Write and review code. Find and fix software problems. Work with the product team to plan new features.
+        who_to_ask: >-
+          Ask the worker's future manager to describe the work, and an
+          immigration attorney to review it.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 14
+        box: [9.80, 44.32, 84.32, 7.36]
+
+      - key: work-experience
+        item_number: "2."
+        label: >-
+          Describe the beneficiary's present occupation and summary of prior
+          work experience
+        meaning: The worker's current job and earlier jobs, in a few words.
+        note: The dates should match the worker's resume and other records.
+        why_asked: It helps USCIS understand the worker's background.
+        where_to_find: The worker's resume.
+        example: Software Developer at Example Software Inc. since 07/2026 (OPT). Before that, software intern at Example Tech Inc., 05/2025 to 08/2025.
+        who_to_ask: >-
+          Ask the worker, or an immigration attorney if the documents don't
+          match.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 14
+        box: [9.80, 54.17, 84.32, 7.58]
+
+      - key: h1b-statement-signature
+        item_number: Statement
+        label: Signature of Petitioner
+        meaning: >-
+          The person signing for the employer signs here by hand. This is a
+          separate signature from Part 7.
+        note: >-
+          This signature is easy to miss. If you are the worker, note that the
+          employer can't ask you to pay the ACWIA fee.
+        why_asked: >-
+          The employer agrees to follow the LCA, not to charge the worker the
+          ACWIA training fee, and to cooperate with USCIS visits and checks.
+        where_to_find: Read the statement above the blank before signing.
+        who_to_ask: Ask an immigration attorney if you aren't sure.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 14
+        box: [9.80, 86.36, 30.45, 2.09]
+
+      - key: h1b-statement-name
+        item_number: Statement
+        label: Name of Petitioner
+        meaning: The printed name that goes with the signature.
+        why_asked: USCIS needs to know who signed.
+        where_to_find: Use the same person as in Part 7.
+        example: JANE MILLER
+        who_to_ask: >-
+          The form doesn't say whether to add the company's name. Ask an
+          immigration attorney if you aren't sure.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 14
+        box: [41.28, 86.36, 38.10, 2.09]
+
+      - key: h1b-statement-date
+        item_number: Statement
+        label: Date (mm/dd/yyyy)
+        meaning: The date the person signs this statement.
+        why_asked: It shows when the employer agreed.
+        where_to_find: Use the actual date of signing.
+        example: 04/05/2027
+        who_to_ask: Ask the company's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 14
+        box: [80.45, 86.36, 13.73, 2.09]
+
+      - key: transport-signature
+        item_number: Statement
+        label: Signature of Authorized Official of Employer
+        meaning: Someone allowed to sign for the employer signs here by hand.
+        note: >-
+          The heading mentions Department of Defense projects, but it also
+          covers regular H-1B specialty occupation jobs. This rule is about the
+          employer ending the job, not the worker choosing to leave.
+        why_asked: >-
+          The employer agrees to pay the reasonable cost of the worker's trip
+          home if it dismisses the worker before the approved time ends.
+        where_to_find: Read the statement above the blank before signing.
+        who_to_ask: Ask an immigration attorney if you aren't sure.
+        source_url: https://www.ecfr.gov/current/title-8/section-214.2#p-214.2(h)(4)(iii)(E)
+        last_reviewed: 2026-12-28
+        page: 15
+        box: [5.88, 20.10, 34.31, 2.09]
+
+      - key: transport-name
+        item_number: Statement
+        label: Name of Authorized Official of Employer
+        meaning: The printed name of the person who signed.
+        why_asked: USCIS needs to know who signed.
+        where_to_find: Ask the person who signed.
+        example: JANE MILLER
+        who_to_ask: Ask the company's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 15
+        box: [41.22, 20.10, 38.10, 2.09]
+
+      - key: transport-date
+        item_number: Statement
+        label: Date (mm/dd/yyyy)
+        meaning: The date the person signs this statement.
+        why_asked: It shows when the employer agreed.
+        where_to_find: Use the actual date of signing.
+        example: 04/05/2027
+        who_to_ask: Ask the company's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 15
+        box: [80.39, 20.10, 13.73, 2.09]
+
+      - key: dod-statement
+        item_number: Statement
+        label: Statement for H-1B U.S. Department of Defense Projects Only
+        meaning: >-
+          This is only for H-1B2 workers on certain Department of Defense
+          projects. For a regular H-1B job, it doesn't apply and nobody signs
+          it.
+        note: >-
+          The rest of this page and pages 16 to 20 are for other work statuses,
+          so this guide goes to page 21 next.
+        why_asked: The Department of Defense must confirm those projects.
+        where_to_find: You don't need to look for anything for a regular H-1B job.
+        who_to_ask: Ask an immigration attorney if you aren't sure.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 15
+        box: [5.60, 23.40, 89.00, 10.40]
+
+  - key: data-section-1
+    title: H-1B Data Collection - Section 1. General Information
+    fields:
+      - key: data-petitioner-name
+        item_number: "1."
+        label: Name of the Petitioner
+        meaning: The employer's full legal name, the same as in Part 1.
+        why_asked: It connects this supplement to the main form.
+        where_to_find: Copy it from Part 1.
+        example: EXAMPLE SOFTWARE INC.
+        who_to_ask: Ask the company's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 21
+        box: [9.80, 14.39, 84.31, 2.27]
+
+      - key: data-beneficiary-name
+        item_number: "2."
+        label: Name of the Beneficiary
+        meaning: The worker's full name, the same as in Part 3.
+        why_asked: It connects this supplement to the main form.
+        where_to_find: Copy it from Part 3.
+        example: JOHN SMITH DOE
+        who_to_ask: >-
+          Ask the worker, or an immigration attorney if the documents don't
+          match.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 21
+        box: [9.80, 18.94, 84.31, 2.27]
+
+      - key: h1b-dependent
+        item_number: "1.a."
+        label: Is the petitioner an H-1B dependent employer?
+        meaning: >-
+          Whether a large share of the employer's U.S. workers have H-1B status.
+        options:
+          - label: "Yes"
+            text: >-
+              Choose this if the employer has 25 or fewer employees and more
+              than 7 are H-1B, 26 to 50 employees and more than 12 are H-1B, or
+              51 or more employees and at least 15 percent are H-1B.
+          - label: "No"
+            text: Choose this if none of those is true.
+        note: >-
+          The numbers count full-time equivalent employees in the United States.
+          The instructions say every H-1B employer must answer all of item 1.
+        why_asked: >-
+          These employers must follow extra rules that protect U.S. workers.
+        where_to_find: Payroll records and the answer on the LCA.
+        who_to_ask: Ask an immigration attorney if you aren't sure.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 21
+        box: [9.40, 28.80, 85.00, 2.20]
+
+      - key: willful-violator
+        item_number: "1.b."
+        label: Has the petitioner ever been found to be a willful violator?
+        meaning: >-
+          Whether the U.S. Secretary of Labor has found that the employer broke
+          LCA rules on purpose.
+        options:
+          - label: "Yes"
+            text: Choose this if there has been such a finding.
+          - label: "No"
+            text: Choose this if there never has been.
+        why_asked: These employers must follow extra rules.
+        where_to_find: >-
+          The employer would have received an official decision. The LCA asks
+          about this too.
+        who_to_ask: Ask an immigration attorney if you aren't sure.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 21
+        box: [9.40, 31.80, 85.00, 2.20]
+
+      - key: exempt-worker
+        item_number: "1.c."
+        label: >-
+          Is the beneficiary an H-1B nonimmigrant exempt from the Department of
+          Labor attestation requirements?
+        meaning: >-
+          Whether the worker meets the pay level in item 1.c.1 or the degree
+          level in item 1.c.2.
+        options:
+          - label: "Yes"
+            text: Choose this if item 1.c.1 or item 1.c.2 is true.
+          - label: "No"
+            text: Choose this if neither is true.
+        note: The instructions say every H-1B employer must answer all of item 1.
+        why_asked: >-
+          Some of the extra rules for H-1B dependent employers don't apply to
+          these workers.
+        where_to_find: The job offer letter and the worker's diploma.
+        who_to_ask: Ask an immigration attorney if you aren't sure.
+        source_url: https://www.dol.gov/agencies/whd/fact-sheets/62q-h1b-exempt-workers
+        last_reviewed: 2026-12-28
+        page: 21
+        box: [9.40, 34.80, 85.00, 3.20]
+
+      - key: exempt-pay
+        item_number: "1.c.1."
+        label: >-
+          Is it because the beneficiary's annual rate of pay is equal to at
+          least $60,000?
+        meaning: Whether the worker will be paid at least $60,000 a year.
+        options:
+          - label: "Yes"
+            text: Choose this if the yearly pay is $60,000 or more.
+          - label: "No"
+            text: Choose this if it is less.
+        why_asked: It shows why the worker is exempt.
+        where_to_find: The job offer letter. Cash bonuses can count.
+        who_to_ask: Ask the company's human resources team.
+        source_url: https://www.dol.gov/agencies/whd/fact-sheets/62q-h1b-exempt-workers
+        last_reviewed: 2026-12-28
+        page: 21
+        box: [9.40, 38.60, 85.00, 2.30]
+
+      - key: exempt-degree
+        item_number: "1.c.2."
+        label: >-
+          Is it because the beneficiary has a master's degree or higher in a
+          specialty related to the employment?
+        meaning: >-
+          Whether the worker has a master's degree or higher, or its equivalent,
+          in a field related to the job.
+        options:
+          - label: "Yes"
+            text: Choose this if the worker has one.
+          - label: "No"
+            text: >-
+              Choose this if the highest degree is a bachelor's, or the higher
+              degree isn't related to the job.
+        why_asked: It shows why the worker is exempt.
+        where_to_find: The worker's diploma and transcripts.
+        who_to_ask: Ask an immigration attorney if you aren't sure.
+        source_url: https://www.dol.gov/agencies/whd/fact-sheets/62q-h1b-exempt-workers
+        last_reviewed: 2026-12-28
+        page: 21
+        box: [9.40, 41.50, 85.00, 3.30]
+
+      - key: fifty-employees
+        item_number: "1.d."
+        label: >-
+          Does the petitioner employ 50 or more individuals in the United
+          States?
+        meaning: >-
+          Whether the employer has at least 50 people working in the United
+          States.
+        options:
+          - label: "Yes"
+            text: Choose this for 50 or more people.
+          - label: "No"
+            text: Choose this for fewer than 50.
+        note: The answer should fit the number in Part 5, item 14.
+        why_asked: It helps decide whether an extra fee applies.
+        where_to_find: Payroll records.
+        who_to_ask: Ask the company's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 21
+        box: [9.40, 45.50, 85.00, 2.20]
+
+      - key: fifty-percent
+        item_number: "1.d.1."
+        label: >-
+          Are more than 50 percent of those employees in H-1B, L-1A, or L-1B
+          nonimmigrant status?
+        meaning: Whether more than half of those employees have H-1B or L-1 status.
+        options:
+          - label: "Yes"
+            text: Choose this if more than half do.
+          - label: "No"
+            text: Choose this if half or fewer do.
+        note: The instructions say every H-1B employer must answer all of item 1.
+        why_asked: >-
+          If items 1.d and 1.d.1 are both "Yes", extra fees can apply.
+        where_to_find: Payroll and immigration records.
+        who_to_ask: Ask an immigration attorney if you aren't sure.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 21
+        box: [9.40, 48.50, 85.00, 2.20]
+
+      - key: education-level
+        item_number: "2."
+        label: Beneficiary's Highest Level of Education (select only one box)
+        meaning: The highest level of education the worker has finished.
+        options:
+          - label: f. Bachelor's degree
+            text: For example, BA or BS.
+          - label: g. Master's degree
+            text: For example, MA, MS or MBA.
+          - label: h. Professional degree
+            text: For example, MD or JD.
+          - label: i. Doctorate degree
+            text: For example, PhD.
+          - label: a. to e.
+            text: >-
+              These are for workers without a bachelor's degree. Ask an
+              immigration attorney whether work experience can qualify.
+        note: >-
+          For a degree from outside the United States, choose the box that is
+          the closest match. The petition also needs proof that it equals a U.S.
+          degree.
+        why_asked: >-
+          An H-1B worker usually needs at least a bachelor's degree or its
+          equivalent.
+        where_to_find: The worker's diplomas.
+        who_to_ask: Ask an immigration attorney if you aren't sure.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 21
+        box: [5.60, 51.50, 89.00, 14.50]
+
+      - key: field-of-study
+        item_number: "3."
+        label: Major/Primary Field of Study
+        meaning: The main subject of the worker's degree.
+        why_asked: The degree should be related to the job.
+        where_to_find: >-
+          The worker's transcripts. The instructions say not to use work
+          experience to answer this.
+        example: COMPUTER SCIENCE
+        who_to_ask: >-
+          Ask the worker, or an immigration attorney if the documents don't
+          match.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 21
+        box: [9.80, 68.18, 84.28, 2.27]
+
+      - key: annual-pay
+        item_number: "4."
+        label: Rate of Pay Per Year
+        meaning: >-
+          The worker's pay for a full year of full-time work, before taxes.
+          Don't include benefits.
+        note: >-
+          If the pay is monthly, multiply it by 12. The instructions give this
+          example: $6,500 a month is $78,000 a year.
+        why_asked: USCIS uses it to check the pay.
+        where_to_find: The job offer letter and the LCA.
+        example: $90,000
+        who_to_ask: Ask the company's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 21
+        box: [9.80, 72.73, 17.65, 2.27]
+
+      - key: soc-code
+        item_number: "5."
+        label: SOC Code
+        meaning: >-
+          The 6-digit government code for the type of job. For example, 15-1252
+          is for software developers.
+        note: Use the same code as on the LCA and the H-1B registration.
+        why_asked: It is used to find the usual pay for the job.
+        where_to_find: The certified LCA. The codes are listed at bls.gov/soc.
+        example: 15-1252
+        who_to_ask: Ask an immigration attorney if you aren't sure.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 21
+        box: [35.29, 72.73, 16.67, 2.27]
+
+      - key: naics-code
+        item_number: "6."
+        label: NAICS Code
+        meaning: The 6-digit government code for the employer's type of business.
+        note: If the code has fewer than six digits, add zeros at the end.
+        why_asked: It shows what industry the employer is in.
+        where_to_find: >-
+          The employer's tax return or the LCA. The codes are listed at
+          census.gov/naics.
+        example: "541511"
+        who_to_ask: Ask the company's accountant.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 21
+        box: [57.84, 72.77, 14.71, 2.28]
+
+      - key: required-education
+        item_number: "7."
+        label: What level of education is required for the position?
+        meaning: >-
+          The lowest level of education the employer accepts for this job. This
+          is about the job, not the worker.
+        why_asked: >-
+          An H-1B job must need at least a bachelor's degree in a specific
+          field.
+        where_to_find: The job description.
+        example: BACHELOR'S DEGREE
+        who_to_ask: Ask an immigration attorney if you aren't sure.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 21
+        box: [46.08, 75.76, 48.04, 2.27]
+
+      - key: required-fields
+        item_number: "8."
+        label: What field(s) of study would qualify someone for this position?
+        meaning: The degree subjects the employer accepts for this job.
+        note: >-
+          A general answer such as "any degree" can be a problem. The
+          instructions say a job that accepts a general degree doesn't qualify.
+        why_asked: Each subject must be directly related to the job.
+        where_to_find: The job description.
+        example: COMPUTER SCIENCE OR SOFTWARE ENGINEERING
+        who_to_ask: Ask an immigration attorney if you aren't sure.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 21
+        box: [9.80, 80.30, 84.31, 2.27]
+
+      - key: required-experience
+        item_number: "9."
+        label: >-
+          How many years of experience are required in order to qualify for this
+          position?
+        meaning: >-
+          The years of experience the job requires. If it doesn't require any,
+          enter "None".
+        note: This is about the job, not how much experience the worker has.
+        why_asked: The requirements affect the expected pay for the job.
+        where_to_find: The job description.
+        example: None
+        who_to_ask: Ask an immigration attorney if you aren't sure.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 21
+        box: [84.31, 83.33, 9.80, 2.27]
+
+      - key: required-skills
+        item_number: "10."
+        label: >-
+          What special skills are required in order to qualify for the position?
+        meaning: >-
+          Any skills a person must have for this job. If there aren't any, enter
+          "N/A".
+        note: >-
+          List only what the job requires. The answer should fit the job
+          description and the LCA.
+        why_asked: The requirements affect the expected pay for the job.
+        where_to_find: The job description.
+        example: PYTHON AND JAVASCRIPT PROGRAMMING
+        who_to_ask: Ask an immigration attorney if you aren't sure.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 21
+        box: [9.81, 87.88, 84.31, 2.27]
+
+      - key: supervised-people
+        item_number: "11."
+        label: >-
+          How many people will the beneficiary supervise and what are their
+          position titles?
+        meaning: >-
+          How many people will report to the worker, and their job titles. If
+          nobody will, enter "None".
+        why_asked: Managing people can affect the expected pay for the job.
+        where_to_find: Ask the worker's future manager.
+        example: None
+        who_to_ask: Ask the company's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 21
+        box: [9.81, 92.42, 84.31, 2.27]
+
+  - key: data-section-2
+    title: H-1B Data Collection - Section 2. Fee Exemption and/or Determination
+    fields:
+      - key: fee-higher-education
+        item_number: "1."
+        label: Are you an institution of higher education?
+        meaning: >-
+          Whether the employer is a college or university that meets the legal
+          definition.
+        options:
+          - label: "Yes"
+            text: >-
+              Choose this for a public or nonprofit accredited college or
+              university. Include proof if the answer is yes.
+          - label: "No"
+            text: Choose this for any other employer.
+        note: >-
+          Section 2 is about the ACWIA fee, which helps pay for training U.S.
+          workers. The employer pays it, not the worker. Other H-1B fees and
+          rules can change quickly, so check Form G-1055 and the alerts on the
+          USCIS H-1B page before paying.
+        why_asked: Some employers and petitions don't have to pay the ACWIA fee.
+        where_to_find: The school's accreditation and nonprofit records.
+        who_to_ask: Ask an immigration attorney if you aren't sure.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 22
+        box: [5.60, 13.70, 89.00, 3.10]
+
+      - key: fee-affiliated-nonprofit
+        item_number: "2."
+        label: >-
+          Are you a nonprofit organization related to or affiliated with an
+          institution of higher education?
+        meaning: >-
+          Whether the employer is a nonprofit that is officially connected to a
+          college or university.
+        options:
+          - label: "Yes"
+            text: >-
+              Choose this if it is. For example, some teaching hospitals.
+              Include proof if the answer is yes.
+          - label: "No"
+            text: Choose this if it isn't.
+        why_asked: Some employers and petitions don't have to pay the ACWIA fee.
+        where_to_find: The affiliation agreement and the IRS determination letter.
+        who_to_ask: Ask an immigration attorney if you aren't sure.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 22
+        box: [5.60, 17.50, 89.00, 3.10]
+
+      - key: fee-research
+        item_number: "3."
+        label: >-
+          Are you a nonprofit research organization or a governmental research
+          organization?
+        meaning: >-
+          Whether research is a fundamental activity of the employer, and it is
+          a nonprofit or part of the government.
+        options:
+          - label: "Yes"
+            text: Choose this if it is. Include proof if the answer is yes.
+          - label: "No"
+            text: >-
+              Choose this if it isn't. A company that does research for profit
+              doesn't count.
+        why_asked: Some employers and petitions don't have to pay the ACWIA fee.
+        where_to_find: >-
+          The organization's mission statement and IRS determination letter.
+        who_to_ask: Ask an immigration attorney if you aren't sure.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 22
+        box: [5.60, 21.10, 89.00, 3.10]
+
+      - key: fee-second-extension
+        item_number: "4."
+        label: >-
+          Is this the second or subsequent request for an extension of stay that
+          this petitioner has filed for this alien?
+        meaning: >-
+          Whether this employer has already asked to extend this worker's stay
+          before.
+        options:
+          - label: "Yes"
+            text: >-
+              Choose this if this is the employer's second or later extension
+              request for the worker.
+          - label: "No"
+            text: Choose this for a first petition or a first extension.
+        why_asked: Some employers and petitions don't have to pay the ACWIA fee.
+        where_to_find: The employer's earlier approval notices (Form I-797).
+        who_to_ask: Ask an immigration attorney if you aren't sure.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 22
+        box: [5.60, 24.90, 89.00, 3.10]
+
+      - key: fee-amended
+        item_number: "5."
+        label: >-
+          Is this an amended petition that does not contain any request for
+          extensions of stay?
+        meaning: >-
+          Whether this petition only changes something in an approved petition,
+          without asking for more time.
+        options:
+          - label: "Yes"
+            text: Choose this if it only makes a change.
+          - label: "No"
+            text: Choose this if it is a new petition or asks for more time.
+        why_asked: Some employers and petitions don't have to pay the ACWIA fee.
+        where_to_find: Look back at Part 2, items 2 and 4.
+        who_to_ask: Ask an immigration attorney if you aren't sure.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 22
+        box: [5.60, 28.90, 89.00, 2.20]
+
+      - key: fee-uscis-error
+        item_number: "6."
+        label: Are you filing this petition to correct a USCIS error?
+        meaning: Whether USCIS made a mistake that this petition is meant to fix.
+        options:
+          - label: "Yes"
+            text: Choose this only if the mistake was made by USCIS.
+          - label: "No"
+            text: Choose this for any other reason.
+        why_asked: Some employers and petitions don't have to pay the ACWIA fee.
+        where_to_find: The approval notice that has the mistake.
+        who_to_ask: Ask an immigration attorney if you aren't sure.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 22
+        box: [5.60, 31.90, 89.00, 2.20]
+
+      - key: fee-school
+        item_number: "7."
+        label: Is the petitioner a primary or secondary education institution?
+        meaning: Whether the employer is an elementary, middle or high school.
+        options:
+          - label: "Yes"
+            text: Choose this if it is. Include proof if the answer is yes.
+          - label: "No"
+            text: Choose this if it isn't.
+        why_asked: Some employers and petitions don't have to pay the ACWIA fee.
+        where_to_find: The school's registration or accreditation.
+        who_to_ask: Ask an immigration attorney if you aren't sure.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 22
+        box: [5.60, 34.90, 89.00, 2.20]
+
+      - key: fee-clinical-training
+        item_number: "8."
+        label: >-
+          Is the petitioner a nonprofit entity that engages in an established
+          curriculum-related clinical training of students?
+        meaning: >-
+          Whether the employer is a nonprofit that gives students hands-on
+          medical training as part of their school program.
+        options:
+          - label: "Yes"
+            text: Choose this if it does. Include proof if the answer is yes.
+          - label: "No"
+            text: Choose this if it doesn't.
+        note: >-
+          If any answer in items 1 to 8 is "Yes", the form says the ACWIA fee
+          isn't required. If all are "No", answer item 9.
+        why_asked: Some employers and petitions don't have to pay the ACWIA fee.
+        where_to_find: The training agreement with the school.
+        who_to_ask: Ask an immigration attorney if you aren't sure.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 22
+        box: [5.60, 37.70, 89.00, 3.20]
+
+      - key: fee-small-employer
+        item_number: "9."
+        label: >-
+          Do you currently employ a total of 25 or fewer full-time equivalent
+          employees in the United States, including all affiliates or
+          subsidiaries?
+        meaning: Whether the employer is small, counting related companies.
+        options:
+          - label: "Yes"
+            text: Choose this if the total is 25 or fewer.
+          - label: "No"
+            text: Choose this if the total is more than 25.
+        note: >-
+          The answer should match Part 5, item 15. The notes below this question
+          describe other fees that may apply. Check Form G-1055 at uscis.gov for
+          the current amounts.
+        why_asked: Small employers pay half of the ACWIA fee.
+        where_to_find: Payroll records and tax forms, such as Form 941.
+        who_to_ask: Ask the company's accountant or an immigration attorney.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 22
+        box: [5.60, 45.20, 89.00, 3.30]
+
+  - key: data-section-3
+    title: H-1B Data Collection - Section 3. Numerical Limitation Information
+    fields:
+      - key: cap-type
+        item_number: "1."
+        label: >-
+          Specify the type of H-1B petition you are filing (select only one box)
+        meaning: >-
+          Only a limited number of new H-1B workers are allowed each year. This
+          limit is called the cap. The answer shows whether the cap applies to
+          this petition.
+        options:
+          - label: a. Cap H-1B Bachelor's Degree
+            text: >-
+              Choose this if the cap applies and the worker doesn't qualify for
+              box b.
+          - label: b. Cap H-1B U.S. Master's Degree or Higher
+            text: >-
+              Choose this if the cap applies and the worker has a master's or
+              higher degree from a qualifying U.S. school. The school must be
+              accredited, and public or nonprofit.
+          - label: c. Cap H-1B1 Chile/Singapore
+            text: This is only for H-1B1 workers from Chile or Singapore.
+          - label: d. Cap Exempt
+            text: >-
+              Choose this if the cap doesn't apply. For example, a job at a
+              university, or a worker who was already counted. Then complete
+              item 4.
+        note: The answer should fit the H-1B registration.
+        why_asked: USCIS uses it to count the petition correctly.
+        where_to_find: The H-1B Registration Selection Notice, if there is one.
+        who_to_ask: >-
+          This choice is important, so confirm it with an immigration attorney.
+        source_url: https://www.uscis.gov/working-in-the-united-states/temporary-workers/h-1b-specialty-occupations/h-1b-cap-season
+        last_reviewed: 2026-12-28
+        page: 22
+        box: [5.60, 69.60, 89.00, 6.40]
+
+      - key: wage-level
+        item_number: "2."
+        label: Wage level (select ONE)
+        meaning: >-
+          The Department of Labor groups pay for each job and area into four
+          levels. Level I is the lowest and Level IV is the highest. Choose the
+          highest level that the worker's pay reaches.
+        options:
+          - label: Item 1 is a. or b.
+            text: Select one wage level. It should match the registration.
+          - label: Item 1 is c. or d.
+            text: This doesn't apply, so don't select a box.
+          - label: The pay is below Level I
+            text: >-
+              Choose Level I if the pay is based on another accepted wage
+              source.
+        note: >-
+          Use the wage level from the date the registration was submitted, not
+          today's. If the worker will work in more than one place, choose the
+          lowest level the pay reaches.
+        why_asked: >-
+          USCIS can give registrations with higher wage levels a better chance
+          in the lottery.
+        where_to_find: >-
+          Look up the SOC code and work area at
+          flag.dol.gov/wage-data/wage-search, and include a printout.
+        who_to_ask: >-
+          The rules are detailed, so check the level with an immigration
+          attorney.
+        source_url: https://www.uscis.gov/working-in-the-united-states/temporary-workers/h-1b-specialty-occupations/h-1b-cap-season
+        last_reviewed: 2026-12-28
+        page: 22
+        box: [5.60, 76.30, 89.00, 12.50]
+
+      - key: masters-school
+        item_number: "3.a."
+        label: Name of the United States Institution of Higher Education
+        meaning: >-
+          The U.S. school that gave the worker a master's or higher degree. This
+          is only for box 1.b. For any other box, enter "N/A".
+        note: >-
+          The school must have been accredited, and public or nonprofit. Degrees
+          from for-profit schools don't qualify for box 1.b.
+        why_asked: >-
+          USCIS checks that the school and degree qualify for the U.S. master's
+          cap.
+        where_to_find: The worker's diploma and transcripts.
+        example: EXAMPLE STATE UNIVERSITY
+        who_to_ask: Ask an immigration attorney if you aren't sure.
+        source_url: https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title20-section1001&num=0&edition=prelim
+        last_reviewed: 2026-12-28
+        page: 23
+        box: [12.75, 15.15, 55.88, 2.27]
+
+      - key: masters-date
+        item_number: "3.b."
+        label: Date Degree Awarded
+        meaning: >-
+          The date the school awarded the degree. This is only for box 1.b. For
+          any other box, enter "N/A".
+        note: >-
+          If the diploma isn't ready, ask an immigration attorney what proof is
+          accepted.
+        why_asked: >-
+          USCIS checks that the school and degree qualify for the U.S. master's
+          cap.
+        where_to_find: The worker's diploma and transcripts.
+        example: 05/15/2026
+        who_to_ask: Ask an immigration attorney if you aren't sure.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 23
+        box: [12.72, 19.80, 16.62, 2.27]
+
+      - key: masters-type
+        item_number: "3.c."
+        label: Type of United States Degree
+        meaning: >-
+          The name of the degree. This is only for box 1.b. For any other box,
+          enter "N/A".
+        why_asked: >-
+          USCIS checks that the school and degree qualify for the U.S. master's
+          cap.
+        where_to_find: The worker's diploma and transcripts.
+        example: MASTER OF SCIENCE IN COMPUTER SCIENCE
+        who_to_ask: Ask an immigration attorney if you aren't sure.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 23
+        box: [34.29, 19.80, 59.80, 2.27]
+
+      - key: masters-street
+        item_number: "3.d."
+        label: Address of the Institution - Street Number and Name
+        meaning: >-
+          The school's street address. This is only for box 1.b. For any other
+          box, enter "N/A".
+        why_asked: >-
+          USCIS checks that the school and degree qualify for the U.S. master's
+          cap.
+        where_to_find: The school's website.
+        example: 1 COLLEGE AVENUE
+        who_to_ask: >-
+          Ask the worker, or an immigration attorney if the documents don't
+          match.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 23
+        box: [12.72, 26.15, 54.93, 2.27]
+
+      - key: masters-unit
+        item_number: "3.d."
+        label: Address of the Institution - Apt., Ste. or Flr.
+        meaning: Whether the school's address has a suite or floor number.
+        options:
+          - label: The address has a unit number
+            text: Select the matching box and enter the number.
+          - label: The address has no unit number, or box 1.b. isn't selected
+            text: Don't select a box, and enter "N/A" for the number.
+        why_asked: >-
+          USCIS checks that the school and degree qualify for the U.S. master's
+          cap.
+        where_to_find: The school's website.
+        who_to_ask: >-
+          Ask the worker, or an immigration attorney if the documents don't
+          match.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 23
+        box: [68.20, 24.60, 26.20, 4.00]
+
+      - key: masters-city
+        item_number: "3.d."
+        label: Address of the Institution - City or Town
+        meaning: >-
+          The city or town of the school. This is only for box 1.b. For any
+          other box, enter "N/A".
+        why_asked: >-
+          USCIS checks that the school and degree qualify for the U.S. master's
+          cap.
+        where_to_find: The school's website.
+        example: SPRINGFIELD
+        who_to_ask: >-
+          Ask the worker, or an immigration attorney if the documents don't
+          match.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 23
+        box: [12.72, 30.46, 54.93, 2.33]
+
+      - key: masters-state
+        item_number: "3.d."
+        label: Address of the Institution - State
+        meaning: >-
+          The two-letter code for the school's state. If box 1.b. isn't
+          selected, leave the list empty.
+        why_asked: >-
+          USCIS checks that the school and degree qualify for the U.S. master's
+          cap.
+        where_to_find: Pick it from the list on the form.
+        example: IL
+        who_to_ask: >-
+          Ask the worker, or an immigration attorney if the documents don't
+          match.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 23
+        box: [68.60, 30.46, 8.81, 2.33]
+
+      - key: masters-zip
+        item_number: "3.d."
+        label: Address of the Institution - ZIP Code
+        meaning: >-
+          The school's ZIP Code. This is only for box 1.b. For any other box,
+          enter "N/A".
+        why_asked: >-
+          USCIS checks that the school and degree qualify for the U.S. master's
+          cap.
+        where_to_find: The school's website.
+        example: "62703"
+        who_to_ask: >-
+          Ask the worker, or an immigration attorney if the documents don't
+          match.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 23
+        box: [78.42, 30.46, 15.60, 2.33]
+
+      - key: cap-exempt-reason
+        item_number: "4."
+        label: Reason(s) this petition is exempt from the numerical limitation
+        meaning: >-
+          Why the yearly cap doesn't apply. Complete this only if box 1.d. is
+          selected. Otherwise, don't select any box.
+        options:
+          - label: a. College or university
+            text: >-
+              The employer is a public or nonprofit accredited college or
+              university.
+          - label: b. Affiliated nonprofit
+            text: The employer is a nonprofit connected to a college or university.
+          - label: c. Research organization
+            text: The employer is a nonprofit or government research organization.
+          - label: d. Works at a qualifying institution
+            text: >-
+              The worker will spend at least half of their time on qualifying
+              work at one of these places, even if another company employs them.
+          - label: e. Second job
+            text: >-
+              The worker already works for a cap-exempt employer, and this job
+              will be at the same time.
+          - label: f. J-1 doctor
+            text: The worker is a J-1 doctor with a waiver under section 214(l).
+          - label: g. Already counted
+            text: >-
+              The worker was counted in the cap before. For example, they are
+              extending H-1B or changing employers.
+          - label: h. Guam or CNMI
+            text: The employer uses the Guam-CNMI exemption.
+        note: Select every reason that applies, and include proof.
+        why_asked: USCIS checks that the petition really is exempt.
+        where_to_find: >-
+          The employer's nonprofit records, or the worker's earlier approval
+          notices.
+        who_to_ask: Ask an immigration attorney if you aren't sure.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 23
+        box: [5.60, 33.10, 89.00, 35.30]
+
+  - key: data-section-4
+    title: >-
+      H-1B Data Collection - Section 4. Off-Site Assignment of H-1B
+      Beneficiaries
+    fields:
+      - key: offsite-assignment
+        item_number: "1."
+        label: >-
+          The beneficiary will be assigned to work at an off-site location for
+          all or part of the period
+        meaning: >-
+          Whether the worker will work at another location, such as a client's
+          office, at any time during the H-1B period.
+        options:
+          - label: "Yes"
+            text: >-
+              Choose this if they will, even for part of the time. Then answer
+              items 2 and 3.
+          - label: "No"
+            text: >-
+              Choose this if they won't. The form says not to complete items 2
+              and 3.
+        note: The answer should fit Part 5, item 5.
+        why_asked: USCIS checks that off-site jobs follow the rules.
+        where_to_find: Ask the worker's future manager.
+        who_to_ask: Ask an immigration attorney if you aren't sure.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 23
+        box: [5.60, 73.20, 89.00, 5.40]
+
+      - key: offsite-compliance
+        item_number: "2."
+        label: >-
+          Off-site placement will comply with the requirements of the H-1B
+          classification
+        meaning: >-
+          The employer confirms that the off-site work will follow the H-1B
+          rules.
+        options:
+          - label: "Yes"
+            text: Choose this if the off-site work will follow the rules.
+          - label: "No"
+            text: >-
+              If this is the honest answer, talk to an immigration attorney
+              before filing.
+          - label: Item 1 is "No"
+            text: Don't select a box.
+        why_asked: The rules still apply when the worker is at another company.
+        where_to_find: Review the LCA and the contract with the client.
+        who_to_ask: Ask an immigration attorney if you aren't sure.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 23
+        box: [5.60, 79.40, 89.00, 3.30]
+
+      - key: offsite-wage
+        item_number: "3."
+        label: >-
+          The beneficiary will be paid the higher of the prevailing or actual
+          wage at any and all off-site locations
+        meaning: >-
+          The employer confirms the pay is high enough at every location. The
+          prevailing wage is the usual pay for the job in that area. The actual
+          wage is what the employer pays similar workers.
+        options:
+          - label: "Yes"
+            text: >-
+              Choose this if the worker will be paid the higher amount
+              everywhere.
+          - label: "No"
+            text: >-
+              If this is the honest answer, talk to an immigration attorney
+              before filing.
+          - label: Item 1 is "No"
+            text: Don't select a box.
+        note: >-
+          This is the last question for H-1B. The other pages of the form are
+          for other work statuses or for petitions with several workers.
+        why_asked: The usual pay can be different in each area.
+        where_to_find: The LCA for each location.
+        who_to_ask: Ask an immigration attorney if you aren't sure.
+        source_url: *instructions
+        last_reviewed: 2026-12-28
+        page: 23
+        box: [5.60, 82.90, 89.00, 2.30]
