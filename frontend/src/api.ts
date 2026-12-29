@@ -27,6 +27,10 @@ export type FormGuide = {
 
 const API_URL = import.meta.env.VITE_API_URL ?? ''
 
+export function wakeBackend() {
+  fetch(`${API_URL}/api/health/`).catch(() => {})
+}
+
 export async function getForm(code: string): Promise<FormGuide> {
   const response = await fetch(`${API_URL}/api/forms/${code}/`)
   if (!response.ok) throw new Error(`HTTP ${response.status}`)

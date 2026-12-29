@@ -42,7 +42,9 @@ export function Guide({ form }: { form: FormGuide }) {
   return (
     <div className="app">
       <header className="topbar">
-        <strong>FormAssistant</strong>
+        <a className="brand" href="/">
+          FormAssistant
+        </a>
         <span>Form {form.code.toUpperCase()} guide (preview)</span>
         <span className="step-count">
           Step {index + 1} of {steps.length}

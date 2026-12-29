@@ -19,9 +19,11 @@
   border-bottom: 1px solid var(--border);
 }
 
-.topbar strong {
+.brand {
   color: var(--accent);
   font-size: 1.15rem;
+  font-weight: 700;
+  text-decoration: none;
 }
 
 .step-count {

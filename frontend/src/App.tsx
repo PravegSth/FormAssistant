@@ -1,34 +1,21 @@
-import { useEffect, useState } from 'react'
-import { getForm, type FormGuide } from './api'
-import { Guide } from './Guide'
+import { forms } from './forms'
+import { GuidePage } from './GuidePage'
+import { Home } from './Home'
 import './App.css'
 
 function App() {
-  const [form, setForm] = useState<FormGuide | null>(null)
-  const [failed, setFailed] = useState(false)
+  // "/" is the home page and "/i-765" is the guide for that form.
+  const path = window.location.pathname.replace(/^\/|\/$/g, '')
+  if (path === '') return <Home />
 
-  useEffect(() => {
-    getForm('i-765')
-      .then(setForm)
-      .catch(() => setFailed(true))
-  }, [])
+  const form = forms.find((item) => item.code === path && item.ready)
+  if (form) return <GuidePage code={form.code} />
 
-  if (failed) {
-    return (
-      <p className="message" role="alert">
-        Sorry, the guide couldn't be loaded. Please try again.
-      </p>
-    )
-  }
-  if (!form) {
-    return (
-      <p className="message">
-        Loading the guide... The first visit can take about a minute.
-      </p>
-    )
-  }
-
-  return <Guide form={form} />
+  return (
+    <p className="message">
+      We couldn't find that page. <a href="/">Go to the home page</a>
+    </p>
+  )
 }
 
 export default App
