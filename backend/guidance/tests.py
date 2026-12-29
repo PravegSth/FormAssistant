@@ -3,7 +3,7 @@ from django.core.management import call_command
 from django.test import TestCase
 from django.urls import reverse
 
-from .models import Field
+from .models import Field, Form
 
 GUIDANCE = settings.BASE_DIR.parent / "content/i-765/2025-08-21/guidance.yaml"
 
@@ -16,6 +16,13 @@ class LoadGuidanceTests(TestCase):
 
         self.assertGreater(count, 0)
         self.assertEqual(Field.objects.count(), count)
+
+    def test_loads_every_guide_without_a_path(self):
+        call_command("load_guidance", verbosity=0)
+
+        folders = {path.name for path in GUIDANCE.parents[2].iterdir()}
+        codes = set(Form.objects.values_list("code", flat=True))
+        self.assertEqual(codes, folders)
 
 
 class FormDetailTests(TestCase):

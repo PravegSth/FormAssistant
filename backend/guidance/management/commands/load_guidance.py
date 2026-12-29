@@ -1,21 +1,40 @@
 from pathlib import Path
 
 import yaml
-from django.core.management.base import BaseCommand
+from django.conf import settings
+from django.core.management.base import BaseCommand, CommandError
 from django.db import transaction
 
 from guidance.models import Field, Form, FormEdition, Section
 
+CONTENT = settings.BASE_DIR.parent / "content"
+
 
 class Command(BaseCommand):
-    help = "Load form guidance from a YAML file into the database"
+    help = "Load form guidance from YAML files into the database"
 
     def add_arguments(self, parser):
-        parser.add_argument("path", type=Path)
+        parser.add_argument(
+            "path",
+            type=Path,
+            nargs="?",
+            help="One guidance file. Leave it out to load every guide.",
+        )
 
     @transaction.atomic
     def handle(self, *args, **options):
-        data = yaml.safe_load(options["path"].read_text(encoding="utf-8"))
+        if options["path"]:
+            paths = [options["path"]]
+        else:
+            paths = sorted(CONTENT.glob("*/*/guidance.yaml"))
+        if not paths:
+            raise CommandError(f"No guides found in {CONTENT}")
+
+        for path in paths:
+            self.load(path)
+
+    def load(self, path):
+        data = yaml.safe_load(path.read_text(encoding="utf-8"))
 
         form, _ = Form.objects.update_or_create(
             code=data["code"], defaults={"title": data["title"]}
