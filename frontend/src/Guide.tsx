@@ -91,6 +91,7 @@ export function Guide({ form }: { form: FormGuide }) {
               setIndex(steps.findIndex((step) => step.field.key === key))
             }
           />
+          <p className="zoom-hint">Pinch the form to zoom in.</p>
         </div>
 
         <section className="panel">
@@ -167,8 +168,11 @@ export function Guide({ form }: { form: FormGuide }) {
       </main>
 
       <footer>
-        Educational information only, not legal advice. Not affiliated with
-        USCIS or any government agency.
+        Educational information only, not legal advice.
+        <span className="footer-more">
+          {' '}
+          Not affiliated with USCIS or any government agency.
+        </span>
       </footer>
     </div>
   )

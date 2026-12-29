@@ -40,7 +40,7 @@ sections:
         source_url: &form https://www.uscis.gov/g-1450
         last_reviewed: 2026-12-29
         page: 1
-        box: [35.29, 55.93, 23.53, 1.89]
+        box: [35.29, 56.05, 23.53, 1.77]
 
       - key: applicant-family-name
         label: Applicant's/Petitioner's/Requester's Family Name (Last Name)
@@ -75,7 +75,7 @@ sections:
         source_url: *form
         last_reviewed: 2026-12-29
         page: 1
-        box: [6.57, 62.00, 26.47, 1.89]
+        box: [6.57, 62.11, 26.47, 1.78]
 
       - key: holder-middle-name
         label: Credit Card Holder's Middle Name (if any)
@@ -88,7 +88,7 @@ sections:
         source_url: *form
         last_reviewed: 2026-12-29
         page: 1
-        box: [35.29, 62.00, 23.53, 1.89]
+        box: [35.29, 62.11, 23.53, 1.78]
 
       - key: holder-family-name
         label: Credit Card Holder's Family Name (Last Name)
@@ -102,7 +102,7 @@ sections:
         source_url: *form
         last_reviewed: 2026-12-29
         page: 1
-        box: [60.78, 62.00, 33.33, 1.89]
+        box: [60.78, 62.11, 33.33, 1.78]
 
       - key: billing-street
         label: Billing Address - Street Number and Name
@@ -195,7 +195,7 @@ sections:
         source_url: *form
         last_reviewed: 2026-12-29
         page: 1
-        box: [6.58, 82.07, 35.29, 1.77]
+        box: [6.58, 82.19, 35.29, 1.65]
 
       - key: holder-email
         label: Credit Card Holder's Email Address

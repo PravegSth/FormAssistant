@@ -24,7 +24,7 @@ sections:
         source_url: &fees https://www.uscis.gov/forms/filing-fees
         last_reviewed: 2026-12-29
         page: 1
-        box: [5.88, 49.24, 26.47, 2.27]
+        box: [5.88, 49.42, 26.47, 2.09]
 
       - key: applicant-middle-name
         label: Applicant's/Petitioner's/Requester's Middle Name (if any)
@@ -40,7 +40,7 @@ sections:
         source_url: &form https://www.uscis.gov/g-1650
         last_reviewed: 2026-12-29
         page: 1
-        box: [34.31, 49.24, 23.53, 2.27]
+        box: [34.31, 49.48, 23.53, 2.03]
 
       - key: applicant-family-name
         label: Applicant's/Petitioner's/Requester's Family Name (Last Name)
@@ -54,7 +54,7 @@ sections:
         source_url: *form
         last_reviewed: 2026-12-29
         page: 1
-        box: [59.80, 49.24, 34.31, 2.27]
+        box: [59.8, 49.48, 34.31, 2.03]
 
   - key: account-holder
     title: Bank Account Holder Information
@@ -92,7 +92,7 @@ sections:
         source_url: *form
         last_reviewed: 2026-12-29
         page: 1
-        box: [5.88, 62.88, 26.47, 2.27]
+        box: [5.88, 63.06, 26.47, 2.09]
 
       - key: holder-middle-name
         label: Account Holder's Middle Name (if any)
@@ -105,7 +105,7 @@ sections:
         source_url: *form
         last_reviewed: 2026-12-29
         page: 1
-        box: [34.31, 62.88, 23.53, 2.27]
+        box: [34.31, 63.12, 23.53, 2.03]
 
       - key: holder-family-name
         label: Account Holder's Family Name (Last Name)
@@ -118,7 +118,7 @@ sections:
         source_url: *form
         last_reviewed: 2026-12-29
         page: 1
-        box: [59.80, 62.88, 34.31, 2.27]
+        box: [59.8, 63.12, 34.31, 2.03]
 
       - key: business-name
         label: Business Name
@@ -258,4 +258,4 @@ sections:
         source_url: *form
         last_reviewed: 2026-12-29
         page: 1
-        box: [5.88, 87.12, 88.24, 2.27]
+        box: [5.88, 87.36, 88.24, 2.03]

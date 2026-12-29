@@ -1,0 +1,1097 @@
+code: i-983
+title: Training Plan for STEM OPT Students
+edition_date: 2016-07-01
+sections:
+  - key: section-1
+    title: "Section 1: Student Information (Completed by Student)"
+    fields:
+      - key: student-name
+        label: Student Name (Surname/Primary Name, Given Name)
+        meaning: >-
+          Your full name, exactly as it is on your Form I-20. Write your last
+          name first.
+        note: >-
+          This form is a training plan for the STEM OPT extension. You and your
+          employer complete it together, and you give it to your DSO, not USCIS.
+          Do this before you apply, because your DSO needs it to recommend the
+          extension.
+        why_asked: It connects this plan to your student record.
+        where_to_find: Your Form I-20.
+        example: DOE, JOHN SMITH
+        who_to_ask: Ask your DSO.
+        source_url: &overview https://studyinthestates.dhs.gov/form-i-983-overview
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [4.98, 17.85, 47.94, 1.40]
+
+      - key: student-email
+        label: Student Email Address
+        meaning: An email address where you can be reached.
+        why_asked: Your DSO may need to contact you.
+        where_to_find: Use an address you will still have after you leave school.
+        example: john.doe@example.com
+        who_to_ask: Ask your DSO.
+        source_url: &instructions https://www.ice.gov/doclib/sevis/pdf/i983Instructions.pdf
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [53.22, 17.66, 40.51, 1.62]
+
+      - key: recommending-school
+        label: Name of School Recommending STEM OPT
+        meaning: >-
+          The school where you were most recently enrolled. Its DSO will
+          recommend your STEM OPT.
+        why_asked: It connects this plan to your student record.
+        where_to_find: Your Form I-20.
+        example: EXAMPLE STATE UNIVERSITY
+        who_to_ask: Ask your DSO.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [5.04, 22.02, 22.10, 3.24]
+
+      - key: degree-school
+        label: Name of School Where STEM Degree Was Earned
+        meaning: >-
+          The school that gave you the STEM degree you are using for this
+          extension.
+        note: >-
+          This is usually the same school as in the blank before it. It can be
+          different if you are using an earlier STEM degree.
+        why_asked: It shows which degree the extension is based on.
+        where_to_find: Your diploma or transcript.
+        example: EXAMPLE STATE UNIVERSITY
+        who_to_ask: Ask your DSO.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [27.55, 22.02, 25.31, 3.24]
+
+      - key: sevis-school-code
+        label: >-
+          SEVIS School Code of School Recommending STEM OPT (including 3-digit
+          suffix)
+        meaning: >-
+          The government's code for the school recommending your STEM OPT.
+          Include the last three digits.
+        why_asked: It connects this plan to your student record.
+        where_to_find: The School Information part of your Form I-20.
+        example: ABC214F12345000
+        who_to_ask: Ask your DSO.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [53.27, 22.27, 40.39, 2.99]
+
+      - key: dso-name
+        label: Designated School Official (DSO) Name
+        meaning: >-
+          The full name of the DSO who recommends your STEM OPT. A DSO is the
+          school employee who helps F-1 students.
+        why_asked: It shows who at the school is responsible for your record.
+        where_to_find: Your school's international student office.
+        example: MARY BROWN
+        who_to_ask: Ask your school's international student office.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [5.04, 28.08, 14.75, 3.38]
+
+      - key: dso-email
+        label: Designated School Official (DSO) Email
+        meaning: Your DSO's email address.
+        why_asked: It shows how to contact your school.
+        where_to_find: Your school's international student office.
+        example: dso@example.edu
+        who_to_ask: Ask your school's international student office.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [20.22, 28.08, 17.22, 3.38]
+
+      - key: dso-phone
+        label: Designated School Official (DSO) Phone Number
+        meaning: Your DSO's phone number.
+        why_asked: It shows how to contact your school.
+        where_to_find: Your school's international student office.
+        example: 217-555-0150
+        who_to_ask: Ask your school's international student office.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [37.82, 29.03, 15.08, 2.42]
+
+      - key: sevis-id
+        label: Student SEVIS ID No.
+        meaning: Your SEVIS ID number. It starts with "N".
+        why_asked: It connects this plan to your student record.
+        where_to_find: The top of your Form I-20.
+        example: N0012345678
+        who_to_ask: Ask your DSO.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [53.27, 27.89, 12.45, 3.57]
+
+      - key: stem-opt-from
+        label: STEM OPT Requested Period - From (mm-dd-yyyy)
+        meaning: >-
+          The first day of the STEM OPT extension. The instructions say it
+          should be the day after your current 12-month OPT ends.
+        note: In this example, the current OPT ends on 06-30-2027.
+        why_asked: It sets the period this plan covers.
+        where_to_find: The end date on your current EAD. Use the next day.
+        example: 07-01-2027
+        who_to_ask: Ask your DSO.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [71.16, 26.95, 11.86, 1.40]
+
+      - key: stem-opt-to
+        label: STEM OPT Requested Period - To (mm-dd-yyyy)
+        meaning: >-
+          The last day of the extension. It can't be more than 24 months after
+          your current OPT ends.
+        why_asked: It sets the period this plan covers.
+        where_to_find: Count 24 months from the end date on your current EAD.
+        example: 06-30-2029
+        who_to_ask: Ask your DSO.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [71.16, 28.12, 10.27, 1.40]
+
+      - key: major-cip
+        label: >-
+          Qualifying Major and Classification of Instructional Programs (CIP)
+          Code
+        meaning: >-
+          The STEM major you are using for the extension, and its CIP code. The
+          code identifies your field of study.
+        note: >-
+          If you are using an earlier degree, enter that degree's major and
+          code. Your DSO can confirm that the code is on the STEM list.
+        why_asked: Only degrees on the government's STEM list qualify.
+        where_to_find: Your Form I-20 shows the major and its code.
+        example: COMPUTER SCIENCE, 11.0701
+        who_to_ask: Ask your DSO.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [49.96, 31.81, 43.24, 1.73]
+
+      - key: degree-level
+        label: Level/Type of Qualifying Degree
+        meaning: >-
+          The level of that STEM degree, such as bachelor's, master's or
+          doctorate.
+        why_asked: It shows which degree the extension is based on.
+        where_to_find: Your diploma or Form I-20.
+        example: Master's
+        who_to_ask: Ask your DSO.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [26.28, 33.89, 43.39, 1.61]
+
+      - key: degree-date
+        label: Date Awarded (mm-dd-yyyy)
+        meaning: The date the school awarded that degree.
+        note: >-
+          This may be different from your graduation ceremony or your last day
+          of class.
+        why_asked: It shows that you finished the degree.
+        where_to_find: Your diploma or final transcript.
+        example: 05-15-2026
+        who_to_ask: Ask your DSO.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [23.69, 36.07, 12.27, 1.80]
+
+      - key: prior-degree
+        label: Based on Prior Degree?
+        meaning: >-
+          Whether you are using an earlier STEM degree instead of the degree
+          your current OPT is based on.
+        options:
+          - label: You are using an earlier STEM degree
+            text: >-
+              Select this box. For example, your current OPT is based on an MBA,
+              but you are using your earlier degree in engineering.
+          - label: Your current OPT is based on this same degree
+            text: Don't select the box.
+        why_asked: Different rules apply when you use an earlier degree.
+        where_to_find: Compare your current OPT with the degree you entered above.
+        who_to_ask: Ask your DSO.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [5.20, 38.80, 18.80, 2.20]
+
+      - key: employment-authorization-number
+        label: Employment Authorization Number
+        meaning: >-
+          Your A-Number. The name of this blank is confusing, but the
+          instructions ask for the A-Number that is on your EAD.
+        note: Don't use the card number, which starts with three letters.
+        why_asked: It connects this plan to your immigration record.
+        where_to_find: The 9-digit "USCIS#" on your EAD.
+        example: "012345678"
+        who_to_ask: Ask your DSO.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [27.99, 40.88, 26.59, 2.27]
+
+  - key: section-2
+    title: "Section 2: Student Certification"
+    fields:
+      - key: student-signature
+        label: Signature of Student
+        meaning: You sign here after the whole plan is finished.
+        note: >-
+          You can sign by hand, use signing software, or add a scanned image of
+          your handwritten signature. Just typing your name isn't on the list of
+          accepted signatures. The five statements also list the changes you
+          must tell your DSO about, such as lower pay or fewer hours.
+        why_asked: >-
+          You promise, under penalty of perjury, that the plan is true and that
+          you will follow it.
+        where_to_find: >-
+          Read the five statements above the blank, and all of Section 5, before
+          you sign.
+        who_to_ask: Ask your DSO.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [22.65, 72.59, 68.71, 2.62]
+
+      - key: student-printed-name
+        label: Printed Name of Student
+        meaning: Your full name, the same as in Section 1.
+        why_asked: It shows who signed.
+        where_to_find: Your Form I-20.
+        example: JOHN SMITH DOE
+        who_to_ask: Ask your DSO.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [22.66, 75.61, 44.22, 2.39]
+
+      - key: student-signature-date
+        label: Date (mm-dd-yyyy)
+        meaning: The date you sign.
+        note: >-
+          If you change employers later, you need a new Form I-983 with the new
+          employer. It is due to your DSO within 10 days of starting the new
+          job.
+        why_asked: It shows when you agreed to the plan.
+        where_to_find: Use the actual date of signing.
+        example: 03-10-2027
+        who_to_ask: Ask your DSO.
+        source_url: &regulation https://www.ecfr.gov/current/title-8/section-214.2#p-214.2(f)(10)(ii)(C)
+        last_reviewed: 2026-12-29
+        page: 1
+        box: [79.37, 75.73, 12.84, 2.27]
+
+  - key: section-3
+    title: "Section 3: Employer Information (Completed by Employer)"
+    fields:
+      - key: employer-name
+        label: Employer Name
+        meaning: The name of the company or organization that is training you.
+        note: >-
+          The employer completes this section. Check it yourself too, because it
+          should match your Form I-765 and your job offer.
+        why_asked: It shows who is responsible for your training.
+        where_to_find: The employer's official records.
+        example: EXAMPLE TECH INC.
+        who_to_ask: Ask the employer's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 2
+        box: [6.12, 8.32, 44.73, 1.40]
+
+      - key: employer-street
+        label: Street Address
+        meaning: The street address where the employer gets mail.
+        note: The place where you will work is asked for later, in Section 5.
+        why_asked: It shows who is responsible for your training.
+        where_to_find: The employer's official records.
+        example: 500 MARKET STREET
+        who_to_ask: Ask the employer's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 2
+        box: [51.14, 8.13, 29.12, 1.54]
+
+      - key: employer-suite
+        label: Suite
+        meaning: The suite number. If there isn't one, the employer can enter "N/A".
+        why_asked: It shows who is responsible for your training.
+        where_to_find: The employer's official records.
+        example: "200"
+        who_to_ask: Ask the employer's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 2
+        box: [80.55, 8.13, 13.37, 1.54]
+
+      - key: employer-website
+        label: Employer Website URL
+        meaning: >-
+          The employer's website address. If there isn't one, the instructions
+          say to enter "N/A".
+        why_asked: It helps show that the employer is real.
+        where_to_find: The employer's website.
+        example: www.example.com
+        who_to_ask: Ask the employer's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 2
+        box: [6.12, 11.35, 44.73, 1.40]
+
+      - key: employer-city
+        label: City
+        meaning: The city of the employer's mailing address.
+        why_asked: It shows who is responsible for your training.
+        where_to_find: The employer's official records.
+        example: SPRINGFIELD
+        who_to_ask: Ask the employer's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 2
+        box: [51.14, 11.35, 26.18, 1.40]
+
+      - key: employer-state
+        label: State
+        meaning: The two-letter code for the state.
+        why_asked: It shows who is responsible for your training.
+        where_to_find: The employer's official records.
+        example: IL
+        who_to_ask: Ask the employer's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 2
+        box: [77.63, 11.16, 6.55, 1.54]
+
+      - key: employer-zip
+        label: ZIP Code
+        meaning: The ZIP Code of the employer's mailing address.
+        why_asked: It shows who is responsible for your training.
+        where_to_find: The employer's official records.
+        example: "62701"
+        who_to_ask: Ask the employer's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 2
+        box: [84.49, 11.16, 9.43, 1.54]
+
+      - key: employer-ein
+        label: Employer ID Number (EIN)
+        meaning: The employer's 9-digit tax number from the IRS.
+        note: >-
+          This isn't the E-Verify number. STEM OPT employers must use E-Verify,
+          and that number goes on your Form I-765.
+        why_asked: It identifies the employer.
+        where_to_find: The employer's tax papers. It is also in box b of a Form W-2.
+        example: 12-3456789
+        who_to_ask: Ask the employer's human resources team.
+        source_url: *regulation
+        last_reviewed: 2026-12-29
+        page: 2
+        box: [6.18, 14.38, 27.94, 2.86]
+
+      - key: employer-size
+        label: Number of Full-Time Employees in U.S.
+        meaning: >-
+          How many people work full time for the employer in the United States.
+        why_asked: It helps show that the employer can train you.
+        where_to_find: Payroll records.
+        example: "120"
+        who_to_ask: Ask the employer's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 2
+        box: [34.49, 15.58, 16.35, 1.66]
+
+      - key: employer-naics
+        label: North American Industry Classification System (NAICS) Code
+        meaning: The 6-digit government code for the employer's type of business.
+        why_asked: It shows what industry the employer is in.
+        where_to_find: The employer's tax return, or the list at census.gov/naics.
+        example: "541511"
+        who_to_ask: Ask the employer's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 2
+        box: [51.20, 14.38, 42.67, 2.86]
+
+      - key: opt-hours
+        label: OPT Hours Per Week (must be at least 20 hours/week)
+        meaning: >-
+          The average number of hours you will train each week. It must be at
+          least 20.
+        note: >-
+          If your hours drop a lot later, or go below 20, you and the employer
+          must tell your DSO as soon as you can.
+        why_asked: STEM OPT requires at least 20 hours a week.
+        where_to_find: Your job offer letter.
+        example: "40"
+        who_to_ask: Ask your supervisor and your DSO.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 2
+        box: [6.12, 20.06, 28.06, 1.71]
+
+      - key: employment-start
+        label: Start Date of Employment (mm-dd-yyyy)
+        meaning: The date you start STEM OPT training with this employer.
+        note: >-
+          If you already work there on OPT, this isn't the day you were first
+          hired. It is the day your STEM OPT training starts.
+        why_asked: It shows when this plan begins.
+        where_to_find: Your job offer letter and your STEM OPT dates in Section 1.
+        example: 07-01-2027
+        who_to_ask: Ask your DSO.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 2
+        box: [6.14, 23.47, 28.02, 2.09]
+
+      - key: annual-salary
+        label: Compensation - A. Annual Salary (in U.S. dollars)
+        meaning: Your pay for one year, before taxes.
+        note: >-
+          If you are paid by the hour, multiply the hourly pay by your weekly
+          hours, and then by 52.
+        why_asked: >-
+          Your pay must be similar to what U.S. workers in similar jobs get.
+        where_to_find: Your job offer letter.
+        example: $75,000
+        who_to_ask: Ask the employer's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 2
+        box: [55.84, 18.98, 37.35, 2.20]
+
+      - key: other-compensation
+        label: >-
+          Compensation - B. Other Compensation (Type and Estimated Amount or
+          Value)
+        meaning: >-
+          Anything else you get besides salary, and about how much it is worth.
+          If there is nothing, the employer can enter "N/A".
+        note: >-
+          For example, a stipend, housing, tuition waivers or transportation
+          costs.
+        why_asked: It shows everything you get for your work.
+        where_to_find: Your job offer letter or benefits summary.
+        example: "Bonus: about $3,000 per year"
+        who_to_ask: Ask the employer's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 2
+        box: [37.23, 23.56, 55.98, 2.20]
+
+      - key: other-compensation-more
+        label: Compensation - B. Other Compensation, lines 2 to 4
+        meaning: >-
+          Three more lines for other kinds of compensation. Use one line for
+          each kind.
+        why_asked: It shows everything you get for your work.
+        where_to_find: Your job offer letter or benefits summary.
+        who_to_ask: Ask the employer's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 2
+        box: [35.00, 25.60, 58.40, 7.10]
+
+  - key: section-4
+    title: "Section 4: Employer Certification"
+    fields:
+      - key: employer-signature
+        label: Signature of Employer Official with Signatory Authority
+        meaning: Someone who is allowed to sign for the employer signs here.
+        note: >-
+          You can't sign for the employer, even if you own the company. The
+          instructions allow a handwritten signature, signing software, or a
+          scanned image of a handwritten signature.
+        why_asked: >-
+          The employer promises to train and supervise you, pay you fairly, and
+          not use you to replace a U.S. worker.
+        where_to_find: The signer should read the statements above the blank first.
+        who_to_ask: Ask the employer's human resources team.
+        source_url: *overview
+        last_reviewed: 2026-12-29
+        page: 2
+        box: [46.91, 81.82, 45.26, 2.99]
+
+      - key: employer-signer-name
+        label: Printed Name and Title of Employer Official with Signatory Authority
+        meaning: The name and job title of the person who signed.
+        why_asked: It shows who signed for the employer.
+        where_to_find: >-
+          Someone at the employer who is allowed to sign for the company and
+          knows your goals and work.
+        example: JANE MILLER, HR MANAGER
+        who_to_ask: Ask the employer's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 2
+        box: [46.91, 85.20, 45.28, 2.66]
+
+      - key: employer-signature-date
+        label: Date (mm-dd-yyyy)
+        meaning: The date that person signs.
+        note: >-
+          If you leave or lose the job, the employer must tell your DSO within
+          five business days.
+        why_asked: It shows when the employer agreed.
+        where_to_find: Use the actual date of signing.
+        example: 03-08-2027
+        who_to_ask: Ask the employer's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 2
+        box: [19.57, 88.68, 11.86, 2.20]
+
+      - key: employer-organization
+        label: Printed Name of Employing Organization
+        meaning: The employer's name, the same as in Section 3.
+        why_asked: It shows which employer agreed to the plan.
+        where_to_find: Copy it from Section 3.
+        example: EXAMPLE TECH INC.
+        who_to_ask: Ask the employer's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 2
+        box: [57.80, 88.68, 34.41, 2.20]
+
+  - key: section-5
+    title: >-
+      Section 5: Training Plan for STEM OPT Students (Completed by Student and
+      Employer)
+    fields:
+      - key: plan-student-name
+        label: Student Name (Surname/Primary Name, Given Name)
+        meaning: >-
+          Your full name, exactly as it is on your Form I-20. Write your last
+          name first.
+        note: >-
+          You and your employer write this section together. It is the most
+          important part of the form.
+        why_asked: It connects this plan to your student record.
+        where_to_find: Copy it from Section 1.
+        example: DOE, JOHN SMITH
+        who_to_ask: Ask your DSO.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 3
+        box: [6.10, 8.32, 87.82, 1.40]
+
+      - key: plan-employer-name
+        label: Employer Name
+        meaning: The employer's name, the same as in Section 3.
+        why_asked: It shows who is responsible for your training.
+        where_to_find: Copy it from Section 3.
+        example: EXAMPLE TECH INC.
+        who_to_ask: Ask the employer's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 3
+        box: [6.10, 11.35, 87.82, 1.40]
+
+      - key: site-name
+        label: Site Name
+        meaning: >-
+          The name of the place where you will work. It can be the same as the
+          employer's name.
+        note: >-
+          If you will work at a branch, or anywhere other than the main office,
+          enter that location's name.
+        why_asked: DHS may visit the place where you train.
+        where_to_find: Ask your supervisor.
+        example: EXAMPLE TECH INC. - RIVER ROAD OFFICE
+        who_to_ask: Ask your supervisor and your DSO.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 3
+        box: [6.16, 16.40, 41.69, 3.12]
+
+      - key: site-address
+        label: Site Address (Street, City, State, ZIP)
+        meaning: The exact address where you will train.
+        note: >-
+          If you will work from home or in more than one place, ask your DSO how
+          to list it.
+        why_asked: DHS may visit the place where you train.
+        where_to_find: Ask your supervisor.
+        example: 200 RIVER ROAD, SPRINGFIELD, IL 62702
+        who_to_ask: Ask your supervisor and your DSO.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 3
+        box: [48.25, 16.59, 45.61, 2.93]
+
+      - key: official-name
+        label: Name of Official
+        meaning: >-
+          The person at the employer who knows your goals and will check your
+          progress. This is often your supervisor.
+        note: This can be a different person from the one who signed Section 4.
+        why_asked: It shows who will guide and check your training.
+        where_to_find: Ask your supervisor.
+        example: ROBERT WILSON
+        who_to_ask: Ask the employer's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 3
+        box: [6.10, 20.95, 41.80, 1.60]
+
+      - key: official-title
+        label: Official's Title
+        meaning: That person's job title.
+        why_asked: It shows who will guide and check your training.
+        where_to_find: Ask that person.
+        example: ENGINEERING MANAGER
+        who_to_ask: Ask the employer's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 3
+        box: [48.20, 20.95, 45.73, 1.60]
+
+      - key: official-email
+        label: Official's Email
+        meaning: That person's work email address.
+        why_asked: It shows who will guide and check your training.
+        where_to_find: Ask that person.
+        example: robert.wilson@example.com
+        who_to_ask: Ask the employer's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 3
+        box: [6.10, 23.98, 41.80, 1.60]
+
+      - key: official-phone
+        label: Official's Phone Number
+        meaning: That person's work phone number.
+        why_asked: It shows who will guide and check your training.
+        where_to_find: Ask that person.
+        example: 217-555-0160
+        who_to_ask: Ask the employer's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 3
+        box: [48.20, 23.98, 45.73, 1.60]
+
+      - key: student-role
+        label: Student Role
+        meaning: >-
+          What you will do in this job, and how it uses what you learned in your
+          STEM degree.
+        note: >-
+          Don't copy the example. Your answer must describe your own job. Name
+          real tasks and link them to subjects you studied.
+        why_asked: The job must be directly related to your STEM degree.
+        where_to_find: Your job description and the courses you took.
+        example: John will build and test web applications for our customers. He will use what he learned in his computer science degree, including programming, databases and software design. For example, he will design a database for a new scheduling tool.
+        who_to_ask: Ask your supervisor and your DSO.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 3
+        box: [6.20, 31.68, 87.63, 12.06]
+
+      - key: goals-objectives
+        label: Goals and Objectives
+        meaning: The skills you will learn, how you will learn them, and when.
+        note: >-
+          Don't copy the example. Your answer must describe your own job.
+          Include a timeline, because the instructions ask for one.
+        why_asked: STEM OPT is meant for learning, not only for working.
+        where_to_find: >-
+          Talk with your supervisor about what you should be able to do after 6,
+          12 and 24 months.
+        example: "Months 1-6: learn our testing tools by working with a senior developer. Months 7-12: build features alone, with code reviews. Year 2: learn cloud systems through a course and lead a small project."
+        who_to_ask: Ask your supervisor and your DSO.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 3
+        box: [6.20, 48.09, 87.63, 12.32]
+
+      - key: employer-oversight
+        label: Employer Oversight
+        meaning: >-
+          Who will supervise you, and how. For example, how often you meet and
+          who checks your work.
+        note: Don't copy the example. Your answer must describe your own job.
+        why_asked: The employer must really supervise and train you.
+        where_to_find: >-
+          Ask your supervisor. If the employer has a training program, you can
+          describe it here.
+        example: John will report to Robert Wilson, Engineering Manager. They will meet every week to talk about his work and questions. A senior developer will review his code and work with him in the same office.
+        who_to_ask: Ask your supervisor and your DSO.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 3
+        box: [6.20, 63.50, 87.63, 12.06]
+
+      - key: measures-assessments
+        label: Measures and Assessments
+        meaning: How the employer will check that you are learning new skills.
+        note: Don't copy the example. Your answer must describe your own job.
+        why_asked: >-
+          It shows how your progress will be measured. You will use these same
+          measures in your evaluations later.
+        where_to_find: >-
+          Ask your supervisor how employees are reviewed. If there is a review
+          policy, you can describe it here.
+        example: Robert Wilson will review John's progress every three months against the goals above. He will look at code quality, finished projects and new skills, and give written feedback.
+        who_to_ask: Ask your supervisor and your DSO.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 3
+        box: [6.20, 79.85, 87.63, 13.09]
+
+      - key: additional-remarks
+        label: Additional Remarks (optional)
+        meaning: >-
+          Anything else that helps explain the plan. If there is nothing to add,
+          you can enter "N/A".
+        why_asked: It gives you space for details that didn't fit.
+        where_to_find: >-
+          Look back at Section 5 for anything that needs more explanation.
+        example: N/A
+        who_to_ask: Ask your supervisor and your DSO.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 4
+        box: [6.20, 6.05, 87.63, 11.95]
+
+  - key: section-6
+    title: "Section 6: Employer Official Certification"
+    fields:
+      - key: official-signature
+        label: Signature of Employer Official with Signatory Authority
+        meaning: >-
+          Someone who is allowed to sign for the employer signs here. This is a
+          separate signature from Section 4.
+        note: >-
+          This can be the same person who signed Section 4, or someone else. You
+          can't sign it yourself. The instructions allow a handwritten
+          signature, signing software, or a scanned image of a handwritten
+          signature.
+        why_asked: >-
+          The employer promises to follow the plan, evaluate you, and tell your
+          DSO about important changes.
+        where_to_find: >-
+          The signer should read Section 5 and the statements above the blank
+          first.
+        who_to_ask: Ask the employer's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 4
+        box: [46.93, 38.27, 45.20, 2.50]
+
+      - key: official-signer-name
+        label: Printed Name and Title of Employer Official with Signatory Authority
+        meaning: The name and job title of the person who signed.
+        why_asked: It shows who signed for the employer.
+        where_to_find: Ask the person who signed.
+        example: JANE MILLER, HR MANAGER
+        who_to_ask: Ask the employer's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 4
+        box: [46.97, 41.06, 45.13, 2.25]
+
+      - key: official-signature-date
+        label: Date (mm-dd-yyyy)
+        meaning: The date that person signs.
+        note: >-
+          This is the last blank to complete before you apply. Check that all
+          the signatures are there, keep a copy, and give the form to your DSO.
+          Page 5 is for later.
+        why_asked: It shows when the employer agreed.
+        where_to_find: Use the actual date of signing.
+        example: 03-08-2027
+        who_to_ask: Ask the employer's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 4
+        box: [18.59, 43.80, 12.84, 1.62]
+
+  - key: first-evaluation
+    title: Evaluation on Student Progress
+    fields:
+      - key: first-from
+        label: First Evaluation - From (mm-dd-yyyy)
+        meaning: >-
+          The first day of the period you are evaluating. This is usually your
+          STEM OPT start date.
+        note: >-
+          Don't complete this when you apply. Complete it during your first
+          year, before 12 months have passed since your STEM OPT start date.
+        why_asked: It shows which part of your training you are describing.
+        where_to_find: Your EAD and your job records.
+        example: 07-01-2027
+        who_to_ask: Ask your DSO.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 5
+        box: [37.39, 12.08, 11.86, 1.44]
+
+      - key: first-to
+        label: First Evaluation - To (mm-dd-yyyy)
+        meaning: The last day of the period you are evaluating.
+        note: >-
+          Give the evaluation to your DSO no later than 10 days after the period
+          ends. Many schools send reminders, but it is your responsibility.
+        why_asked: It shows which part of your training you are describing.
+        where_to_find: Use the date you finish this period.
+        example: 06-25-2028
+        who_to_ask: Ask your DSO.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 5
+        box: [60.92, 12.08, 11.86, 1.44]
+
+      - key: first-text
+        label: First Evaluation - Self-Evaluation
+        meaning: >-
+          What you have learned and done so far, compared with the goals in
+          Section 5.
+        note: >-
+          You write this yourself, and it must describe your own work. Mention
+          finished projects, new skills and any changes to your goals.
+        why_asked: It shows that the job is really training you.
+        where_to_find: >-
+          Section 5, your performance reviews and your finished projects.
+        example: I learned the testing tools and now build features on my own. I designed the database for our scheduling tool, which customers use today. My supervisor's reviews show better code quality. Next year I want to learn more about cloud systems.
+        who_to_ask: Ask your supervisor and your DSO.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 5
+        box: [6.76, 13.95, 86.63, 21.75]
+
+      - key: first-student-signature
+        label: First Evaluation - Signature of Student
+        meaning: You sign here after you write the evaluation.
+        note: >-
+          You can sign by hand, use signing software, or add a scanned image of
+          your handwritten signature. Just typing your name isn't on the list of
+          accepted signatures.
+        why_asked: You confirm that it is true.
+        where_to_find: Read it again before you sign.
+        who_to_ask: Ask your DSO.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 5
+        box: [22.63, 36.26, 69.25, 2.50]
+
+      - key: first-student-name
+        label: First Evaluation - Printed Name of Student
+        meaning: Your full name.
+        why_asked: It shows who signed.
+        where_to_find: Your Form I-20.
+        example: JOHN SMITH DOE
+        who_to_ask: Ask your DSO.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 5
+        box: [22.69, 39.18, 45.20, 2.37]
+
+      - key: first-student-date
+        label: First Evaluation - Date of Student's Signature (mm-dd-yyyy)
+        meaning: The date you sign.
+        why_asked: It shows when you finished the evaluation.
+        where_to_find: Use the actual date of signing.
+        example: 06-28-2028
+        who_to_ask: Ask your DSO.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 5
+        box: [80.53, 39.18, 11.86, 2.37]
+
+      - key: first-employer-signature
+        label: >-
+          First Evaluation - Signature of Employer Official with Signatory
+          Authority
+        meaning: >-
+          Someone who is allowed to sign for the employer reads your evaluation
+          and signs it.
+        note: >-
+          Ask early, so there is time before the 10-day deadline. The
+          instructions allow a handwritten signature, signing software, or a
+          scanned image of a handwritten signature.
+        why_asked: The employer confirms that your evaluation is accurate.
+        where_to_find: Ask your supervisor who can sign.
+        who_to_ask: Ask the employer's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 5
+        box: [38.65, 41.95, 52.33, 2.23]
+
+      - key: first-employer-name
+        label: First Evaluation - Printed Name of Employer Official
+        meaning: The name of the person who signed for the employer.
+        why_asked: It shows who signed.
+        where_to_find: Ask the person who signed.
+        example: JANE MILLER
+        who_to_ask: Ask the employer's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 5
+        box: [42.10, 44.43, 25.62, 1.65]
+
+      - key: first-employer-date
+        label: First Evaluation - Date of Employer's Signature (mm-dd-yyyy)
+        meaning: The date that person signs.
+        note: Now give this evaluation to your DSO, and keep a copy.
+        why_asked: It shows when the employer agreed.
+        where_to_find: Use the actual date of signing.
+        example: 06-29-2028
+        who_to_ask: Ask the employer's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 5
+        box: [80.35, 44.48, 11.86, 1.70]
+
+  - key: final-evaluation
+    title: Final Evaluation on Student Progress
+    fields:
+      - key: final-from
+        label: Final Evaluation - From (mm-dd-yyyy)
+        meaning: >-
+          The first day of the period you are evaluating. The final evaluation
+          covers your whole STEM OPT training.
+        note: >-
+          Don't complete this when you apply. Complete it when your STEM OPT
+          ends, or when you leave this employer.
+        why_asked: It shows which part of your training you are describing.
+        where_to_find: Your EAD and your job records.
+        example: 07-01-2027
+        who_to_ask: Ask your DSO.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 5
+        box: [37.56, 55.81, 11.86, 1.44]
+
+      - key: final-to
+        label: Final Evaluation - To (mm-dd-yyyy)
+        meaning: The last day of the period you are evaluating.
+        note: >-
+          Give the evaluation to your DSO no later than 10 days after the period
+          ends. If the job ends early, it is due within 10 days after your last
+          day.
+        why_asked: It shows which part of your training you are describing.
+        where_to_find: Your last day of STEM OPT training.
+        example: 06-30-2029
+        who_to_ask: Ask your DSO.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 5
+        box: [60.92, 55.88, 11.86, 1.44]
+
+      - key: final-text
+        label: Final Evaluation - Self-Evaluation
+        meaning: >-
+          What you learned and did during your whole training, compared with the
+          goals in Section 5.
+        note: >-
+          You write this yourself, and it must describe your own work. Mention
+          finished projects, new skills and any changes to your goals.
+        why_asked: It shows that the job is really training you.
+        where_to_find: >-
+          Section 5, your performance reviews and your finished projects.
+        example: I met the goals in my plan. In year 1, I learned testing and database design. In year 2, I finished a cloud course and led a small project that made our scheduling tool faster. My reviews show steady progress.
+        who_to_ask: Ask your supervisor and your DSO.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 5
+        box: [6.59, 57.78, 87.06, 21.89]
+
+      - key: final-student-signature
+        label: Final Evaluation - Signature of Student
+        meaning: You sign here after you write the evaluation.
+        note: >-
+          You can sign by hand, use signing software, or add a scanned image of
+          your handwritten signature. Just typing your name isn't on the list of
+          accepted signatures.
+        why_asked: You confirm that it is true.
+        where_to_find: Read it again before you sign.
+        who_to_ask: Ask your DSO.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 5
+        box: [20.20, 80.33, 71.59, 2.23]
+
+      - key: final-student-name
+        label: Final Evaluation - Printed Name of Student
+        meaning: Your full name.
+        why_asked: It shows who signed.
+        where_to_find: Your Form I-20.
+        example: JOHN SMITH DOE
+        who_to_ask: Ask your DSO.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 5
+        box: [22.69, 82.98, 45.20, 2.37]
+
+      - key: final-student-date
+        label: Final Evaluation - Date of Student's Signature (mm-dd-yyyy)
+        meaning: The date you sign.
+        why_asked: It shows when you finished the evaluation.
+        where_to_find: Use the actual date of signing.
+        example: 07-05-2029
+        who_to_ask: Ask your DSO.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 5
+        box: [80.53, 82.98, 11.86, 2.37]
+
+      - key: final-employer-signature
+        label: >-
+          Final Evaluation - Signature of Employer Official with Signatory
+          Authority
+        meaning: >-
+          Someone who is allowed to sign for the employer reads your evaluation
+          and signs it.
+        note: >-
+          Ask early, so there is time before the 10-day deadline. The
+          instructions allow a handwritten signature, signing software, or a
+          scanned image of a handwritten signature.
+        why_asked: The employer confirms that your evaluation is accurate.
+        where_to_find: Ask your supervisor who can sign.
+        who_to_ask: Ask the employer's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 5
+        box: [39.67, 85.56, 52.96, 1.84]
+
+      - key: final-employer-name
+        label: Final Evaluation - Printed Name of Employer Official
+        meaning: The name of the person who signed for the employer.
+        why_asked: It shows who signed.
+        where_to_find: Ask the person who signed.
+        example: JANE MILLER
+        who_to_ask: Ask the employer's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 5
+        box: [42.12, 87.66, 25.59, 1.70]
+
+      - key: final-employer-date
+        label: Final Evaluation - Date of Employer's Signature (mm-dd-yyyy)
+        meaning: The date that person signs.
+        note: Now give this evaluation to your DSO, and keep a copy.
+        why_asked: It shows when the employer agreed.
+        where_to_find: Use the actual date of signing.
+        example: 07-06-2029
+        who_to_ask: Ask the employer's human resources team.
+        source_url: *instructions
+        last_reviewed: 2026-12-29
+        page: 5
+        box: [80.35, 87.66, 11.86, 1.70]

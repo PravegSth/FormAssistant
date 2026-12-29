@@ -105,7 +105,7 @@ sections:
         source_url: *instructions
         last_reviewed: 2026-12-28
         page: 1
-        box: [9.80, 68.94, 54.94, 2.27]
+        box: [9.8, 69.18, 54.94, 2.03]
 
       - key: petitioner-state
         item_number: "3."
@@ -162,7 +162,7 @@ sections:
         source_url: *instructions
         last_reviewed: 2026-12-28
         page: 1
-        box: [56.86, 73.48, 37.26, 2.27]
+        box: [56.86, 73.73, 37.26, 2.02]
 
       - key: petitioner-daytime-phone
         item_number: "4."
@@ -175,7 +175,7 @@ sections:
         source_url: *instructions
         last_reviewed: 2026-12-28
         page: 1
-        box: [9.80, 81.06, 22.55, 2.27]
+        box: [9.8, 81.30, 22.55, 2.03]
 
       - key: petitioner-mobile-phone
         item_number: "4."
@@ -189,7 +189,7 @@ sections:
         source_url: *instructions
         last_reviewed: 2026-12-28
         page: 1
-        box: [33.33, 81.06, 21.57, 2.27]
+        box: [33.33, 81.30, 21.57, 2.03]
 
       - key: petitioner-email
         item_number: "4."
@@ -206,7 +206,7 @@ sections:
         source_url: *instructions
         last_reviewed: 2026-12-28
         page: 1
-        box: [55.88, 81.12, 38.24, 2.27]
+        box: [55.88, 81.30, 38.24, 2.09]
 
       - key: petitioner-fein
         item_number: "5."
@@ -225,7 +225,7 @@ sections:
         source_url: *instructions
         last_reviewed: 2026-12-28
         page: 1
-        box: [11.76, 88.64, 32.35, 2.27]
+        box: [11.76, 88.88, 32.35, 2.03]
 
       - key: petitioner-nonprofit
         item_number: "6."
@@ -290,7 +290,7 @@ sections:
         source_url: *instructions
         last_reviewed: 2026-12-28
         page: 2
-        box: [41.18, 10.61, 21.56, 2.27]
+        box: [41.18, 10.72, 21.56, 2.16]
 
   - key: part-2
     title: Part 2. Information About This Petition
@@ -464,7 +464,7 @@ sections:
         source_url: *instructions
         last_reviewed: 2026-12-28
         page: 2
-        box: [9.80, 81.06, 84.31, 2.27]
+        box: [9.8, 81.17, 84.31, 2.16]
 
       - key: beneficiary-family-name
         item_number: "3."
@@ -534,7 +534,7 @@ sections:
         source_url: *instructions
         last_reviewed: 2026-12-28
         page: 3
-        box: [9.80, 14.39, 34.31, 2.27]
+        box: [9.8, 14.63, 34.31, 2.03]
 
       - key: other-given-name
         item_number: "4."
@@ -551,7 +551,7 @@ sections:
         source_url: *instructions
         last_reviewed: 2026-12-28
         page: 3
-        box: [45.10, 14.39, 26.47, 2.27]
+        box: [45.1, 14.57, 26.47, 2.09]
 
       - key: other-middle-name
         item_number: "4."
@@ -585,7 +585,7 @@ sections:
         source_url: *instructions
         last_reviewed: 2026-12-28
         page: 3
-        box: [9.80, 25.76, 21.57, 2.27]
+        box: [9.8, 26.00, 21.57, 2.03]
 
       - key: beneficiary-sex
         item_number: "5."
@@ -620,7 +620,7 @@ sections:
         source_url: *instructions
         last_reviewed: 2026-12-28
         page: 3
-        box: [53.92, 25.76, 21.61, 2.27]
+        box: [53.92, 26.00, 21.61, 2.03]
 
       - key: beneficiary-a-number
         item_number: "5."
@@ -639,7 +639,7 @@ sections:
         source_url: *instructions
         last_reviewed: 2026-12-28
         page: 3
-        box: [14.73, 30.30, 21.08, 2.27]
+        box: [14.73, 30.54, 21.08, 2.03]
 
       - key: beneficiary-birth-country
         item_number: "5."
@@ -655,7 +655,7 @@ sections:
         source_url: *instructions
         last_reviewed: 2026-12-28
         page: 3
-        box: [37.25, 30.30, 56.86, 2.27]
+        box: [37.25, 30.54, 56.86, 2.03]
 
       - key: beneficiary-birth-province
         item_number: "5."
@@ -691,7 +691,7 @@ sections:
         source_url: *instructions
         last_reviewed: 2026-12-28
         page: 3
-        box: [50.98, 34.85, 43.14, 2.27]
+        box: [50.98, 35.03, 43.14, 2.09]
 
       - key: last-arrival-date
         item_number: "6."
@@ -709,7 +709,7 @@ sections:
         source_url: *instructions
         last_reviewed: 2026-12-28
         page: 3
-        box: [9.80, 41.74, 22.55, 2.27]
+        box: [9.8, 41.91, 22.55, 2.10]
 
       - key: i94-number
         item_number: "6."
@@ -730,7 +730,7 @@ sections:
         source_url: *instructions
         last_reviewed: 2026-12-28
         page: 3
-        box: [36.27, 41.74, 26.23, 2.27]
+        box: [36.27, 41.91, 26.23, 2.10]
 
       - key: passport-number
         item_number: "6."
@@ -752,7 +752,7 @@ sections:
         source_url: *instructions
         last_reviewed: 2026-12-28
         page: 3
-        box: [63.73, 41.74, 30.39, 2.27]
+        box: [63.73, 41.91, 30.39, 2.10]
 
       - key: passport-issued
         item_number: "6."
@@ -772,7 +772,7 @@ sections:
         source_url: *instructions
         last_reviewed: 2026-12-28
         page: 3
-        box: [9.80, 47.73, 22.55, 2.27]
+        box: [9.8, 47.84, 22.55, 2.16]
 
       - key: passport-expires
         item_number: "6."
@@ -792,7 +792,7 @@ sections:
         source_url: *instructions
         last_reviewed: 2026-12-28
         page: 3
-        box: [33.33, 47.73, 21.57, 2.27]
+        box: [33.33, 47.97, 21.57, 2.03]
 
       - key: passport-country
         item_number: "6."
@@ -830,7 +830,7 @@ sections:
         source_url: *instructions
         last_reviewed: 2026-12-28
         page: 3
-        box: [9.80, 52.27, 56.86, 2.27]
+        box: [9.8, 52.51, 56.86, 2.03]
 
       - key: status-expires
         item_number: "6."
@@ -856,7 +856,7 @@ sections:
         source_url: *instructions
         last_reviewed: 2026-12-28
         page: 3
-        box: [67.65, 52.27, 26.47, 2.27]
+        box: [67.65, 52.51, 26.47, 2.03]
 
       - key: sevis-number
         item_number: "6."
@@ -874,7 +874,7 @@ sections:
         source_url: *instructions
         last_reviewed: 2026-12-28
         page: 3
-        box: [9.80, 58.33, 43.14, 2.27]
+        box: [9.8, 58.45, 43.14, 2.15]
 
       - key: ead-number
         item_number: "6."
@@ -894,7 +894,7 @@ sections:
         source_url: *instructions
         last_reviewed: 2026-12-28
         page: 3
-        box: [53.92, 58.33, 40.20, 2.27]
+        box: [53.92, 58.45, 40.2, 2.15]
 
       - key: worker-street
         item_number: "7."
@@ -948,7 +948,7 @@ sections:
         source_url: *instructions
         last_reviewed: 2026-12-28
         page: 3
-        box: [9.81, 69.70, 54.93, 2.27]
+        box: [9.81, 69.94, 54.93, 2.03]
 
       - key: worker-state
         item_number: "7."
@@ -1027,7 +1027,7 @@ sections:
         source_url: *instructions
         last_reviewed: 2026-12-28
         page: 3
-        box: [11.76, 84.85, 37.25, 2.27]
+        box: [11.76, 84.96, 37.25, 2.16]
 
       - key: office-country
         item_number: "1.c."
@@ -1042,7 +1042,7 @@ sections:
         source_url: *instructions
         last_reviewed: 2026-12-28
         page: 3
-        box: [53.92, 84.85, 40.20, 2.27]
+        box: [53.92, 84.96, 40.2, 2.16]
 
       - key: foreign-street
         item_number: "1.d."
@@ -1098,7 +1098,7 @@ sections:
         source_url: *instructions
         last_reviewed: 2026-12-28
         page: 4
-        box: [11.76, 17.36, 45.10, 2.27]
+        box: [11.76, 17.60, 45.1, 2.03]
 
       - key: foreign-state
         item_number: "1.d."
@@ -1168,7 +1168,7 @@ sections:
         source_url: *instructions
         last_reviewed: 2026-12-28
         page: 4
-        box: [56.86, 21.91, 37.25, 2.27]
+        box: [56.86, 22.15, 37.25, 2.03]
 
       - key: valid-passport
         item_number: "2."
@@ -1458,7 +1458,7 @@ sections:
         source_url: *instructions
         last_reviewed: 2026-12-28
         page: 4
-        box: [9.75, 88.71, 84.42, 2.27]
+        box: [9.75, 88.94, 84.42, 2.04]
 
   - key: part-5
     title: Part 5. Basic Information About the Proposed Employment and Employer
@@ -1495,7 +1495,7 @@ sections:
         source_url: *instructions
         last_reviewed: 2026-12-28
         page: 5
-        box: [9.80, 17.42, 67.65, 2.27]
+        box: [9.8, 17.54, 67.65, 2.15]
 
       - key: work1-street
         item_number: "3."
@@ -1547,7 +1547,7 @@ sections:
         source_url: *instructions
         last_reviewed: 2026-12-28
         page: 5
-        box: [9.81, 32.48, 54.14, 2.27]
+        box: [9.81, 32.69, 54.14, 2.06]
 
       - key: work1-state
         item_number: "3."
@@ -1819,7 +1819,7 @@ sections:
         source_url: *instructions
         last_reviewed: 2026-12-28
         page: 6
-        box: [9.80, 11.36, 67.65, 2.27]
+        box: [9.8, 11.60, 67.65, 2.03]
 
       - key: year-established
         item_number: "13."
@@ -1845,7 +1845,7 @@ sections:
         source_url: *instructions
         last_reviewed: 2026-12-28
         page: 6
-        box: [9.80, 15.91, 31.37, 2.27]
+        box: [9.8, 16.15, 31.37, 2.03]
 
       - key: small-employer
         item_number: "15."
@@ -1961,7 +1961,7 @@ sections:
         source_url: *instructions
         last_reviewed: 2026-12-28
         page: 6
-        box: [9.72, 87.12, 41.18, 2.27]
+        box: [9.72, 87.36, 41.18, 2.03]
 
       - key: signatory-first-name
         item_number: "1."
@@ -1975,7 +1975,7 @@ sections:
         source_url: *instructions
         last_reviewed: 2026-12-28
         page: 6
-        box: [52.94, 87.12, 41.18, 2.27]
+        box: [52.94, 87.30, 41.18, 2.09]
 
       - key: signatory-title
         item_number: "1."
@@ -2006,7 +2006,7 @@ sections:
         source_url: *instructions
         last_reviewed: 2026-12-28
         page: 7
-        box: [9.88, 14.39, 60.78, 2.27]
+        box: [9.88, 14.51, 60.78, 2.15]
 
       - key: petitioner-signature-date
         item_number: "2."
@@ -2019,7 +2019,7 @@ sections:
         source_url: *instructions
         last_reviewed: 2026-12-28
         page: 7
-        box: [72.63, 14.39, 21.57, 2.27]
+        box: [72.63, 14.51, 21.57, 2.15]
 
       - key: signatory-phone
         item_number: "3."
@@ -2032,7 +2032,7 @@ sections:
         source_url: *instructions
         last_reviewed: 2026-12-28
         page: 7
-        box: [9.80, 20.45, 21.57, 2.27]
+        box: [9.8, 20.70, 21.57, 2.02]
 
       - key: signatory-email
         item_number: "3."
@@ -2045,7 +2045,7 @@ sections:
         source_url: *instructions
         last_reviewed: 2026-12-28
         page: 7
-        box: [33.33, 20.45, 60.78, 2.27]
+        box: [33.33, 20.70, 60.78, 2.02]
 
   - key: part-8
     title: >-
@@ -2178,7 +2178,7 @@ sections:
         source_url: *instructions
         last_reviewed: 2026-12-28
         page: 8
-        box: [9.82, 21.21, 9.80, 2.27]
+        box: [9.82, 21.45, 9.8, 2.03]
 
       - key: additional-part
         item_number: "2."
@@ -2270,7 +2270,7 @@ sections:
         source_url: *instructions
         last_reviewed: 2026-12-28
         page: 13
-        box: [9.78, 21.97, 84.34, 2.27]
+        box: [9.78, 22.21, 84.34, 2.03]
 
       - key: h-beneficiary-count
         item_number: "2.b."
@@ -2391,7 +2391,7 @@ sections:
         source_url: *instructions
         last_reviewed: 2026-12-28
         page: 14
-        box: [14.71, 12.20, 25.49, 2.27]
+        box: [14.71, 12.36, 25.49, 2.11]
 
       - key: registration-passport-country
         item_number: "5.b."
@@ -2411,7 +2411,7 @@ sections:
         source_url: *instructions
         last_reviewed: 2026-12-28
         page: 14
-        box: [41.18, 12.12, 32.35, 2.27]
+        box: [41.18, 12.36, 32.35, 2.03]
 
       - key: registration-passport-expires
         item_number: "5.b."
@@ -2432,7 +2432,7 @@ sections:
         source_url: *instructions
         last_reviewed: 2026-12-28
         page: 14
-        box: [74.51, 12.12, 19.61, 2.27]
+        box: [74.51, 12.36, 19.61, 2.03]
 
       - key: guam-cnmi
         item_number: "6."
@@ -2521,7 +2521,7 @@ sections:
         source_url: *instructions
         last_reviewed: 2026-12-28
         page: 14
-        box: [9.73, 32.20, 84.38, 4.92]
+        box: [9.73, 32.44, 84.38, 4.68]
 
   - key: h-section-1
     title: >-
@@ -2545,7 +2545,7 @@ sections:
         source_url: *instructions
         last_reviewed: 2026-12-28
         page: 14
-        box: [9.80, 44.32, 84.32, 7.36]
+        box: [9.8, 44.56, 84.32, 7.12]
 
       - key: work-experience
         item_number: "2."
@@ -2563,7 +2563,7 @@ sections:
         source_url: *instructions
         last_reviewed: 2026-12-28
         page: 14
-        box: [9.80, 54.17, 84.32, 7.58]
+        box: [9.8, 54.41, 84.32, 7.34]
 
       - key: h1b-statement-signature
         item_number: Statement
@@ -2610,7 +2610,7 @@ sections:
         source_url: *instructions
         last_reviewed: 2026-12-28
         page: 14
-        box: [80.45, 86.36, 13.73, 2.09]
+        box: [80.45, 86.48, 13.73, 1.97]
 
       - key: transport-signature
         item_number: Statement
@@ -2703,7 +2703,7 @@ sections:
         source_url: *instructions
         last_reviewed: 2026-12-28
         page: 21
-        box: [9.80, 18.94, 84.31, 2.27]
+        box: [9.8, 19.18, 84.31, 2.03]
 
       - key: h1b-dependent
         item_number: "1.a."
@@ -2906,7 +2906,7 @@ sections:
         source_url: *instructions
         last_reviewed: 2026-12-28
         page: 21
-        box: [9.80, 68.18, 84.28, 2.27]
+        box: [9.8, 68.42, 84.28, 2.03]
 
       - key: annual-pay
         item_number: "4."
@@ -2924,7 +2924,7 @@ sections:
         source_url: *instructions
         last_reviewed: 2026-12-28
         page: 21
-        box: [9.80, 72.73, 17.65, 2.27]
+        box: [9.8, 72.84, 17.65, 2.16]
 
       - key: soc-code
         item_number: "5."
@@ -2989,7 +2989,7 @@ sections:
         source_url: *instructions
         last_reviewed: 2026-12-28
         page: 21
-        box: [9.80, 80.30, 84.31, 2.27]
+        box: [9.8, 80.54, 84.31, 2.03]
 
       - key: required-experience
         item_number: "9."
@@ -3026,7 +3026,7 @@ sections:
         source_url: *instructions
         last_reviewed: 2026-12-28
         page: 21
-        box: [9.81, 87.88, 84.31, 2.27]
+        box: [9.81, 88.12, 84.31, 2.03]
 
       - key: supervised-people
         item_number: "11."
@@ -3043,7 +3043,7 @@ sections:
         source_url: *instructions
         last_reviewed: 2026-12-28
         page: 21
-        box: [9.81, 92.42, 84.31, 2.27]
+        box: [9.81, 92.66, 84.31, 2.03]
 
   - key: data-section-2
     title: H-1B Data Collection - Section 2. Fee Exemption and/or Determination
@@ -3433,7 +3433,7 @@ sections:
         source_url: *instructions
         last_reviewed: 2026-12-28
         page: 23
-        box: [12.72, 30.46, 54.93, 2.33]
+        box: [12.72, 30.67, 54.93, 2.12]
 
       - key: masters-state
         item_number: "3.d."

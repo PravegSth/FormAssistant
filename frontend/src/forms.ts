@@ -17,6 +17,15 @@ export const forms: FormInfo[] = [
     ready: true,
   },
   {
+    code: 'i-983',
+    title: 'Training Plan for STEM OPT Students',
+    usedFor: 'For the STEM OPT extension',
+    filedBy: 'Completed by you and your employer, for your DSO',
+    group: 'main',
+    // Being reviewed, so it only opens on your own computer.
+    ready: import.meta.env.DEV,
+  },
+  {
     code: 'i-129',
     title: 'Petition for a Nonimmigrant Worker',
     usedFor: 'For H-1B',

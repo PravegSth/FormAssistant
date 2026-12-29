@@ -22,12 +22,11 @@ export function FormPage({ imageFolder, fields, current, onSelect }: Props) {
     const isTall = box.offsetHeight + 24 > view.clientHeight
     const space = isTall ? 12 : (view.clientHeight - box.offsetHeight) / 2
 
-    // Some fields sit between the columns. Move right if the end is cut off.
+    // Show the end of the field if it fits, but always show its start.
+    const boxEnd = box.offsetLeft + box.offsetWidth
     let left = view.scrollWidth * columnCenter - view.clientWidth / 2
-    if (box.offsetWidth < view.clientWidth) {
-      const boxEnd = box.offsetLeft + box.offsetWidth
-      left = Math.max(left, boxEnd + 8 - view.clientWidth)
-    }
+    left = Math.max(left, boxEnd + 8 - view.clientWidth)
+    left = Math.min(left, box.offsetLeft - 8)
 
     view.scrollTo({
       left,
@@ -35,6 +34,58 @@ export function FormPage({ imageFolder, fields, current, onSelect }: Props) {
       behavior: 'smooth',
     })
   }, [current.key, current.box_x])
+
+  // Pinch with two fingers to zoom only the form.
+  useEffect(() => {
+    const view = viewport.current
+    const page = view?.firstElementChild as HTMLElement | null
+    if (!view || !page) return
+
+    let last: { gap: number; x: number; y: number } | null = null
+
+    const measure = ([a, b]: TouchList) => {
+      const edge = view.getBoundingClientRect()
+      return {
+        gap: Math.hypot(a.clientX - b.clientX, a.clientY - b.clientY),
+        x: (a.clientX + b.clientX) / 2 - edge.left,
+        y: (a.clientY + b.clientY) / 2 - edge.top,
+      }
+    }
+
+    const start = (event: TouchEvent) => {
+      last = event.touches.length === 2 ? measure(event.touches) : null
+    }
+
+    const move = (event: TouchEvent) => {
+      if (!last || event.touches.length !== 2) return
+      event.preventDefault()
+
+      const now = measure(event.touches)
+      const before = page.offsetWidth
+      const wanted = (before * now.gap) / last.gap
+      const width = Math.min(
+        Math.max(wanted, view.clientWidth),
+        view.clientWidth * 4.5,
+      )
+      const scale = width / before
+
+      // Keep the same part of the form between the fingers.
+      const left = (view.scrollLeft + last.x) * scale - now.x
+      const top = (view.scrollTop + last.y) * scale - now.y
+      page.style.width = `${(width / view.clientWidth) * 100}%`
+      view.scrollTo(left, top)
+      last = now
+    }
+
+    view.addEventListener('touchstart', start)
+    view.addEventListener('touchend', start)
+    view.addEventListener('touchmove', move, { passive: false })
+    return () => {
+      view.removeEventListener('touchstart', start)
+      view.removeEventListener('touchend', start)
+      view.removeEventListener('touchmove', move)
+    }
+  }, [])
 
   return (
     <div className="form-viewport" ref={viewport}>

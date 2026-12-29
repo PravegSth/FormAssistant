@@ -20,7 +20,7 @@ sections:
         source_url: &form https://www.uscis.gov/g-1145
         last_reviewed: 2026-12-29
         page: 1
-        box: [6.11, 82.94, 28.43, 1.91]
+        box: [6.11, 83.20, 28.43, 1.65]
 
       - key: first-name
         label: Applicant/Petitioner Full First Name
@@ -34,7 +34,7 @@ sections:
         source_url: *form
         last_reviewed: 2026-12-29
         page: 1
-        box: [35.63, 82.94, 28.43, 1.91]
+        box: [35.63, 83.20, 28.43, 1.65]
 
       - key: middle-name
         label: Applicant/Petitioner Full Middle Name
@@ -89,4 +89,4 @@ sections:
         source_url: *form
         last_reviewed: 2026-12-29
         page: 1
-        box: [56.43, 87.15, 37.42, 1.91]
+        box: [56.43, 87.36, 37.42, 1.70]

@@ -178,7 +178,7 @@ sections:
         source_url: *instructions
         last_reviewed: 2026-12-26
         page: 2
-        box: [9.80, 15.15, 38.25, 2.27]
+        box: [9.8, 15.39, 38.25, 2.03]
 
       - key: mailing-street
         item_number: "5.b."
@@ -331,7 +331,7 @@ sections:
         source_url: *instructions
         last_reviewed: 2026-12-26
         page: 2
-        box: [72.74, 11.36, 21.35, 2.27]
+        box: [72.74, 11.60, 21.35, 2.03]
 
       - key: online-account-number
         item_number: "9."
@@ -356,7 +356,7 @@ sections:
         source_url: *instructions
         last_reviewed: 2026-12-26
         page: 2
-        box: [65.69, 15.91, 28.43, 2.27]
+        box: [65.69, 16.15, 28.43, 2.03]
 
       - key: sex
         item_number: "10."
@@ -448,7 +448,7 @@ sections:
         source_url: *instructions
         last_reviewed: 2026-12-26
         page: 2
-        box: [73.03, 32.58, 21.08, 2.27]
+        box: [73.03, 32.82, 21.08, 2.03]
 
       - key: citizenship-country
         item_number: "14.a."
@@ -468,7 +468,7 @@ sections:
         source_url: *instructions
         last_reviewed: 2026-12-26
         page: 2
-        box: [55.88, 47.73, 38.24, 2.27]
+        box: [55.88, 47.84, 38.24, 2.16]
 
       - key: second-citizenship-country
         item_number: "14.b."
@@ -490,7 +490,7 @@ sections:
         source_url: *instructions
         last_reviewed: 2026-12-26
         page: 2
-        box: [55.88, 52.27, 38.24, 2.27]
+        box: [55.88, 52.39, 38.24, 2.15]
 
       - key: birth-city
         item_number: "15.a."
@@ -505,7 +505,7 @@ sections:
         source_url: *instructions
         last_reviewed: 2026-12-26
         page: 3
-        box: [9.80, 18.94, 38.21, 2.27]
+        box: [9.8, 19.18, 38.21, 2.03]
 
       - key: birth-state
         item_number: "15.b."
@@ -540,7 +540,7 @@ sections:
         source_url: *instructions
         last_reviewed: 2026-12-26
         page: 3
-        box: [9.80, 28.03, 38.24, 2.27]
+        box: [9.8, 28.27, 38.24, 2.03]
 
       - key: date-of-birth
         item_number: "16."
@@ -576,7 +576,7 @@ sections:
         source_url: *instructions
         last_reviewed: 2026-12-26
         page: 3
-        box: [21.57, 41.67, 26.16, 2.27]
+        box: [21.57, 41.91, 26.16, 2.03]
 
       - key: passport-number
         item_number: "18."
@@ -593,7 +593,7 @@ sections:
         source_url: *instructions
         last_reviewed: 2026-12-26
         page: 3
-        box: [9.80, 46.21, 38.24, 2.27]
+        box: [9.8, 46.45, 38.24, 2.03]
 
       - key: travel-document-number
         item_number: "19."
@@ -613,7 +613,7 @@ sections:
         source_url: *instructions
         last_reviewed: 2026-12-26
         page: 3
-        box: [9.80, 50.76, 38.24, 2.27]
+        box: [9.8, 51.00, 38.24, 2.03]
 
       - key: passport-country
         item_number: "20."
@@ -629,7 +629,7 @@ sections:
         source_url: *instructions
         last_reviewed: 2026-12-26
         page: 3
-        box: [9.80, 55.30, 38.24, 2.27]
+        box: [9.8, 55.54, 38.24, 2.03]
 
       - key: passport-expiration
         item_number: "21."
@@ -727,7 +727,7 @@ sections:
         source_url: *instructions
         last_reviewed: 2026-12-26
         page: 3
-        box: [9.80, 82.58, 38.24, 2.27]
+        box: [9.8, 82.82, 38.24, 2.03]
 
       - key: sevis-number
         item_number: "26."
@@ -777,7 +777,7 @@ sections:
         source_url: *instructions
         last_reviewed: 2026-12-26
         page: 3
-        box: [77.45, 17.42, 15.69, 2.27]
+        box: [77.45, 17.66, 15.69, 2.03]
 
       - key: stem-degree
         item_number: "28.a."
@@ -821,7 +821,7 @@ sections:
         source_url: *instructions
         last_reviewed: 2026-12-26
         page: 3
-        box: [55.88, 31.82, 38.24, 2.27]
+        box: [55.88, 32.06, 38.24, 2.03]
 
       - key: stem-e-verify-number
         item_number: "28.c."
@@ -844,7 +844,7 @@ sections:
         source_url: *instructions
         last_reviewed: 2026-12-26
         page: 3
-        box: [55.88, 37.88, 38.24, 2.27]
+        box: [55.88, 37.99, 38.24, 2.16]
 
       - key: c26-receipt-number
         item_number: "29."
@@ -963,7 +963,7 @@ sections:
         source_url: *instructions
         last_reviewed: 2026-12-26
         page: 4
-        box: [9.79, 55.30, 38.29, 2.27]
+        box: [9.79, 55.42, 38.29, 2.15]
 
       - key: mobile-phone
         item_number: "4."
@@ -977,7 +977,7 @@ sections:
         source_url: *instructions
         last_reviewed: 2026-12-26
         page: 4
-        box: [9.79, 59.85, 38.29, 2.27]
+        box: [9.79, 59.96, 38.29, 2.16]
 
       - key: email
         item_number: "5."
@@ -994,7 +994,7 @@ sections:
         source_url: *instructions
         last_reviewed: 2026-12-26
         page: 4
-        box: [9.80, 64.39, 38.24, 2.27]
+        box: [9.8, 64.63, 38.24, 2.03]
 
       - key: abc-settlement
         item_number: "6."
@@ -1040,7 +1040,7 @@ sections:
         source_url: *instructions
         last_reviewed: 2026-12-26
         page: 4
-        box: [55.88, 56.06, 38.24, 2.27]
+        box: [55.88, 56.30, 38.24, 2.03]
 
       - key: signature-date
         item_number: "7.b."
@@ -1310,7 +1310,7 @@ sections:
         source_url: *instructions
         last_reviewed: 2026-12-26
         page: 7
-        box: [9.80, 37.12, 8.82, 2.27]
+        box: [9.8, 37.36, 8.82, 2.03]
 
       - key: additional-part-number
         item_number: "3.b."
